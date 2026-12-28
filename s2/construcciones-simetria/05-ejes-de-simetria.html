@@ -12,7 +12,71 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S2</a><p class="course-name">Construcciones con regla y compás y simetría</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-bisectriz.html"><span>1. Bisectriz de un ángulo</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: bisectrices y mediatrices</span></a></li><li class="k-theory"><a href="03-mediatriz-perpendicular.html"><span>2. Mediatriz y perpendicular desde un punto</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: construcciones y ejes de simetría</span></a></li><li class="k-theory"><a href="05-ejes-de-simetria.html" class="active" aria-current="page"><span>3. Ejes de simetría</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: Medallón de bisectrices</span></a></li><li class="k-theory"><a href="07-simetria-central.html"><span>4. Simetría central</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: Rosetón con ejes y centro</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Logotipo con letras simétricas</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>3. Ejes de simetría</h1>
 <p class="crumb">S2 · Construcciones con regla y compás y simetría</p>
 <p>Un <strong>eje de simetría</strong> es una recta por la que la figura se dobla sobre sí misma: cada punto de un lado cae sobre un punto del otro, a la misma distancia del eje. Contarlos exige probar cada candidata, no adivinar.</p><figure class="diagram"><img src="images/ejes-simetria.svg" alt="Cuadrado con sus 4 ejes y rectángulo con sus 2 ejes de simetría"><figcaption>Cuadrado: 4 ejes. Rectángulo: 2 (las diagonales no valen).</figcaption></figure><p>Resultados para recordar: cuadrado 4, rectángulo 2, rombo 2 (sus diagonales), triángulo equilátero 3, triángulo isósceles 1, cometa 1, círculo infinitos. En las letras: A tiene 1 eje vertical; H y O tienen 2; B, C y E tienen 1 horizontal; F, N, S y Z no tienen ninguno (aunque N, S y Z sí tienen simetría central).</p><h3>Ejemplo resuelto: Probar una candidata</h3><ol><li>¿Es la diagonal un eje del rectángulo?</li><li>Dobla mentalmente: el lado largo caería sobre el corto y sobraría papel.</li><li>No es eje. El rectángulo solo tiene 2 ejes.</li></ol><h3>Ejemplo resuelto: Ejes de un triángulo isósceles</h3><ol><li>El eje pasa por el vértice entre los lados iguales y el punto medio de la base.</li><li>Es el único: 1 eje.</li></ol><div class="callout note"><strong>Idea clave: </strong>Un eje de simetría dobla la figura exactamente sobre sí misma. Pruébalo antes de contarlo.</div>
+<!-- extra:simetria-rangoli-escher -->
+<h2>Extra (opcional): Simetría en el arte: rangoli y Escher</h2>
+<div class="callout note"><strong>Extra opcional:</strong> esta sección amplía el tema con actividades sugeridas del syllabus. No forma parte del contenido obligatorio: hazla si te sobra tiempo o te pica la curiosidad.</div>
+<p>En la India, los <strong>rangoli</strong> son dibujos de colores en el suelo con simetría radial: un motivo se repite girando alrededor del centro. Si el motivo se repite 8 veces, el <strong>orden</strong> de simetría rotacional es 8 y cada giro es de 360° ÷ 8 = 45°. El artista neerlandés <strong>Escher</strong> llenó el plano con teselados de peces y pájaros que encajan sin huecos usando traslaciones, giros y reflexiones.</p>
+<h3>Mini-proyecto: tu rangoli de papel</h3>
+<ol><li>Dobla un círculo de papel en 8 sectores iguales (45° cada uno).</li><li>Dibuja un motivo en un sector y cálcalo girando o reflejando en los demás.</li><li>Comprueba: orden de giro 8 y 8 ejes de simetría si el motivo es simétrico.</li></ol>
+<figure class="diagram"><img src="images/extra-rangoli-escher.svg" alt="Cajas sobre rangoli, simetría de orden ocho y los teselados de Escher"><figcaption>Los rangoli indios y los grabados de Escher son matemáticas visuales: reflexión, rotación y traslación.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Un rangoli con orden de giro 8 se repite cada…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">30°</button>
+<button type="button" class="quiz-opt" data-correct="true">45°</button>
+<button type="button" class="quiz-opt">60°</button>
+<button type="button" class="quiz-opt">90°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 360° ÷ 8 = 45°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> Orden de giro 6 significa girar cada…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">45°</button>
+<button type="button" class="quiz-opt" data-correct="true">60°</button>
+<button type="button" class="quiz-opt">90°</button>
+<button type="button" class="quiz-opt">120°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 360° ÷ 6 = 60°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> En los teselados de Escher, las figuras encajan usando…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Solo colores</button>
+<button type="button" class="quiz-opt" data-correct="true">Traslaciones, giros y reflexiones</button>
+<button type="button" class="quiz-opt">Círculos</button>
+<button type="button" class="quiz-opt">Perspectiva</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Son transformaciones que conservan forma y tamaño.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Un motivo repetido 12 veces alrededor del centro gira cada…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">12°</button>
+<button type="button" class="quiz-opt" data-correct="true">30°</button>
+<button type="button" class="quiz-opt">36°</button>
+<button type="button" class="quiz-opt">45°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 360° ÷ 12 = 30°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Si un diseño tiene orden de giro 4, el giro menor que lo deja igual es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">45°</button>
+<button type="button" class="quiz-opt" data-correct="true">90°</button>
+<button type="button" class="quiz-opt">180°</button>
+<button type="button" class="quiz-opt">360°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 360° ÷ 4 = 90°.</div>
+</div>
+<!-- /extra:simetria-rangoli-escher -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios: construcciones y ejes de simetría</a><a class="next" href="06-proyecto-1.html" rel="next"><small>Siguiente →</small>Proyecto 1: Medallón de bisectrices</a></div></article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

@@ -50,10 +50,74 @@
 <li>160-170: 161, 165, 165 → frecuencia 3, marca 165.</li>
 <li>170-180: 170, 172, 178 → frecuencia 3, marca 175. Total: 8 datos ✓</li></ol></div>
 <div class="callout tip"><strong>El precio de agrupar:</strong> ya no sabes los valores exactos. Todo lo que calcules después (media, mediana) será una estimación, y hay que decirlo.</div>
+<!-- extra:s4-6p-simpson -->
+<h2>Extra (opcional): la paradoja de Simpson: cuando el total miente</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Datos reales de un estudio de cálculos renales: el tratamiento A curó al 93 % en casos leves (81/87) y al 73 % en graves (192/263); el B, al 87 % en leves (234/270) y al 69 % en graves (55/80). A gana en ambos grupos… pero en el total B gana: 289/350 ≈ 83 % frente a 273/350 = 78 %. ¿Cómo? A se aplicó sobre todo a casos graves y B a casos leves: la mezcla de grupos invierte la conclusión. Es la <strong>paradoja de Simpson</strong>.</p><p>Moraleja: antes de comparar totales, mira si los grupos mezclados tienen proporciones distintas. Estratificar (separar por gravedad) revela la verdad.</p>
+<figure class="diagram"><img src="images/extra-s4-6p-simpson.svg" alt="Tarjetas con un tratamiento que gana en casos leves y graves pero pierde en el total por la mezcla de grupos"><figcaption>Mezclar grupos con proporciones distintas puede invertir una comparación: estratifica antes de concluir.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Leves: A 81/87 ≈ 93,1 %; B 234/270 ≈ 86,7 %. Gana A.</li><li>Graves: A 192/263 ≈ 73,0 %; B 55/80 ≈ 68,8 %. Gana A.</li><li>Total: A 273/350 = 78 %; B 289/350 ≈ 82,6 %. Gana B porque B trató sobre todo casos leves.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> En el total, el tratamiento con mayor porcentaje de curación es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">A</button>
+<button type="button" class="quiz-opt" data-correct="true">B</button>
+<button type="button" class="quiz-opt">empate</button>
+<button type="button" class="quiz-opt">no se puede saber</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> B: 289/350 ≈ 83 % frente a 78 % de A.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> La paradoja ocurre porque…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">los datos están mal</button>
+<button type="button" class="quiz-opt" data-correct="true">los grupos se mezclan en proporciones distintas</button>
+<button type="button" class="quiz-opt">A es peor</button>
+<button type="button" class="quiz-opt">los porcentajes no se pueden comparar</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> A cargó con los casos graves; B, con los leves.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> La forma de evitar la trampa es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">mirar solo el total</button>
+<button type="button" class="quiz-opt" data-correct="true">estratificar: comparar dentro de cada grupo</button>
+<button type="button" class="quiz-opt">redondear más</button>
+<button type="button" class="quiz-opt">usar la moda</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Comparar leves con leves y graves con graves.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> 81/87 en porcentaje es aproximadamente…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">81 %</button>
+<button type="button" class="quiz-opt" data-correct="true">93 %</button>
+<button type="button" class="quiz-opt">87 %</button>
+<button type="button" class="quiz-opt">100 %</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 81/87 ≈ 0,931.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Un titular basado solo en el total diría…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">«A es mejor en todo»</button>
+<button type="button" class="quiz-opt" data-correct="true">«B cura más», ocultando la mezcla de casos</button>
+<button type="button" class="quiz-opt">«no hay datos»</button>
+<button type="button" class="quiz-opt">«empate técnico»</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El total esconde que B tuvo los casos fáciles.</div>
+</div>
+<!-- /extra:s4-6p-simpson -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

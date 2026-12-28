@@ -48,10 +48,74 @@
 <li>Términos: 1·x³ + 3·x²·2 + 3·x·2² + 1·2³.</li>
 <li>Simplifica: <strong>x³ + 6x² + 12x + 8</strong>. Comprobación con x = 1: 3³ = 27 y 1 + 6 + 12 + 8 = 27 ✓</li></ol></div>
 <div class="callout tip"><strong>Error típico:</strong> (a + b)ⁿ ≠ aⁿ + bⁿ. Los términos del medio, con los coeficientes de Pascal, son la mayor parte del desarrollo.</div>
+<!-- extra:s4-6p-historia-pascal -->
+<h2>Extra (opcional): el triángulo de Pascal antes de Pascal</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>El triángulo de coeficientes se conocía siglos antes de Pascal (siglo XVII): en China lo publicó Yang Hui (siglo XIII), en Persia se asocia a Omar Khayyam (siglo XI), en la India aparece en textos de combinatoria anteriores, y en Italia lo difundió Tartaglia. Pascal lo estudió a fondo y lo conectó con la probabilidad.</p><p>Sus filas esconden mucho: la fila n suma 2ⁿ, es simétrica, y cada número es la suma de los dos de encima. La fila 1 4 6 4 1 da los coeficientes de (a + b)⁴ y también cuenta de cuántas formas se pueden elegir k objetos de 4.</p>
+<figure class="diagram"><img src="images/extra-s4-6p-historia-pascal.svg" alt="Tarjetas con Yang Hui y Khayyam como antecedentes del triángulo de Pascal y la suma de una fila como potencia de dos"><figcaption>Un mismo triángulo descubierto en varias culturas: combinatoria, binomio y probabilidad.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Fila n = 4: 1 + 4 + 6 + 4 + 1 = 16 = 2⁴. Es (1 + 1)⁴ desarrollado.</li><li>Elegir 2 objetos de 4: el 6 central de la fila. Elegir 1 de 4: 4 formas; elegir 3: también 4, por simetría.</li><li>(a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴, con los coeficientes de la fila.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> El triángulo de coeficientes ya lo conocían…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">solo Pascal</button>
+<button type="button" class="quiz-opt" data-correct="true">Yang Hui en China y Khayyam en Persia, siglos antes</button>
+<button type="button" class="quiz-opt">los romanos</button>
+<button type="button" class="quiz-opt">nadie</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Pascal lo sistematizó; no lo inventó de la nada.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> La fila n = 5 suma…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">25</button>
+<button type="button" class="quiz-opt" data-correct="true">32</button>
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt">16</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 2⁵ = 32.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> De cuántas formas se eligen 2 objetos de 5?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt" data-correct="true">10</button>
+<button type="button" class="quiz-opt">20</button>
+<button type="button" class="quiz-opt">25</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Fila 1 5 10 10 5 1: el coeficiente central es 10.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> La simetría de cada fila refleja que elegir k de n es como…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">elegir n − k de n</button>
+<button type="button" class="quiz-opt">elegir k + 1</button>
+<button type="button" class="quiz-opt">no elegir ninguno</button>
+<button type="button" class="quiz-opt">elegir el doble</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Elegir los que entran equivale a elegir los que quedan fuera.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Cada número del triángulo es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">el producto de los de encima</button>
+<button type="button" class="quiz-opt" data-correct="true">la suma de los dos de encima</button>
+<button type="button" class="quiz-opt">el cuadrado del anterior</button>
+<button type="button" class="quiz-opt">un primo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es la regla de construcción.</div>
+</div>
+<!-- /extra:s4-6p-historia-pascal -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

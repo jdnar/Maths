@@ -27,8 +27,73 @@
 <tr><td>Prisma pentagonal</td><td>7</td><td>15</td><td>10</td></tr>
 </tbody></table></div>
 <div class="callout tip"><strong>Consejo:</strong> para contar aristas sin perderte, cuenta primero las de arriba, luego las de abajo y por último las verticales.</div>
+<!-- extra:solidos-platonicos -->
+<h2>Extra (opcional): Los cinco sólidos platónicos</h2>
+<div class="callout note"><strong>Extra opcional:</strong> esta sección amplía el tema con actividades sugeridas del syllabus. No forma parte del contenido obligatorio: hazla si te sobra tiempo o te pica la curiosidad.</div>
+<p>Un <strong>sólido platónico</strong> tiene todas las caras iguales, regulares, y el mismo número de caras en cada vértice. Solo existen cinco: tetraedro (4 triángulos), cubo (6 cuadrados), octaedro (8 triángulos), dodecaedro (12 pentágonos) e icosaedro (20 triángulos). Aparecen en dados, virus y cristales.</p>
+<h3>Ejemplo resuelto: comprobar Euler en el octaedro</h3>
+<ol><li>Octaedro: 6 vértices, 12 aristas y 8 caras.</li><li>Vértices − aristas + caras = 6 − 12 + 8 = 2 ✓</li><li>Lo mismo pasa en el dodecaedro: 20 − 30 + 12 = 2.</li></ol>
+<p><strong>Mini-proyecto:</strong> construye un octaedro con dos pirámides de base cuadrada unidas por la base y cuenta vértices, aristas y caras sin mirar la tabla.</p>
+<figure class="diagram"><img src="images/extra-solidos-platonicos.svg" alt="Cajas con los cinco sólidos platónicos y sus números de caras"><figcaption>Solo hay cinco sólidos con todas las caras iguales y regulares: los platónicos.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> ¿Cuántas caras tiene un icosaedro?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">12</button>
+<button type="button" class="quiz-opt" data-correct="true">20</button>
+<button type="button" class="quiz-opt">8</button>
+<button type="button" class="quiz-opt">30</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> «Icosa» significa veinte: 20 caras triangulares.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> Un dodecaedro tiene 20 vértices y 12 caras. ¿Cuántas aristas tiene si V − A + C = 2?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">30</button>
+<button type="button" class="quiz-opt">32</button>
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt">20</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 20 − A + 12 = 2, así que A = 30.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> ¿Qué sólido platónico tiene caras pentagonales?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Octaedro</button>
+<button type="button" class="quiz-opt">Cubo</button>
+<button type="button" class="quiz-opt" data-correct="true">Dodecaedro</button>
+<button type="button" class="quiz-opt">Tetraedro</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El dodecaedro tiene 12 caras que son pentágonos regulares.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> ¿Por qué un prisma triangular no es platónico?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Porque tiene 5 caras</button>
+<button type="button" class="quiz-opt" data-correct="true">Porque sus caras no son todas iguales</button>
+<button type="button" class="quiz-opt">Porque no cumple Euler</button>
+<button type="button" class="quiz-opt">Porque es demasiado grande</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Mezcla triángulos y rectángulos: las caras no son todas iguales.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> En un tetraedro, V − A + C vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0</button>
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt" data-correct="true">2</button>
+<button type="button" class="quiz-opt">4</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 4 vértices − 6 aristas + 4 caras = 2, como en todos los platónicos.</div>
+</div>
+<!-- /extra:solidos-platonicos -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios: cuerpos 3D</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

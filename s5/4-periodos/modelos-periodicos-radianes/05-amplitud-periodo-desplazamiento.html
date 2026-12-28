@@ -11,5 +11,69 @@
    <li><strong>Periodo = 2π/b</strong>: cuánto tarda en repetirse. Si b = 2, el periodo es π (se repite el doble de rápido).</li>
    <li><strong>c</strong>: desplazamiento horizontal (la onda se mueve −c; ojo con el signo).</li>
    <li><strong>d</strong>: línea media, el valor alrededor del que oscila. Máximo = d + |a|, mínimo = d − |a|.</li></ul><figure class="diagram"><img src="images/amplitud-periodo.svg" alt="Gráfica de y igual a 3 seno x con amplitud y periodo marcados"><figcaption>y = 3·sen x: amplitud 3 y periodo 2π.</figcaption></figure><h3>Ejemplo resuelto: leer y = 2·sen(3x) + 1</h3><ol><li>Amplitud 2, línea media y = 1: máximo 3, mínimo −1.</li><li>Periodo: 2π/3 ≈ 2,09. La onda se repite tres veces en cada 2π.</li></ol><figure class="diagram"><img src="images/desplazamiento-seno.svg" alt="Senoide desplazada a la derecha y hacia arriba"><figcaption>y = 2·sen(x − π/2) + 1: desplazada π/2 a la derecha y 1 hacia arriba respecto de y = 2·sen x.</figcaption></figure><h3>Ejemplo resuelto: leer y = 2·sen(x − π/2) + 1</h3><ol><li>Amplitud 2, periodo 2π, línea media y = 1 (máximo 3, mínimo −1).</li><li>El «− π/2» dentro desplaza la onda π/2 a la derecha: donde sen x empezaba en x = 0, esta empieza en x = π/2.</li></ol><div class="callout important"><strong>Idea clave:</strong> para construir un modelo desde datos: d es la media entre máximo y mínimo, a es la mitad de la diferencia, el periodo se lee del fenómeno (12 h, 24 h, 12 meses…) y c se ajusta para que la onda empiece donde debe.</div>
+<!-- extra:s5-4p-depredador-presa -->
+<h2>Extra (opcional): depredador y presa: dos senos desfasados</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Las poblaciones de <strong>presa</strong> (conejos) y <strong>depredador</strong> (linces) oscilan como dos senos con el mismo periodo pero <strong>desfasados</strong>: primero abundan las presas, después crecen los depredadores que se alimentan de ellas, luego caen las presas y tras ellas los depredadores. El desfase típico es un cuarto de periodo.</p><p>Si el periodo es de 12 años y las presas alcanzan el máximo en el año 3, los depredadores lo alcanzan hacia el año 6: 3 años después, un cuarto de periodo.</p>
+<figure class="diagram"><img src="images/extra-s5-4p-depredador-presa.svg" alt="Tarjetas con el máximo de presas en el año 3, el de depredadores en el año 6 y un periodo común de 12 años"><figcaption>Dos modelos periódicos con el mismo periodo y un desfase que cuenta la historia ecológica.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Presas: P(t) = 1000 + 600·sen(πt/6 − π/2)… en forma simple, máximo en t = 3 y mínimo en t = 9.</li><li>Depredadores: máximo en t = 6, cuando aún queda comida pero ya escasea; mínimo en t = 12.</li><li>El desfase de 3 años es 12/4: un cuarto de periodo, típico en estos sistemas.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Si las presas tienen el máximo en el año 3 y el periodo es 12, el siguiente máximo es en el año…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">9</button>
+<button type="button" class="quiz-opt" data-correct="true">15</button>
+<button type="button" class="quiz-opt">6</button>
+<button type="button" class="quiz-opt">12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3 + 12 = 15: un periodo después.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> El desfase entre presas y depredadores es de…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">medio periodo</button>
+<button type="button" class="quiz-opt" data-correct="true">un cuarto de periodo</button>
+<button type="button" class="quiz-opt">un periodo entero</button>
+<button type="button" class="quiz-opt">cero</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3 años de 12: un cuarto.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> Los depredadores alcanzan su mínimo cuando…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">las presas están en su máximo</button>
+<button type="button" class="quiz-opt" data-correct="true">las presas llevan tiempo escaseando</button>
+<button type="button" class="quiz-opt">nunca</button>
+<button type="button" class="quiz-opt">al mismo tiempo que las presas</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Sin comida, la población cae con retraso respecto a la presa.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Ambas poblaciones se modelan con…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">rectas</button>
+<button type="button" class="quiz-opt" data-correct="true">funciones seno con el mismo periodo</button>
+<button type="button" class="quiz-opt">exponenciales</button>
+<button type="button" class="quiz-opt">parábolas</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Oscilan: seno con igual periodo y distinto desplazamiento.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Si el periodo fuera de 10 años, el desfase típico sería de…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">5 años</button>
+<button type="button" class="quiz-opt" data-correct="true">2,5 años</button>
+<button type="button" class="quiz-opt">10 años</button>
+<button type="button" class="quiz-opt">1 año</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Un cuarto de 10 es 2,5.</div>
+</div>
+<!-- /extra:s5-4p-depredador-presa -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1.html" rel="next"><small>Siguiente →</small>Proyecto 1: El calendario de mareas de tu puerto</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

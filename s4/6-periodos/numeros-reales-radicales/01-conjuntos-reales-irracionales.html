@@ -109,6 +109,132 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> 1 + 2 + 3 + 4 + 5 = 15.</div>
 </div>
 <!-- /refuerzo:reaud-s4-6p-primos-delta-sigma -->
+<!-- extra:s4-6p-primos-misteriosos -->
+<h2>Extra (opcional): el misterio de los primos: Mersenne, Bertrand y Ulam</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Los primos esconden preguntas abiertas. Un <strong>primo de Mersenne</strong> es de la forma 2ᵖ − 1 con p primo: 2⁵ − 1 = 31 es primo, pero 2¹¹ − 1 = 2047 = 23·89 no. El <strong>postulado de Bertrand</strong> (hoy teorema) dice que entre n y 2n siempre hay un primo. La <strong>espiral de Ulam</strong> escribe los números en espiral y marca los primos: aparecen diagonales sospechosas que nadie ha explicado del todo. Y conjeturas como la de Hardy-Littlewood sobre patrones de primos siguen sin demostrar.</p>
+<figure class="diagram"><img src="images/extra-s4-6p-primos-misteriosos.svg" alt="Tarjetas con un primo de Mersenne, el postulado de Bertrand y la espiral de Ulam"><figcaption>Descomponer en primos es rutina; entender cómo se reparten los primos es investigación abierta.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Entre 10 y 20 hay primos de sobra: 11, 13, 17 y 19. Bertrand garantiza al menos uno entre n y 2n para n ≥ 1.</li><li>2¹¹ − 1 = 2047 = 23 × 89: que el exponente sea primo no basta para que 2ᵖ − 1 lo sea.</li><li>En la espiral de Ulam, los primos se alinean en diagonales que corresponden a polinomios como n² + n + 41, ricos en primos.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> 2⁷ − 1 vale… y es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">127, primo de Mersenne</button>
+<button type="button" class="quiz-opt">129, compuesto</button>
+<button type="button" class="quiz-opt">63, primo</button>
+<button type="button" class="quiz-opt">255, compuesto</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 128 − 1 = 127, que es primo.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> Entre 25 y 50, Bertrand garantiza…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">ningún primo</button>
+<button type="button" class="quiz-opt" data-correct="true">al menos un primo</button>
+<button type="button" class="quiz-opt">exactamente un primo</button>
+<button type="button" class="quiz-opt">que 49 es primo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Al menos uno entre n y 2n; en realidad hay varios: 29, 31, 37…</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> 2¹¹ − 1 = 2047 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">primo</button>
+<button type="button" class="quiz-opt" data-correct="true">23 × 89, compuesto</button>
+<button type="button" class="quiz-opt">una potencia de 2</button>
+<button type="button" class="quiz-opt">divisible entre 11</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 2047 = 23·89: exponente primo no garantiza primo de Mersenne.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> La espiral de Ulam muestra…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">que no hay primos grandes</button>
+<button type="button" class="quiz-opt" data-correct="true">diagonales ricas en primos sin explicación completa</button>
+<button type="button" class="quiz-opt">la demostración de Bertrand</button>
+<button type="button" class="quiz-opt">primos pares</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Patrones visuales que siguen intrigando.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Una conjetura es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">un teorema demostrado</button>
+<button type="button" class="quiz-opt" data-correct="true">una afirmación creída cierta pero sin demostración</button>
+<button type="button" class="quiz-opt">un error</button>
+<button type="button" class="quiz-opt">una definición</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Como las de Hardy-Littlewood sobre patrones de primos.</div>
+</div>
+<!-- /extra:s4-6p-primos-misteriosos -->
+<!-- extra:s4-6p-division-cero -->
+<h2>Extra (opcional): la falacia de dividir entre cero</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>«Demostración» de que 1 = 2: sea a = b. Entonces a² = ab; a² − b² = ab − b²; (a − b)(a + b) = b(a − b); cancelando (a − b): a + b = b; con a = b = 1: 2 = 1. El truco está en cancelar a − b, que vale <strong>cero</strong>: dividir entre cero no está definido. Si x/0 fuera un número c, debería cumplir c·0 = x, imposible si x ≠ 0; y 0/0 cumpliría cualquier c, así que tampoco es un número.</p><p>Cerca de cero sí pasa algo: 1/x crece sin límite por la derecha y decrece sin límite por la izquierda. Eso es una asíntota, no un valor.</p>
+<figure class="diagram"><img src="images/extra-s4-6p-division-cero.svg" alt="Tarjetas con el paso falso de cancelar a menos b que vale cero y el comportamiento de 1/x cerca de cero"><figcaption>Toda «demostración» de que 1 = 2 esconde una división entre cero.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>En la falacia, el paso ilegal es pasar de (a − b)(a + b) = b(a − b) a a + b = b: se divide entre a − b = 0.</li><li>1/0,1 = 10; 1/0,01 = 100; 1/0,001 = 1000: crece sin tope, sin llegar a ningún «valor en 0».</li><li>0/0 no es 1 ni 0: cualquier c cumple c·0 = 0, así que no hay un único candidato.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> El paso falso de la falacia 1 = 2 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">elevar al cuadrado</button>
+<button type="button" class="quiz-opt" data-correct="true">cancelar el factor a − b, que es cero</button>
+<button type="button" class="quiz-opt">sumar b</button>
+<button type="button" class="quiz-opt">usar letras</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Cancelar es dividir; entre cero no se puede.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> 5/0 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0</button>
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt" data-correct="true">no está definido</button>
+<button type="button" class="quiz-opt">infinito como número</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Ningún c cumple c·0 = 5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> 0/0 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt">0</button>
+<button type="button" class="quiz-opt" data-correct="true">indeterminado: no es un número</button>
+<button type="button" class="quiz-opt">∞</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Todo c cumple c·0 = 0: no hay valor único.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Cuando x se acerca a 0 por la derecha, 1/x…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">tiende a 0</button>
+<button type="button" class="quiz-opt" data-correct="true">crece sin límite</button>
+<button type="button" class="quiz-opt">vale 1</button>
+<button type="button" class="quiz-opt">se hace negativo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 1/0,001 = 1000 y sigue creciendo.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Si (a − b)·c = (a − b)·d y a ≠ b, entonces…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">c = d</button>
+<button type="button" class="quiz-opt">nada se puede concluir</button>
+<button type="button" class="quiz-opt">c = −d</button>
+<button type="button" class="quiz-opt">a = b</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Con factor no nulo sí se puede cancelar.</div>
+</div>
+<!-- /extra:s4-6p-division-cero -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>

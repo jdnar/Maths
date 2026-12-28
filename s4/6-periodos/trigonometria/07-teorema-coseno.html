@@ -50,10 +50,74 @@
 
 <div class="callout tip"><strong>Qué teorema uso?</strong> ¿Conoces un lado y su ángulo opuesto? Teorema del seno. ¿Dos lados y el ángulo entre ellos, o los tres lados? Teorema del coseno.</div>
 
+<!-- extra:s4-6p-ternas-lunulas -->
+<h2>Extra (opcional): ternas pitagóricas y las lúnulas de Hipócrates</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Una <strong>terna pitagórica</strong> son tres enteros con a² + b² = c². La fórmula de Euclides las genera: con m &gt; n, a = m² − n², b = 2mn, c = m² + n². Con m = 3, n = 2: 5, 12, 13. El árbol pitagórico y la espiral de Teodoro (triángulos rectángulos de cateto 1 encadenados: hipotenusas √2, √3, √4…) son el arte que nace del teorema.</p><p>Las <strong>lúnulas de Hipócrates</strong> son regiones en forma de luna entre semicírculos sobre los lados de un triángulo rectángulo: su área total es exactamente el área del triángulo, aunque el borde sea curvo. Fue un primer paso hacia cuadrar el círculo… que resultó imposible.</p>
+<figure class="diagram"><img src="images/extra-s4-6p-ternas-lunulas.svg" alt="Tarjetas con la fórmula de Euclides para ternas pitagóricas, la espiral de Teodoro y las lúnulas de Hipócrates"><figcaption>Del teorema salen ternas infinitas, una espiral de raíces y lunas con área exacta.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>m = 4, n = 1: a = 15, b = 8, c = 17. Comprobación: 225 + 64 = 289 = 17² ✓</li><li>Espiral de Teodoro: hipotenusas √2, √3, √4 = 2, √5… cada triángulo añade un cateto de 1.</li><li>Lúnulas sobre un triángulo de catetos 3 y 4 (área 6): las dos lunas suman área 6 exactamente.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Con m = 2, n = 1, la fórmula de Euclides da…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">3, 4, 5</button>
+<button type="button" class="quiz-opt">5, 12, 13</button>
+<button type="button" class="quiz-opt">2, 3, 4</button>
+<button type="button" class="quiz-opt">6, 8, 10</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> a = 4 − 1 = 3, b = 4, c = 4 + 1 = 5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> ¿Cuál es una terna pitagórica?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">4, 5, 6</button>
+<button type="button" class="quiz-opt" data-correct="true">9, 12, 15</button>
+<button type="button" class="quiz-opt">7, 8, 9</button>
+<button type="button" class="quiz-opt">10, 11, 12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 81 + 144 = 225 = 15²: es 3-4-5 por 3.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> En la espiral de Teodoro, la tercera hipotenusa es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">√3</button>
+<button type="button" class="quiz-opt" data-correct="true">√4 = 2</button>
+<button type="button" class="quiz-opt">√5</button>
+<button type="button" class="quiz-opt">3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> √2, √3, √4: cada paso suma 1 al cuadrado.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> El área total de las lúnulas de Hipócrates es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">π veces el triángulo</button>
+<button type="button" class="quiz-opt" data-correct="true">exactamente el área del triángulo</button>
+<button type="button" class="quiz-opt">imposible de calcular</button>
+<button type="button" class="quiz-opt">el doble del triángulo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Las áreas curvas se cancelan con Pitágoras.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Cuadrar el círculo con regla y compás es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">fácil</button>
+<button type="button" class="quiz-opt" data-correct="true">imposible, demostrado en el siglo XIX</button>
+<button type="button" class="quiz-opt">posible con lúnulas</button>
+<button type="button" class="quiz-opt">un ejercicio de S4</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Las lúnulas sí se cuadran; el círculo, no.</div>
+</div>
+<!-- /extra:s4-6p-ternas-lunulas -->
 <div class="pager"><a class="prev" href="06-proyecto-1-altura.html" rel="prev"><small>← Anterior</small>Proyecto 1: la altura inaccesible</a><a class="next" href="08-proyecto-2-triangulacion.html" rel="next"><small>Siguiente →</small>Proyecto 2: triangula tu barrio</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

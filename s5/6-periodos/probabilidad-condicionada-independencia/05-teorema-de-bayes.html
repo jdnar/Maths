@@ -7,5 +7,69 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S5 · 6 periodos</a><p class="course-name">Probabilidad condicionada e independencia</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-condicionada-tablas.html"><span>1. Probabilidad condicionada y tablas</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li><li class="k-theory"><a href="03-arboles-probabilidad-total.html"><span>2. Árboles y probabilidad total</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li><li class="k-theory"><a href="05-teorema-de-bayes.html" class="active" aria-current="page"><span>3. El teorema de Bayes, paso a paso</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: Control de calidad con Bayes</span></a></li><li class="k-theory"><a href="07-independencia-excluyentes.html"><span>4. Independencia frente a exclusión</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: Interpretar un test diagnóstico</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Encuesta en el cole: tabla de contingencia</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside>
 <main class="content"><article><p class="crumb">S5 · 6 periodos · Probabilidad condicionada e independencia</p><h1>3. El teorema de Bayes, paso a paso</h1>
 <p>El <strong>teorema de Bayes</strong> invierte el condicionamiento: si conoces P(defectuosa | M2) y quieres P(M2 | defectuosa), Bayes lo da como P(M2|def) = P(M2)·P(def|M2)/P(def), donde el denominador es la probabilidad total. Es la herramienta para diagnosticar causas a partir de efectos.</p><figure class="diagram"><img src="images/bayes.svg" alt="Comparación de defectuosas procedentes de cada máquina"><figcaption>Aunque M2 produce menos, aporta el 62,5 % de las defectuosas.</figcaption></figure><h3>Ejemplo resuelto: ¿de qué máquina vino la defectuosa?</h3><ol><li>P(M2 | defectuosa) = 0,020/0,032 = 0,625: el 62,5 % de las defectuosas vienen de M2.</li><li>P(M1 | defectuosa) = 0,012/0,032 = 0,375. Suman 1, como debe ser.</li></ol><figure class="diagram"><img src="images/test-medico.svg" alt="Verdaderos y falsos positivos en un test médico"><figcaption>Con enfermedad rara, la mayoría de positivos son falsos: la tasa base manda.</figcaption></figure><h3>Ejemplo resuelto: el test médico que sorprende</h3><ol><li>Enfermedad con prevalencia del 1 %; test con sensibilidad del 90 % y falsos positivos del 5 %.</li><li>P(enfermo y +) = 0,01·0,90 = 0,009. P(sano y +) = 0,99·0,05 = 0,0495.</li><li>P(enfermo | +) = 0,009/(0,009 + 0,0495) ≈ 0,154: solo un 15 % de los positivos están enfermos.</li><li>La clave es la tasa base: hay muchos más sanos que enfermos.</li></ol><div class="callout note"><strong>Falacia de la tasa base:</strong> ignorar lo rara que es la enfermedad lleva a sobreestimar lo que significa un positivo.</div>
+<!-- extra:s5-6p-monty-hall -->
+<h2>Extra (opcional): el problema de Monty Hall</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>En un concurso hay tres puertas: tras una, un coche; tras las otras, cabras. Eliges una. El presentador, que sabe dónde está el coche, abre otra puerta con cabra y te ofrece cambiar. ¿Conviene? Sí: cambiar gana con probabilidad <strong>2/3</strong> y quedarse, con 1/3. Tu primera elección acertaba con probabilidad 1/3; en el 2/3 restante el coche está en la otra puerta cerrada, porque el presentador nunca abre la del coche ni la tuya.</p><p>La clave es que la información del presentador no es aleatoria: condiciona. Simularlo 300 veces con un programa lo deja clarísimo: cambiar gana unas 200.</p>
+<figure class="diagram"><img src="images/extra-s5-6p-monty-hall.svg" alt="Tarjetas con las probabilidades de quedarse y cambiar en el problema de Monty Hall"><figcaption>Cambiar de puerta duplica la probabilidad de ganar: la información del presentador condiciona.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Casos: eliges la del coche (1/3): cambiar pierde. Eliges una cabra (2/3): el presentador abre la otra cabra y cambiar gana.</li><li>Total: P(ganar cambiando) = 2/3 ≈ 0,667; P(ganar quedándose) = 1/3.</li><li>Simulación mental extrema: con 100 puertas, eliges una (1 %); el presentador abre 98 cabras. Cambiar a la restante gana el 99 % de las veces.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> La probabilidad de ganar cambiando es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1/2</button>
+<button type="button" class="quiz-opt" data-correct="true">2/3</button>
+<button type="button" class="quiz-opt">1/3</button>
+<button type="button" class="quiz-opt">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Solo pierdes cambiando si tu primera elección ya era el coche: 1/3.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> La probabilidad de que tu primera elección fuera el coche es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">2/3</button>
+<button type="button" class="quiz-opt" data-correct="true">1/3</button>
+<button type="button" class="quiz-opt">1/2</button>
+<button type="button" class="quiz-opt">depende del presentador</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Una de tres puertas, antes de ninguna información.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> Con 100 puertas y 98 cabras abiertas, cambiar gana con probabilidad…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1/2</button>
+<button type="button" class="quiz-opt" data-correct="true">99 %</button>
+<button type="button" class="quiz-opt">1 %</button>
+<button type="button" class="quiz-opt">50 %</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Tu puerta tenía 1 %; la otra concentra el 99 % restante.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> El razonamiento «quedan dos puertas, 50-50» falla porque…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">las puertas no son equiprobables tras la información del presentador</button>
+<button type="button" class="quiz-opt">hay cabras</button>
+<button type="button" class="quiz-opt">el presentador miente</button>
+<button type="button" class="quiz-opt">no falla</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La apertura no es aleatoria: condiciona las probabilidades.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Si el presentador abriera una puerta al azar y saliera cabra, cambiar…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">seguiría ganando 2/3</button>
+<button type="button" class="quiz-opt" data-correct="true">ganaría 1/2: la información sería distinta</button>
+<button type="button" class="quiz-opt">perdería seguro</button>
+<button type="button" class="quiz-opt">no se puede analizar</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Sin saber, la simetría vuelve: 50-50. El detalle importa.</div>
+</div>
+<!-- /extra:s5-6p-monty-hall -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1.html" rel="next"><small>Siguiente →</small>Proyecto 1: Control de calidad con Bayes</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

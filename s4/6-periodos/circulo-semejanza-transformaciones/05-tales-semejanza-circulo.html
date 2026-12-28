@@ -109,6 +109,69 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> Es el teorema de Tales sobre el círculo: el ángulo en la semicircunferencia es recto.</div>
 </div>
 <!-- /refuerzo:reaud-s4-6p-triangulo-rectangulo-circulo -->
+<!-- extra:s4-6p-sierpinski-areas -->
+<h2>Extra (opcional): fractales y semejanza: Sierpinski con áreas y volúmenes</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>El <strong>triángulo de Sierpinski</strong> quita el triángulo central (puntos medios, razón 1/2) y repite en los tres restantes. Cada paso: número de triángulos ×3, lado ×1/2, área total ×3/4. Tras n pasos quedan 3ⁿ triángulos y área (3/4)ⁿ de la inicial. Su versión tridimensional, el tetraedro de Sierpinski, conserva 4 copias de razón 1/2: el volumen se multiplica por 4·(1/8) = 1/2 en cada paso.</p><p>La semejanza manda: longitudes ×k, áreas ×k², volúmenes ×k³. En un fractal, el número de copias compite con la escala, y de esa competencia nace su dimensión fraccionaria.</p>
+<figure class="diagram"><img src="images/extra-s4-6p-sierpinski-areas.svg" alt="Tarjetas con las tres copias de razón un medio del triángulo de Sierpinski, el área que se multiplica por tres cuartos y el tetraedro cuyo volumen se divide entre dos"><figcaption>Copias que se multiplican contra escala que se divide: el corazón de los fractales.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Paso 2 del triángulo: 9 triángulos de lado 1/4; área 9/16 de la original.</li><li>Tetraedro paso 1: 4 tetraedros de arista mitad; volumen total 4/8 = 1/2 del original.</li><li>Tras 4 pasos del triángulo el área es (3/4)⁴ = 81/256 ≈ 0,32 de la inicial.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Tras 3 pasos del triángulo de Sierpinski quedan…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">9 triángulos</button>
+<button type="button" class="quiz-opt" data-correct="true">27 triángulos</button>
+<button type="button" class="quiz-opt">12 triángulos</button>
+<button type="button" class="quiz-opt">64 triángulos</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3³ = 27.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> El área tras 2 pasos es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">3/4</button>
+<button type="button" class="quiz-opt" data-correct="true">9/16</button>
+<button type="button" class="quiz-opt">1/4</button>
+<button type="button" class="quiz-opt">1/2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (3/4)² = 9/16.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> En el tetraedro de Sierpinski, el volumen por paso se multiplica por…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">3/4</button>
+<button type="button" class="quiz-opt" data-correct="true">1/2</button>
+<button type="button" class="quiz-opt">1/8</button>
+<button type="button" class="quiz-opt">4</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 4 copias de volumen 1/8: 4/8 = 1/2.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Si las longitudes se multiplican por k, las áreas por…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">k</button>
+<button type="button" class="quiz-opt" data-correct="true">k²</button>
+<button type="button" class="quiz-opt">k³</button>
+<button type="button" class="quiz-opt">2k</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Áreas ×k² y volúmenes ×k³.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Tras muchos pasos, el área del triángulo de Sierpinski…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">tiende a 0</button>
+<button type="button" class="quiz-opt">tiende a 1/2</button>
+<button type="button" class="quiz-opt">se estabiliza en 3/4</button>
+<button type="button" class="quiz-opt">crece</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (3/4)ⁿ → 0.</div>
+</div>
+<!-- /extra:s4-6p-sierpinski-areas -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-noria-arco-sector.html" rel="next"><small>Siguiente →</small>Proyecto 1: La noria: arcos y sectores</a></div>
 </article>
 </main>

@@ -22,8 +22,73 @@
 <figure class="diagram"><img src="images/grafica-sucesion.svg" alt="Gráfica con puntos en (1, 3), (2, 5), (3, 7), (4, 9) y (5, 11)"><figcaption>Los puntos suben en línea recta: la sucesión crece siempre igual.</figcaption></figure>
 
 <div class="callout tip"><strong>Consejo:</strong> para encontrar el término general, mira primero cuánto crece la sucesión: ese número multiplica a la n. Después ajusta sumando o restando hasta que cuadre con el primer término.</div>
+<!-- extra:sucesiones-vida-real-hoja-calculo -->
+<h2>Extra (opcional): Sucesiones en la vida real y hoja de cálculo</h2>
+<div class="callout note"><strong>Extra opcional:</strong> esta sección amplía el tema con actividades sugeridas del syllabus. No forma parte del contenido obligatorio: hazla si te sobra tiempo o te pica la curiosidad.</div>
+<p>Las sucesiones lineales están por todas partes: filas de butacas que crecen, ahorros semanales, tarifas por kilómetro. Si la primera fila de un cine tiene 12 butacas y cada fila añade 3, la sucesión es 12, 15, 18, … con término general <strong>3n + 9</strong>: la fila 20 tiene 3 × 20 + 9 = 69 butacas.</p>
+<p>Con una <strong>hoja de cálculo</strong> generas términos sin esfuerzo: escribe n en una columna y la fórmula <em>=3*A2+9</em> en la siguiente, y cópiala hacia abajo. Cambia el 3 y el 9 y observa cómo cambia la gráfica: eso es experimentar con el término general.</p>
+<h3>Mini-proyecto: caza de sucesiones</h3>
+<ol><li>Encuentra un patrón lineal real (escalones, baldosas, precios) y anota tres términos.</li><li>Escribe su término general y predice el término 50.</li><li>Comprueba la predicción con una hoja de cálculo o con la gráfica.</li></ol>
+<figure class="diagram"><img src="images/extra-sucesiones-reales.svg" alt="Cajas con las butacas por fila de un cine, su término general y el uso de una hoja de cálculo"><figcaption>Las sucesiones lineales aparecen en filas de butacas, tarifas y ahorros; la hoja de cálculo genera términos copiando una fórmula.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Filas de 12, 15, 18, … butacas. ¿Cuántas tiene la fila 20 si el término es 3n + 9?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">60</button>
+<button type="button" class="quiz-opt" data-correct="true">69</button>
+<button type="button" class="quiz-opt">72</button>
+<button type="button" class="quiz-opt">51</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3 × 20 + 9 = 69.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> Ahorras 4 € cada semana y empiezas con 2 €. Tras 10 semanas tienes…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">40 €</button>
+<button type="button" class="quiz-opt" data-correct="true">42 €</button>
+<button type="button" class="quiz-opt">14 €</button>
+<button type="button" class="quiz-opt">60 €</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Término general 4n + 2: 4 × 10 + 2 = 42 €.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> En la hoja de cálculo, la fórmula =3*A2+9 sirve para…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Sumar 3 y 9</button>
+<button type="button" class="quiz-opt" data-correct="true">Calcular el término según el valor de n en A2</button>
+<button type="button" class="quiz-opt">Dibujar un triángulo</button>
+<button type="button" class="quiz-opt">Ordenar datos</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Sustituye n por el contenido de A2 en el término general 3n + 9.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Una sucesión tiene término general 5n − 3. Su término 7 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">32</button>
+<button type="button" class="quiz-opt">35</button>
+<button type="button" class="quiz-opt">38</button>
+<button type="button" class="quiz-opt">27</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 5 × 7 − 3 = 32.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> ¿Cuál de estas situaciones es una sucesión lineal?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Duplicar bacterias cada hora</button>
+<button type="button" class="quiz-opt" data-correct="true">Añadir 3 butacas por fila</button>
+<button type="button" class="quiz-opt">Elevar al cuadrado</button>
+<button type="button" class="quiz-opt">Mitad cada día</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Añadir siempre la misma cantidad es lineal; duplicar o partir por la mitad no.</div>
+</div>
+<!-- /extra:sucesiones-vida-real-hoja-calculo -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios: sucesiones y ecuaciones</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios: patrones y álgebra</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

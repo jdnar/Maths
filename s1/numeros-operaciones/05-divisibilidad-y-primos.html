@@ -29,8 +29,73 @@
 <div class="callout note"><strong>Idea clave:</strong> el 2 es el único número primo par. Todos los demás pares son divisibles entre 2, así que son compuestos.</div>
 
 <figure class="diagram"><img src="images/divisores-24.svg" alt="Parejas de divisores de 24: 1 por 24, 2 por 12, 3 por 8 y 4 por 6"><figcaption>Los divisores de 24 aparecen en parejas que multiplican hasta dar 24.</figcaption></figure>
+<!-- extra:divisibilidad-9-11-25-criba -->
+<h2>Extra (opcional): Más criterios y la criba de Eratóstenes</h2>
+<div class="callout note"><strong>Extra opcional:</strong> esta sección amplía el tema con actividades sugeridas del syllabus. No forma parte del contenido obligatorio: hazla si te sobra tiempo o te pica la curiosidad.</div>
+<p>Además de los criterios obligatorios (2, 3, 5 y 10), hay otros muy útiles. <strong>Por 9:</strong> la suma de las cifras es múltiplo de 9 (738: 7 + 3 + 8 = 18, así que 738 es divisible por 9). <strong>Por 11:</strong> la suma alternada de cifras, restando y sumando, da 0, 11, 22… (2728: 8 − 2 + 7 − 2 = 11, divisible por 11). <strong>Por 25, 50 o 100</strong> basta mirar las dos últimas cifras: 1375 acaba en 75, divisible por 25; 1350 acaba en 50, divisible por 50 (y por 25).</p>
+<p>La <strong>criba de Eratóstenes</strong> encuentra todos los primos hasta, por ejemplo, 100: escribe los números, conserva el 2 y tacha sus múltiplos, conserva el 3 y tacha sus múltiplos, y sigue con el 5, el 7… Los que quedan sin tachar son primos. Hoy los primos enormes protegen mensajes y pagos en internet (criptografía): multiplicar dos primos gigantes es fácil, pero deshacer el producto es lentísimo.</p>
+<h3>Mini-proyecto: tu criba hasta 100</h3>
+<ol><li>Escribe del 2 al 100 en una tabla de 10 columnas.</li><li>Tacha múltiplos de 2, 3, 5 y 7 (no necesitas seguir: 11 × 11 ya pasa de 100).</li><li>Comprueba que quedan 25 primos y que el mayor es 97.</li></ol>
+<figure class="diagram"><img src="images/extra-divisibilidad-criba.svg" alt="Cajas con los criterios de divisibilidad por 9, 11, 25, 50 y 100 y la idea de la criba de Eratóstenes"><figcaption>Los criterios extra evitan hacer la división completa; la criba encuentra todos los primos hasta un límite.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> ¿Es 864 divisible por 9?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">No, porque es par</button>
+<button type="button" class="quiz-opt" data-correct="true">Sí: 8 + 6 + 4 = 18</button>
+<button type="button" class="quiz-opt">Sí: acaba en 4</button>
+<button type="button" class="quiz-opt">No: la suma da 17</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La suma de cifras es 18, múltiplo de 9, así que 864 ÷ 9 = 96.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> Un número acaba en 75. Seguro que es divisible por…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">50</button>
+<button type="button" class="quiz-opt">100</button>
+<button type="button" class="quiz-opt" data-correct="true">25</button>
+<button type="button" class="quiz-opt">11</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Las dos últimas cifras, 75, son múltiplo de 25.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> ¿Cuál de estos números es divisible por 50?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">1350</button>
+<button type="button" class="quiz-opt">1375</button>
+<button type="button" class="quiz-opt">1305</button>
+<button type="button" class="quiz-opt">1310</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Acaba en 50: 1350 ÷ 50 = 27. Acabar en 00 también serviría.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> En la criba hasta 30, tras tachar múltiplos de 2, 3 y 5, el siguiente primo que se conserva es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">9</button>
+<button type="button" class="quiz-opt">11</button>
+<button type="button" class="quiz-opt" data-correct="true">7</button>
+<button type="button" class="quiz-opt">15</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El 7 no fue tachado: es primo y se tachan después sus múltiplos 14, 21 y 28.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> ¿Por qué 91 no es primo?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Porque es impar</button>
+<button type="button" class="quiz-opt" data-correct="true">Porque 91 = 7 × 13</button>
+<button type="button" class="quiz-opt">Porque acaba en 1</button>
+<button type="button" class="quiz-opt">Sí es primo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 91 = 7 × 13. Que un número sea impar no basta para ser primo.</div>
+</div>
+<!-- /extra:divisibilidad-9-11-25-criba -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios: operaciones con orden</a><a class="next" href="06-proyecto-1-fiesta-de-la-clase.html" rel="next"><small>Siguiente →</small>Proyecto 1: La fiesta de la clase</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

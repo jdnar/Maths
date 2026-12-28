@@ -70,6 +70,69 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> √(25 + 144) = √169 = 13.</div>
 </div>
 <!-- /refuerzo:reaud-s5-6p-base-ortonormal -->
+<!-- extra:s5-6p-vectores-videojuegos -->
+<h2>Extra (opcional): vectores en los videojuegos</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Un personaje de videojuego es, por dentro, vectores: posición, velocidad y dirección de mirada. Cada fotograma actualiza la posición sumando velocidad × tiempo: si está en (2, 3) con velocidad (4, −1) unidades/s, a los 2 s estará en (2, 3) + 2·(4, −1) = (10, 1). El <strong>producto escalar</strong> decide si un enemigo «te ve»: si el ángulo entre su mirada y el vector hacia ti es pequeño, el producto escalar normalizado (el coseno) es cercano a 1.</p><p>Normalizar un vector (dividirlo entre su módulo) da la dirección pura; multiplicar por la velocidad deseada da el movimiento. Así se programan persecuciones, rebotes y cámaras.</p>
+<figure class="diagram"><img src="images/extra-s5-6p-vectores-videojuegos.svg" alt="Tarjetas con la actualización de posición sumando velocidad por tiempo y el producto escalar para el campo de visión"><figcaption>Posición, velocidad y mirada: el motor del juego es álgebra vectorial.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Movimiento: (2, 3) + 2·(4, −1) = (10, 1) tras 2 segundos.</li><li>Dirección de (3, 4): módulo 5; vector unitario (0,6; 0,8). A velocidad 10: (6, 8) unidades/s.</li><li>Mirada (1, 0) y objetivo en dirección (0, 1): producto escalar 0, ángulo 90°: justo en el borde del campo de visión.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Posición (1, 1), velocidad (2, 3), tras 3 s estará en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">(7, 10)</button>
+<button type="button" class="quiz-opt">(3, 4)</button>
+<button type="button" class="quiz-opt">(6, 9)</button>
+<button type="button" class="quiz-opt">(1, 1)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (1 + 6, 1 + 9) = (7, 10).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> El vector unitario en la dirección de (6, 8) es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">(6, 8)</button>
+<button type="button" class="quiz-opt" data-correct="true">(0,6; 0,8)</button>
+<button type="button" class="quiz-opt">(3, 4)</button>
+<button type="button" class="quiz-opt">(1, 1)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Módulo 10: se divide entre 10.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> Si el producto escalar de mirada y dirección al objetivo es negativo…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">el objetivo está delante</button>
+<button type="button" class="quiz-opt" data-correct="true">está detrás: no lo ve</button>
+<button type="button" class="quiz-opt">está justo al lado</button>
+<button type="button" class="quiz-opt">es imposible</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Coseno negativo: ángulo mayor de 90°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Para moverse a velocidad 5 en dirección (0,6; 0,8), la velocidad vectorial es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">(3, 4)</button>
+<button type="button" class="quiz-opt">(0,6; 0,8)</button>
+<button type="button" class="quiz-opt">(5, 5)</button>
+<button type="button" class="quiz-opt">(30, 40)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 5·(0,6; 0,8) = (3, 4), de módulo 5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> En cada fotograma, la posición nueva es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">posición × velocidad</button>
+<button type="button" class="quiz-opt" data-correct="true">posición + velocidad × tiempo</button>
+<button type="button" class="quiz-opt">velocidad − posición</button>
+<button type="button" class="quiz-opt">posición al cuadrado</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Integración paso a paso del movimiento.</div>
+</div>
+<!-- /extra:s5-6p-vectores-videojuegos -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div></article></main></div>
 <script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
 </body></html>

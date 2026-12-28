@@ -7,5 +7,69 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S5 · 6 periodos</a><p class="course-name">Modelos cuadráticos</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-tres-formas-cuadratica.html"><span>1. Las tres formas de la cuadrática</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li><li class="k-theory"><a href="03-completar-cuadrado-discriminante.html"><span>2. Completar el cuadrado y el discriminante</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li><li class="k-theory"><a href="05-signo-inecuaciones.html"><span>3. Signo del trinomio e inecuaciones</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: La trayectoria de un balón</span></a></li><li class="k-theory"><a href="07-recta-parabola-optimizacion.html" class="active" aria-current="page"><span>4. Recta y parábola; optimización</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: El huerto contra la pared</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: El precio de las entradas</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside>
 <main class="content"><article><p class="crumb">S5 · 6 periodos · Modelos cuadráticos</p><h1>4. Recta y parábola; optimización</h1>
 <p>Donde una <strong>recta corta a una parábola</strong> se igualan las expresiones y se resuelve la cuadrática resultante: dos soluciones son dos cortes, una solución (Δ = 0) es una <strong>tangente</strong>, y ninguna significa que no se tocan. La misma idea del vértice sirve para <strong>optimizar</strong>: el máximo o mínimo de un modelo cuadrático está en x = −b/(2a).</p><figure class="diagram"><img src="images/recta-parabola.svg" alt="Recta y igual a 2x más 3 cortando la parábola y igual a x cuadrado en dos puntos"><figcaption>Igualar y = x² con y = 2x + 3 da x² − 2x − 3 = 0: cortes en (−1, 1) y (3, 9).</figcaption></figure><figure class="diagram"><img src="images/optimizacion.svg" alt="Tres rectángulos de perímetro 40 con áreas 64, 100 y 75"><figcaption>Con perímetro fijo, el cuadrado maximiza el área: el vértice de A(x) = x(20 − x).</figcaption></figure><h3>Ejemplo resuelto: ingreso máximo</h3><ol><li>Si el precio es p, se venden q = 100 − 2p unidades. Ingreso: I(p) = p(100 − 2p) = 100p − 2p².</li><li>Vértice: p = −100/(2·(−2)) = 25 €. Se venden q = 50 unidades.</li><li>Ingreso máximo: 25 · 50 = 1250 €. Subir o bajar el precio lo reduce.</li></ol><div class="callout tip"><strong>Tangencia:</strong> para que y = 2x + c sea tangente a y = x², la ecuación x² − 2x − c = 0 debe tener Δ = 4 + 4c = 0, es decir c = −1.</div>
+<!-- extra:s5-6p-aspersor -->
+<h2>Extra (opcional): mini-proyecto: modelizar el aspersor</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>El anexo de modelización del syllabus propone el <strong>aspersor</strong> como ejemplo de ciclo completo: situación real, simplificación (chorro parabólico sin viento), modelo matemático, resultados e interpretación. Con boquilla a 1,2 m y modelo y = −0,04x² + 0,8x + 1,2, el vértice está en x = 10 m con altura 5,2 m y el agua cae a unos 21,4 m.</p><p>Mini-proyecto: ajusta los coeficientes para regar un parterre de 18 m sin mojar el camino de los 22 m, justifica cada cambio (presión, altura de boquilla) y discute qué simplificaciones podrían fallar en un día de viento.</p>
+<figure class="diagram"><img src="images/extra-s5-6p-aspersor.svg" alt="Tarjetas con el modelo parabólico de un aspersor, su vértice y su alcance"><figcaption>El ciclo de modelización completo en un chorro de agua: simplificar, ajustar, calcular, interpretar.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Vértice: x = −0,8/(2·(−0,04)) = 10; y(10) = −4 + 8 + 1,2 = 5,2 m.</li><li>Alcance: −0,04x² + 0,8x + 1,2 = 0 → x ≈ 21,4 m (se descarta la raíz negativa).</li><li>Validación: medir el alcance real; si el viento lo acorta, el modelo necesita un término más o un margen de seguridad.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> La altura de la boquilla es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,8 m</button>
+<button type="button" class="quiz-opt" data-correct="true">1,2 m</button>
+<button type="button" class="quiz-opt">5,2 m</button>
+<button type="button" class="quiz-opt">10 m</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y(0) = 1,2, el término independiente.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> La altura máxima del chorro es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1,2 m</button>
+<button type="button" class="quiz-opt" data-correct="true">5,2 m</button>
+<button type="button" class="quiz-opt">10 m</button>
+<button type="button" class="quiz-opt">21,4 m</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> En el vértice x = 10: y = 5,2.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> Para acortar el alcance sin bajar la boquilla conviene…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">subir la presión</button>
+<button type="button" class="quiz-opt" data-correct="true">bajar la presión (menor coeficiente de x)</button>
+<button type="button" class="quiz-opt">cambiar el signo de x²</button>
+<button type="button" class="quiz-opt">nada</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Menos velocidad inicial: chorro más corto y más alto en proporción.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> La raíz negativa de la ecuación se descarta porque…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">es fea</button>
+<button type="button" class="quiz-opt" data-correct="true">x es una distancia hacia delante: no tiene sentido físico</button>
+<button type="button" class="quiz-opt">siempre se descarta una</button>
+<button type="button" class="quiz-opt">es mayor</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El dominio del modelo es x ≥ 0.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> En el ciclo de modelización, validar significa…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">resolver la ecuación</button>
+<button type="button" class="quiz-opt" data-correct="true">contrastar las predicciones con mediciones reales</button>
+<button type="button" class="quiz-opt">dibujar la parábola</button>
+<button type="button" class="quiz-opt">elegir coeficientes</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Si el alcance medido difiere, se revisan las simplificaciones.</div>
+</div>
+<!-- /extra:s5-6p-aspersor -->
 <div class="pager"><a class="prev" href="06-proyecto-1.html" rel="prev"><small>← Anterior</small>Proyecto 1: La trayectoria de un balón</a><a class="next" href="08-proyecto-2.html" rel="next"><small>Siguiente →</small>Proyecto 2: El huerto contra la pared</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>
