@@ -14,9 +14,9 @@
 <p>El 40 % del correo es spam. La palabra «gratis» aparece en el 60 % del spam y en el 5 % del correo bueno. Un correo contiene «gratis»: calcula P(spam|«gratis») por Bayes clásico y en odds, y discute qué pasa si la palabra aparece dos veces (suponiendo independencia).</p><h2>Pasos</h2><ol><li>Define la partición spam/bueno y escribe las verosimilitudes.</li><li>Calcula P(«gratis») por probabilidad total y la posterior.</li><li>Repite en odds: previas × razón de verosimilitudes.</li><li>Con dos apariciones independientes, eleva la razón al cuadrado y recalcula.</li><li>Discute la hipótesis de independencia: ¿es realista?</li></ol><h2>Ejemplo</h2><p>Ejemplo de odds: previas 40/60 = 2/3; razón 0,60/0,05 = 12; posteriores 8, es decir p = 8/9 ≈ 89 %.</p><h2>Lista de comprobación</h2><ul class="checklist"><li>Partición y pesos correctos.</li><li>Ambos métodos dan el mismo resultado.</li><li>Doble evidencia tratada con la razón al cuadrado.</li><li>Crítica de la independencia incluida.</li></ul><h2>Comprueba tu cálculo</h2><p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p><div class="quiz" data-quiz>
 <p class="quiz-q"><strong>1.</strong> La razón de verosimilitudes es…</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt">0,60</button>
-<button type="button" class="quiz-opt">0,05</button>
 <button type="button" class="quiz-opt" data-correct="true">12</button>
+<button type="button" class="quiz-opt">0,05</button>
+<button type="button" class="quiz-opt">0,60</button>
 <button type="button" class="quiz-opt">2/3</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
@@ -25,8 +25,8 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>2.</strong> Odds posteriores 8 equivalen a p = …</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt" data-correct="true">8/9</button>
 <button type="button" class="quiz-opt">8</button>
+<button type="button" class="quiz-opt" data-correct="true">8/9</button>
 <button type="button" class="quiz-opt">1/8</button>
 <button type="button" class="quiz-opt">0,8</button>
 </div>

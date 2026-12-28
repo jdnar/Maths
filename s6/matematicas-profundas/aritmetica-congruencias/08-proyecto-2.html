@@ -14,9 +14,9 @@
 <p>Investiga un sistema de dígito de control (ISBN, tarjeta, IBAN simplificado): escribe su congruencia de validación, comprueba un ejemplo válido, detecta un error de una cifra y explica qué errores no detecta.</p><h2>Pasos</h2><ol><li>Describe el sistema elegido y su fórmula modular.</li><li>Valida un ejemplo real o construido paso a paso.</li><li>Introduce un error de una cifra y muestra que se detecta.</li><li>Busca un error que no se detecte (p. ej. transposición) y explícalo.</li><li>Relaciona la detección con la coprimalidad de los pesos y el módulo.</li></ol><h2>Ejemplo</h2><p>Ejemplo: en el ISBN-10 la suma ponderada debe ser ≡ 0 (mod 11); cambiar una cifra rompe la congruencia porque 11 es primo.</p><h2>Lista de comprobación</h2><ul class="checklist"><li>Fórmula modular correcta y citada.</li><li>Validación calculada, no solo afirmada.</li><li>Error detectado y error no detectado, ambos mostrados.</li><li>Explicación con mcd y módulo primo o compuesto.</li></ul><h2>Comprueba tu cálculo</h2><p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p><div class="quiz" data-quiz>
 <p class="quiz-q"><strong>1.</strong> El ISBN-10 usa módulo…</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt">10</button>
-<button type="button" class="quiz-opt">9</button>
 <button type="button" class="quiz-opt" data-correct="true">11</button>
+<button type="button" class="quiz-opt">9</button>
+<button type="button" class="quiz-opt">10</button>
 <button type="button" class="quiz-opt">7</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
@@ -25,9 +25,9 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>2.</strong> Un módulo primo ayuda porque…</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt" data-correct="true">todo peso no nulo es invertible</button>
-<button type="button" class="quiz-opt">es más grande</button>
 <button type="button" class="quiz-opt">no hay errores</button>
+<button type="button" class="quiz-opt">es más grande</button>
+<button type="button" class="quiz-opt" data-correct="true">todo peso no nulo es invertible</button>
 <button type="button" class="quiz-opt">suma más rápido</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
