@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" font-family="system-ui, sans-serif">
+<title>Moneda con cara y cruz</title>
+<rect width="800" height="470" fill="#fbfcfe"/>
+<text x="400" y="60" font-size="42" fill="#1f3a5f" text-anchor="middle" font-weight="700">Lanzar una moneda</text><circle cx="240" cy="245" r="115" fill="#fefcbf" stroke="#b7791f" stroke-width="8"/><text x="240" y="265" font-size="44" fill="#975a16" text-anchor="middle" font-weight="700">CARA</text><circle cx="560" cy="245" r="115" fill="#e2e8f0" stroke="#5b6676" stroke-width="8"/><text x="560" y="265" font-size="44" fill="#4a5568" text-anchor="middle" font-weight="700">CRUZ</text><text x="400" y="420" font-size="38" fill="#2f855a" text-anchor="middle" font-weight="700">P(cara) = 1/2 = 0,5 = 50 %</text>
+</svg>

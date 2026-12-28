@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ejercicios — Probabilidad condicionada · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Probabilidad condicionada — Ejercicios">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Probabilidad condicionada</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-sucesos.html"><span>1. Sucesos: unión e intersección</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html" class="active" aria-current="page"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-condicionada.html"><span>2. Probabilidad condicionada P(A|B)</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-independencia-arboles.html"><span>3. Independencia y diagramas de árbol</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-encuesta.html"><span class="badge">Proyecto</span><span>Proyecto 1: encuesta y tabla de contingencia</span></a></li>
+<li class="k-theory"><a href="07-bayes.html"><span>4. El teorema de Bayes (idea sencilla)</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-test.html"><span class="badge">Proyecto</span><span>Proyecto 2: diseña e interpreta un test</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Probabilidad condicionada</p>
+<h1>Ejercicios</h1>
+
+<p>Unión, intersección y complementario.</p>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Si P(A) = 0,5, P(B) = 0,4 y P(A ∩ B) = 0,2, entonces P(A ∪ B) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,9</button>
+<button type="button" class="quiz-opt" data-correct="true">0,7</button>
+<button type="button" class="quiz-opt">1,1</button>
+<button type="button" class="quiz-opt">0,2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 0,5 + 0,4 − 0,2 = 0,7.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> En un dado, A = salir par y B = salir mayor que 4. A ∩ B es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">salir 5 o 6</button>
+<button type="button" class="quiz-opt">salir 2, 4 o 6</button>
+<button type="button" class="quiz-opt">imposible</button>
+<button type="button" class="quiz-opt" data-correct="true">salir 6</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Pares: 2, 4, 6. Mayores que 4: 5, 6. Común: solo el 6.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> En un dado, P(par ∪ mayor que 4) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">4÷6 ≈ 0,67</button>
+<button type="button" class="quiz-opt">5÷6 ≈ 0,83</button>
+<button type="button" class="quiz-opt">3÷6 = 0,5</button>
+<button type="button" class="quiz-opt">1÷6 ≈ 0,17</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Resultados favorables: 2, 4, 5, 6. Son 4 de 6.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> Si P(A) = 0,3, la probabilidad de que no ocurra A es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,3</button>
+<button type="button" class="quiz-opt">1,3</button>
+<button type="button" class="quiz-opt" data-correct="true">0,7</button>
+<button type="button" class="quiz-opt">0</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> P(no A) = 1 − P(A) = 0,7.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> A y B son incompatibles y P(A) = 0,2, P(B) = 0,35. P(A ∪ B) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,07</button>
+<button type="button" class="quiz-opt">0,15</button>
+<button type="button" class="quiz-opt" data-correct="true">0,55</button>
+<button type="button" class="quiz-opt">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Sin intersección, se suma: 0,2 + 0,35 = 0,55.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> En la clase del ejemplo (30 alumnos, 12 fútbol, 10 música, 4 ambas), ¿cuántos no hacen ninguna?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">12</button>
+<button type="button" class="quiz-opt">8</button>
+<button type="button" class="quiz-opt">18</button>
+<button type="button" class="quiz-opt">4</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 30 − (8 + 6 + 4) = 12.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>7.</strong> De una bolsa con 5 bolas rojas y 3 azules, P(roja ∪ azul) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">8÷5</button>
+<button type="button" class="quiz-opt">5÷8</button>
+<button type="button" class="quiz-opt">3÷8</button>
+<button type="button" class="quiz-opt" data-correct="true">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Seguro que sale roja o azul: probabilidad 1.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>8.</strong> Si P(A ∪ B) = 0,8, P(A) = 0,6 y P(B) = 0,5, P(A ∩ B) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,1</button>
+<button type="button" class="quiz-opt" data-correct="true">0,3</button>
+<button type="button" class="quiz-opt">1,1</button>
+<button type="button" class="quiz-opt">0,8</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> P(A ∩ B) = 0,6 + 0,5 − 0,8 = 0,3.</div>
+</div>
+
+<div class="pager"><a class="prev" href="01-sucesos.html" rel="prev"><small>← Anterior</small>1. Sucesos: unión e intersección</a><a class="next" href="03-condicionada.html" rel="next"><small>Siguiente →</small>2. Probabilidad condicionada P(A|B)</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

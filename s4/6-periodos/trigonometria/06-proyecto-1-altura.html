@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 1: la altura inaccesible — Trigonometría · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Trigonometría — Proyecto 1: la altura inaccesible">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Trigonometría</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-circulo-unitario.html"><span>1. El círculo unitario</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-radianes.html"><span>2. Radianes y ángulos cualesquiera</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-teorema-seno.html"><span>3. El teorema del seno</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-altura.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 1: la altura inaccesible</span></a></li>
+<li class="k-theory"><a href="07-teorema-coseno.html"><span>4. El teorema del coseno</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-triangulacion.html"><span class="badge">Proyecto</span><span>Proyecto 2: triangula tu barrio</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Trigonometría</p>
+<h1>Proyecto 1: la altura inaccesible</h1>
+
+<p>Mide la altura del edificio del colegio, de un árbol o de una farola sin subirte a nada: solo con distancias en el suelo y ángulos de elevación.</p>
+<h2>Pasos</h2>
+<ol><li>Elige un objeto vertical y marca dos puntos en el suelo alineados con su base, a distancias conocidas entre sí (por ejemplo, separados 10 m).</li><li>Desde cada punto, mide el ángulo de elevación hasta lo alto (con un clinómetro casero: transportador, pajita y un hilo con un peso).</li><li>Con los dos ángulos y la distancia entre puntos, forma un triángulo y aplica el teorema del seno para hallar la distancia inclinada hasta lo alto.</li><li>Calcula la altura con el seno del ángulo de elevación y suma tu altura de ojos.</li></ol>
+
+<h2>Ejemplo calculado</h2>
+<h3>Ejemplo resuelto: dos ángulos y 10 m de separación</h3>
+<ol><li>Desde el punto lejano el ángulo de elevación es 30° y desde el cercano, 45°; los puntos distan 10 m.</li><li>En el triángulo formado por los dos puntos y lo alto, los ángulos son 30° en el punto lejano, 180° − 45° = 135° en el cercano y 180° − 30° − 135° = 15° arriba.</li><li>Teorema del seno: la distancia inclinada d desde el punto cercano cumple d ÷ sen 30° = 10 ÷ sen 15°, luego d = 10 × 0,5 ÷ 0,2588 ≈ 19,32 m.</li><li>Altura sobre los ojos: d × sen 45° ≈ 19,32 × 0,7071 ≈ 13,66 m. Sumando 1,6 m de altura de ojos: unos 15,3 m en total (redondeado a una cifra decimal).</li></ol>
+
+<ul class="checklist"><li>He medido la distancia entre los dos puntos.</li><li>He medido los dos ángulos de elevación varias veces.</li><li>He dibujado el triángulo y marcado los ángulos.</li><li>He aplicado el teorema del seno y he sumado la altura de ojos.</li><li>He comentado posibles errores de medición.</li></ul>
+
+<h2>Comprueba tu cálculo</h2>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> En el ejemplo, el ángulo en lo alto del triángulo vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">30°</button>
+<button type="button" class="quiz-opt" data-correct="true">15°</button>
+<button type="button" class="quiz-opt">45°</button>
+<button type="button" class="quiz-opt">75°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 180° − 30° − 135° = 15°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Si mides desde un solo punto a 30 m de la base con ángulo de elevación 35°, la altura sobre tus ojos es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">17,21 m</button>
+<button type="button" class="quiz-opt">30 m</button>
+<button type="button" class="quiz-opt">42,84 m</button>
+<button type="button" class="quiz-opt" data-correct="true">21,01 m</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Altura = 30 × tan 35° ≈ 30 × 0,7002 ≈ 21,01 m.</div>
+</div>
+
+<div class="pager"><a class="prev" href="05-teorema-seno.html" rel="prev"><small>← Anterior</small>3. El teorema del seno</a><a class="next" href="07-teorema-coseno.html" rel="next"><small>Siguiente →</small>4. El teorema del coseno</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

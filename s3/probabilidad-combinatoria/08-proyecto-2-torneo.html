@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 2: Organizar un torneo — Probabilidad y combinatoria · Maths</title>
+<meta name="description" content="Maths S3 — Probabilidad y combinatoria: Proyecto 2: Organizar un torneo">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S3</a><p class="course-name">Probabilidad y combinatoria</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-diagramas-arbol.html"><span>1. Diagramas de árbol</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: árboles y probabilidad</span></a></li><li class="k-theory"><a href="03-principio-multiplicacion.html"><span>2. El principio de multiplicación</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: con y sin reposición</span></a></li><li class="k-theory"><a href="05-con-sin-reposicion.html"><span>3. Con y sin reposición</span></a></li><li class="k-project"><a href="06-proyecto-1-juego.html"><span class="badge">Proyecto</span><span>Proyecto 1: Diseñar un juego de probabilidad</span></a></li><li class="k-theory"><a href="07-conteo-combinatoria.html"><span>4. Conteo: combinaciones sencillas</span></a></li><li class="k-project"><a href="08-proyecto-2-torneo.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 2: Organizar un torneo</span></a></li><li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article>
+<h1>Proyecto 2: Organizar un torneo</h1>
+<p class="crumb">S3 · Probabilidad y combinatoria</p>
+
+<p>Tu clase organiza un torneo entre 6 equipos. Tu trabajo: calcular cuántos partidos hacen falta según el formato y proponer el calendario.</p>
+<h2>Pasos</h2>
+<ol>
+<li>Formato liga: cada equipo juega contra todos los demás una vez. Calcula el número de partidos contando parejas.</li>
+<li>Formato eliminatoria: quien pierde queda fuera. Calcula cuántos partidos hacen falta para que quede un campeón con 6 equipos (piensa en cuántos equipos deben quedar eliminados).</li>
+<li>Compara: duración, justicia (¿puede ganar el mejor?) y emoción de cada formato.</li>
+<li>Propón un formato mixto (grupos más eliminatoria) y calcula su número total de partidos.</li>
+<li>Presenta la propuesta con los cálculos y una tabla de partidos de la primera jornada.</li>
+</ol>
+<h2>Ejemplo de cálculo</h2>
+<p>Liga con 6 equipos: parejas ordenadas 6 × 5 = 30; sin orden, 30 ÷ 2 = <strong>15 partidos</strong>. Eliminatoria: hay que eliminar a 5 equipos y cada partido elimina a uno, así que hacen falta <strong>5 partidos</strong>.</p>
+<h2>Lista de comprobación</h2>
+<ul class="checklist"><li>Partidos de liga calculados como parejas sin orden.</li><li>Partidos de eliminatoria justificados.</li><li>Comparación de formatos con argumentos.</li><li>Formato mixto propuesto con su total de partidos.</li></ul>
+<h2>Comprueba tu proyecto</h2>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Una liga con 8 equipos, todos contra todos una vez, tiene…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">56 partidos</button><button type="button" class="quiz-opt" data-correct="true">28 partidos</button><button type="button" class="quiz-opt">64 partidos</button><button type="button" class="quiz-opt">16 partidos</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Parejas sin orden: 8 × 7 ÷ 2 = 28.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> En una eliminatoria con 16 equipos, el campeón debe ganar…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">16 partidos</button><button type="button" class="quiz-opt">8 partidos</button><button type="button" class="quiz-opt">15 partidos</button><button type="button" class="quiz-opt" data-correct="true">4 partidos</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 16 → 8 → 4 → 2 → 1: cuatro rondas, 4 victorias. En total se juegan 15 partidos.</div>
+</div>
+<div class="pager"><a class="prev" href="07-conteo-combinatoria.html" rel="prev"><small>← Anterior</small>4. Conteo: combinaciones sencillas</a><a class="next" href="09-resumen.html" rel="next"><small>Siguiente →</small>Resumen</a></div>
+</article></main></div>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
+</body>
+</html>

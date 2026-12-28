@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Serie alternada</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="58" font-size="34" fill="#1f3a5f" text-anchor="middle" font-weight="700">Serie alternada</text>
+<line x1="140" y1="360" x2="690" y2="360" stroke="#5b6676" stroke-width="3"/><line x1="180" y1="385" x2="180" y2="105" stroke="#5b6676" stroke-width="3"/><text x="682" y="390" font-size="26" fill="#5b6676">x</text><text x="150" y="120" font-size="26" fill="#5b6676">y</text><path d="M185 250 Q260 130 335 250 T485 250 T635 250" fill="none" stroke="#2f855a" stroke-width="7"/><line x1="180" y1="250" x2="680" y2="250" stroke="#5b6676" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="400" y="428" font-size="32" fill="#2f855a" text-anchor="middle" font-weight="700">Σ(−1)ⁿ⁺¹/n = ln 2</text>
+</svg>

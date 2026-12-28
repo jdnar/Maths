@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. El teorema del coseno — Trigonometría · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Trigonometría — 4. El teorema del coseno">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Trigonometría</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-circulo-unitario.html"><span>1. El círculo unitario</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-radianes.html"><span>2. Radianes y ángulos cualesquiera</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-teorema-seno.html"><span>3. El teorema del seno</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-altura.html"><span class="badge">Proyecto</span><span>Proyecto 1: la altura inaccesible</span></a></li>
+<li class="k-theory"><a href="07-teorema-coseno.html" class="active" aria-current="page"><span>4. El teorema del coseno</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-triangulacion.html"><span class="badge">Proyecto</span><span>Proyecto 2: triangula tu barrio</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Trigonometría</p>
+<h1>4. El teorema del coseno</h1>
+
+<p>Cuando conoces dos lados y el ángulo que forman (o los tres lados), el teorema del seno no puede empezar: falta una pareja lado-ángulo opuestos. Ahí entra el <strong>teorema del coseno</strong>, una generalización de Pitágoras:</p>
+<p style="text-align:center"><strong>c² = a² + b² − 2ab · cos C</strong></p>
+<p>Si C = 90°, cos C = 0 y queda c² = a² + b²: Pitágoras es el caso particular. Si C es agudo, el término resta y c es más corto; si C es obtuso, cos C es negativo, el término suma y c es más largo.</p>
+<h3>Ejemplo resuelto: hallar el tercer lado</h3>
+<ol><li>Dos lados miden 5 cm y 7 cm y forman un ángulo de 60°. El lado opuesto es c.</li><li>c² = 25 + 49 − 2 × 5 × 7 × cos 60° = 74 − 70 × 0,5 = 74 − 35 = 39.</li><li>c = √39 ≈ 6,24 cm (redondeado a dos decimales).</li><li>Compara: con ángulo recto sería √74 ≈ 8,60 cm; al cerrar el ángulo a 60°, el lado opuesto se acorta.</li></ol>
+
+<h3>Ejemplo resuelto: hallar un ángulo con los tres lados</h3>
+<ol><li>Un triángulo tiene lados a = 5, b = 7 y c = √39 ≈ 6,24. Buscamos C, frente al lado c.</li><li>Despejando: cos C = (a² + b² − c²) ÷ (2ab) = (25 + 49 − 39) ÷ 70 = 35 ÷ 70 = 0,5.</li><li>C = arccos 0,5 = 60°. Es el triángulo del ejemplo anterior, como debía ser. ✓</li></ol>
+
+<h3>Ejemplo resuelto: distancia entre dos barcos</h3>
+<ol><li>Dos barcos salen del mismo puerto: uno recorre 8 km hacia el norte y otro 11 km formando un ángulo de 70° con la ruta del primero.</li><li>La distancia entre ellos es el lado opuesto al ángulo de 70°: d² = 64 + 121 − 2 × 8 × 11 × cos 70°.</li><li>d² ≈ 185 − 176 × 0,3420 ≈ 185 − 60,20 = 124,80, luego d ≈ 11,17 km.</li></ol>
+
+<div class="callout tip"><strong>Qué teorema uso?</strong> ¿Conoces un lado y su ángulo opuesto? Teorema del seno. ¿Dos lados y el ángulo entre ellos, o los tres lados? Teorema del coseno.</div>
+
+<div class="pager"><a class="prev" href="06-proyecto-1-altura.html" rel="prev"><small>← Anterior</small>Proyecto 1: la altura inaccesible</a><a class="next" href="08-proyecto-2-triangulacion.html" rel="next"><small>Siguiente →</small>Proyecto 2: triangula tu barrio</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<title>Corazón con su eje de simetría vertical</title>
+<rect x="0" y="0" width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="60" font-family="Verdana, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1f2a44" text-anchor="middle">Eje de simetría</text><path d="M400 380 C250 300 190 210 230 150 C265 100 370 110 400 180 C430 110 535 100 570 150 C610 210 550 300 400 380 Z" fill="#fbdede" stroke="#eb5757" stroke-width="5"/><line x1="400" y1="90" x2="400" y2="410" stroke="#4f83cc" stroke-width="4" stroke-dasharray="14 10"/><text x="400" y="440" font-family="Verdana, Arial, sans-serif" font-size="26" font-weight="normal" fill="#555f73" text-anchor="middle">Al doblar por la línea azul, las dos mitades coinciden</text>
+</svg>

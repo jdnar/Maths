@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Probabilidad condicionada P(A|B) — Probabilidad condicionada · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Probabilidad condicionada — 2. Probabilidad condicionada P(A|B)">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Probabilidad condicionada</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-sucesos.html"><span>1. Sucesos: unión e intersección</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-condicionada.html" class="active" aria-current="page"><span>2. Probabilidad condicionada P(A|B)</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-independencia-arboles.html"><span>3. Independencia y diagramas de árbol</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-encuesta.html"><span class="badge">Proyecto</span><span>Proyecto 1: encuesta y tabla de contingencia</span></a></li>
+<li class="k-theory"><a href="07-bayes.html"><span>4. El teorema de Bayes (idea sencilla)</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-test.html"><span class="badge">Proyecto</span><span>Proyecto 2: diseña e interpreta un test</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Probabilidad condicionada</p>
+<h1>2. Probabilidad condicionada P(A|B)</h1>
+
+<p>La <strong>probabilidad condicionada</strong> P(A|B) es la probabilidad de A <em>sabiendo que</em> ha ocurrido B. La información nueva reduce el mundo: solo miramos los casos en los que pasa B.</p>
+<p style="text-align:center"><strong>P(A|B) = P(A ∩ B) ÷ P(B)</strong></p>
+<h3>Ejemplo resuelto: con la clase de fútbol y música</h3>
+<ol><li>Datos: 30 alumnos; 12 fútbol, 10 música, 4 ambas.</li><li>Si elijo un alumno que hace música, ¿probabilidad de que también haga fútbol? Solo miro los 10 de música, y 4 hacen fútbol: P(fútbol | música) = 4 ÷ 10 = 0,4.</li><li>Al revés: P(música | fútbol) = 4 ÷ 12 ≈ 0,33. Condicionar no es simétrico: importa qué se sabe.</li><li>Con la fórmula: P(A ∩ B) ÷ P(B) = (4÷30) ÷ (10÷30) = 4÷10 = 0,4. ✓</li></ol>
+
+<h2>Tablas de contingencia</h2>
+<p>Una <strong>tabla de contingencia</strong> ordena los conteos por dos criterios y hace las condicionadas casi visuales: se lee dentro de una fila o una columna.</p>
+<div class="tablewrap"><table><thead><tr><th scope="col"></th><th scope="col">Fútbol</th><th scope="col">No fútbol</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Música</td><td>4</td><td>6</td><td>10</td></tr><tr><td>No música</td><td>8</td><td>12</td><td>20</td></tr><tr><td>Total</td><td>12</td><td>18</td><td>30</td></tr></tbody></table></div>
+
+<h3>Ejemplo resuelto: leer la tabla</h3>
+<ol><li>P(fútbol | música): fila «Música», 4 de 10 → 0,4.</li><li>P(no música | fútbol): columna «Fútbol», 8 de 12 → ≈ 0,67.</li><li>P(fútbol y música) sin condicionar: 4 de 30 → ≈ 0,13. Fíjate en la diferencia entre «y» y «sabiendo que».</li></ol>
+
+<div class="callout important"><strong>La frase manda:</strong> «probabilidad de A y B» es intersección; «probabilidad de A sabiendo B» es condicionada. Subraya qué se sabe antes de calcular.</div>
+
+<div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

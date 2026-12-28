@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. El teorema del seno — Trigonometría · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Trigonometría — 3. El teorema del seno">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Trigonometría</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-circulo-unitario.html"><span>1. El círculo unitario</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-radianes.html"><span>2. Radianes y ángulos cualesquiera</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-teorema-seno.html" class="active" aria-current="page"><span>3. El teorema del seno</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-altura.html"><span class="badge">Proyecto</span><span>Proyecto 1: la altura inaccesible</span></a></li>
+<li class="k-theory"><a href="07-teorema-coseno.html"><span>4. El teorema del coseno</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-triangulacion.html"><span class="badge">Proyecto</span><span>Proyecto 2: triangula tu barrio</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Trigonometría</p>
+<h1>3. El teorema del seno</h1>
+
+<p>En un triángulo cualquiera, con lados a, b, c frente a los ángulos A, B, C respectivamente, se cumple el <strong>teorema del seno</strong>:</p>
+<p style="text-align:center"><strong>a ÷ sen A = b ÷ sen B = c ÷ sen C</strong></p>
+<p>Sirve cuando conoces un lado y su ángulo opuesto, más otro dato (otro ángulo u otro lado). Es la herramienta para triangular: medir distancias sin poder cruzar un río o un valle.</p>
+<figure class="diagram"><img src="images/diagrama-triangulo.svg" alt="Triángulo con vértices A, B y C y lados a, b y c frente a cada ángulo"><figcaption>Nombra siempre cada lado con la letra minúscula del ángulo que tiene enfrente.</figcaption></figure>
+
+<h3>Ejemplo resuelto: hallar un lado</h3>
+<ol><li>En un triángulo, a = 7 cm, A = 40° y B = 65°. Buscamos b.</li><li>b ÷ sen 65° = 7 ÷ sen 40°, así que b = 7 × sen 65° ÷ sen 40°.</li><li>Con la calculadora: b ≈ 7 × 0,9063 ÷ 0,6428 ≈ 9,87 cm (redondeado a dos decimales).</li><li>Tiene sentido: el ángulo B es mayor que A, luego su lado opuesto b debe ser mayor que a = 7.</li></ol>
+
+<h3>Ejemplo resuelto: hallar un ángulo</h3>
+<ol><li>En un triángulo, a = 9 cm, A = 30° y b = 12 cm. Buscamos B.</li><li>sen B = 12 × sen 30° ÷ 9 = 12 × 0,5 ÷ 9 ≈ 0,6667.</li><li>B = arcsen 0,6667 ≈ 41,8° (con la tecla sin⁻¹ de la calculadora).</li><li>Ojo: también sen(180° − 41,8°) = sen 138,2° ≈ 0,6667. Hay que decidir con el dibujo cuál de los dos ángulos encaja; aquí, si B fuera 138,2°, la suma con A = 30° dejaría C = 11,8°, posible en teoría. El dibujo o un dato extra lo resuelven.</li></ol>
+
+<div class="callout important"><strong>El caso ambiguo:</strong> al despejar un ángulo con el teorema del seno pueden salir dos soluciones (un ángulo y su suplementario). Dibuja el triángulo y comprueba cuál es posible.</div>
+
+<div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-altura.html" rel="next"><small>Siguiente →</small>Proyecto 1: la altura inaccesible</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" font-family="system-ui, sans-serif">
+<title>Cuadrado de área cuarenta y nueve con lado siete</title>
+<rect width="800" height="460" fill="#fbfcfe"/>
+<text x="400" y="60" font-size="40" fill="#1f3a5f" text-anchor="middle" font-weight="700">√49 = 7 porque 7² = 49</text><rect x="230" y="95" width="340" height="290" rx="6" fill="#c6f6d5" stroke="#2f855a" stroke-width="7"/><text x="400" y="255" font-size="36" fill="#276749" text-anchor="middle" font-weight="700">área = 49 cm²</text><text x="400" y="425" font-size="34" fill="#276749" text-anchor="middle" font-weight="700">lado = 7 cm</text><text x="165" y="250" font-size="32" fill="#276749" text-anchor="middle" font-weight="700">7 cm</text>
+</svg>

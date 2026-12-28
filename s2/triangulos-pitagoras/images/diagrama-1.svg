@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Triángulo con ángulos de cincuenta sesenta y setenta grados</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="60" font-size="36" fill="#1f3a5f" text-anchor="middle" font-weight="700">Los ángulos de un triángulo suman 180°</text><polygon points="150,360 650,360 430,130" fill="#e8f1fa" stroke="#2e75b6" stroke-width="6" stroke-linejoin="round"/><text x="215" y="335" font-size="36" fill="#c0392b" text-anchor="middle" font-weight="700">50°</text><text x="585" y="335" font-size="36" fill="#2f855a" text-anchor="middle" font-weight="700">60°</text><text x="430" y="205" font-size="36" fill="#975a16" text-anchor="middle" font-weight="700">70°</text><text x="400" y="420" font-size="36" fill="#1f3a5f" text-anchor="middle" font-weight="700">50° + 60° + 70° = 180°</text>
+</svg>

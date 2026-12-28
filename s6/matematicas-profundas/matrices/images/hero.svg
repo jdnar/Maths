@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Una matriz 2×2</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="58" font-size="34" fill="#1f3a5f" text-anchor="middle" font-weight="700">Una matriz 2×2</text><path d="M 282 133 L 256 133 L 256 337 L 282 337" fill="none" stroke="#1f3a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 518 133 L 544 133 L 544 337 L 518 337" fill="none" stroke="#1f3a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="345.0" y="206.0" font-size="40" fill="#2e75b6" text-anchor="middle" font-weight="700">2</text><text x="455.0" y="206.0" font-size="40" fill="#2f855a" text-anchor="middle" font-weight="700">1</text><text x="345.0" y="290.0" font-size="40" fill="#2f855a" text-anchor="middle" font-weight="700">5</text><text x="455.0" y="290.0" font-size="40" fill="#2e75b6" text-anchor="middle" font-weight="700">3</text><text x="400" y="435" font-size="28" fill="#5b6676" text-anchor="middle" font-weight="700">det = 2×3 − 1×5 = 1</text>
+</svg>

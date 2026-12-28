@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Triángulos equilátero isósceles y rectángulo</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="60" font-size="40" fill="#1f3a5f" text-anchor="middle" font-weight="700">Tipos de triángulos</text><polygon points="70,330 270,330 170,150" fill="#e8f1fa" stroke="#2e75b6" stroke-width="6" stroke-linejoin="round"/><text x="170" y="390" font-size="29" fill="#1f3a5f" text-anchor="middle" font-weight="700">equilátero</text><polygon points="330,330 530,330 430,150" fill="#e9f7ef" stroke="#2f855a" stroke-width="6" stroke-linejoin="round"/><text x="430" y="390" font-size="29" fill="#276749" text-anchor="middle" font-weight="700">isósceles</text><polygon points="580,330 750,330 580,180" fill="#fff6e0" stroke="#b7791f" stroke-width="6" stroke-linejoin="round"/><text x="665" y="390" font-size="29" fill="#975a16" text-anchor="middle" font-weight="700">rectángulo</text>
+</svg>

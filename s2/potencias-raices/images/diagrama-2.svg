@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Suma de exponentes al multiplicar potencias de igual base</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="65" font-size="36" fill="#1f3a5f" text-anchor="middle" font-weight="700">Multiplicar potencias de igual base</text><rect x="80" y="130" width="640" height="120" rx="14" fill="#fff6e0" stroke="#b7791f" stroke-width="5"/><text x="400" y="205" font-size="44" fill="#975a16" text-anchor="middle" font-weight="700">2³ × 2² = 2³⁺² = 2⁵ = 32</text><text x="400" y="320" font-size="34" fill="#2f855a" text-anchor="middle" font-weight="700">Se suman los exponentes</text><text x="400" y="385" font-size="30" fill="#5b6676" text-anchor="middle" font-weight="700">(2 × 2 × 2) × (2 × 2) = cinco factores 2</text>
+</svg>

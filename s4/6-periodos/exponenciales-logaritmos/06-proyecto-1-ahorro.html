@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 1: tu plan de ahorro — Exponenciales y logaritmos · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Exponenciales y logaritmos — Proyecto 1: tu plan de ahorro">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Exponenciales y logaritmos</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-crecimiento-exponencial.html"><span>1. Crecimiento exponencial: y = a · bˣ</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-interes-compuesto.html"><span>2. Interés compuesto</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-logaritmos.html"><span>3. Logaritmos: la operación inversa</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-ahorro.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 1: tu plan de ahorro</span></a></li>
+<li class="k-theory"><a href="07-aplicaciones.html"><span>4. Aplicaciones: población y decaimiento</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-dos-futuros.html"><span class="badge">Proyecto</span><span>Proyecto 2: dos futuros</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Exponenciales y logaritmos</p>
+<h1>Proyecto 1: tu plan de ahorro</h1>
+
+<p>Quieres reunir <strong>3 000 €</strong> para un viaje dentro de unos años. Tienes 1 200 € ahorrados y una cuenta que da un 4 % anual. ¿Cuánto tardarás si no añades nada? ¿Y si añades 300 € cada año?</p>
+<h2>Pasos</h2>
+<ol><li>Escribe el modelo sin aportaciones: y = 1 200 · 1,04ᵗ.</li><li>Calcula el valor año a año (tabla o hoja de cálculo) hasta superar 3 000 €.</li><li>Repite añadiendo 300 € al final de cada año: cada año, multiplica por 1,04 y suma 300.</li><li>Compara los dos planes y decide cuál te conviene; ten en cuenta que el interés real puede cambiar.</li></ol>
+
+<h2>Ejemplo calculado</h2>
+<h3>Ejemplo resuelto: sin aportaciones frente a con aportaciones</h3>
+<ol><li>Sin aportar: a los 10 años, 1 200 · 1,04¹⁰ ≈ 1 776,29 €. A los 20 años, ≈ 2 629,35 €. A los 24 años, ≈ 3 076,20 €: tardas unos 24 años.</li><li>Con 300 € al año: tras el año 1, 1 200 · 1,04 + 300 = 1 548 €. Año 2: 1 548 · 1,04 + 300 ≈ 1 909,92 €. Año 3: ≈ 2 286,32 €. Año 4: ≈ 2 677,77 €. Año 5: ≈ 3 084,88 €.</li><li>Con aportaciones llegas en 5 años en vez de 24: ahorrar con regularidad pesa más que el interés cuando el plazo es corto.</li></ol>
+
+<ul class="checklist"><li>He escrito el modelo exponencial sin aportaciones.</li><li>He hecho la tabla año a año en los dos planes.</li><li>He comparado plazos y he justificado mi elección.</li><li>He indicado los redondeos a céntimos.</li></ul>
+
+<h2>Comprueba tu plan</h2>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> 1 200 € al 4 % durante 10 años, sin aportar, se convierten en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1 680 €</button>
+<button type="button" class="quiz-opt" data-correct="true">1 776,29 €</button>
+<button type="button" class="quiz-opt">1 920 €</button>
+<button type="button" class="quiz-opt">2 400 €</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 1 200 · 1,04¹⁰ ≈ 1 200 · 1,4802 ≈ 1 776,29 €.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> En el plan con aportaciones, tras el primer año tienes…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1 500 €</button>
+<button type="button" class="quiz-opt">1 560 €</button>
+<button type="button" class="quiz-opt">1 248 €</button>
+<button type="button" class="quiz-opt" data-correct="true">1 548 €</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 1 200 · 1,04 = 1 248 € de la cuenta, más los 300 € aportados: 1 548 €.</div>
+</div>
+
+<div class="pager"><a class="prev" href="05-logaritmos.html" rel="prev"><small>← Anterior</small>3. Logaritmos: la operación inversa</a><a class="next" href="07-aplicaciones.html" rel="next"><small>Siguiente →</small>4. Aplicaciones: población y decaimiento</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Densidad uniforme</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="58" font-size="34" fill="#1f3a5f" text-anchor="middle" font-weight="700">Densidad uniforme</text>
+<line x1="140" y1="360" x2="690" y2="360" stroke="#5b6676" stroke-width="3"/><line x1="180" y1="385" x2="180" y2="105" stroke="#5b6676" stroke-width="3"/><text x="682" y="390" font-size="26" fill="#5b6676">x</text><text x="150" y="120" font-size="26" fill="#5b6676">y</text><rect x="240" y="190" width="380" height="170" fill="#7c3aed" fill-opacity="0.28" stroke="#7c3aed" stroke-width="6"/>
+<text x="400" y="428" font-size="32" fill="#7c3aed" text-anchor="middle" font-weight="700">f(x) = 1/(b − a)</text>
+</svg>

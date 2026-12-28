@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Teorema del seno</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="58" font-size="34" fill="#1f3a5f" text-anchor="middle" font-weight="700">Teorema del seno</text><polygon points="130,370 670,370 300,130" fill="#e8f1fa" stroke="#1f3a5f" stroke-width="6" stroke-linejoin="round"/><text x="400" y="405" font-size="30" fill="#1f3a5f" text-anchor="middle" font-weight="700">lado c</text><text x="480" y="215" font-size="30" fill="#c0392b" text-anchor="middle" font-weight="700">lado a</text><text x="180" y="235" font-size="30" fill="#2f855a" text-anchor="middle" font-weight="700">lado b</text><text x="300" y="175" font-size="30" fill="#b7791f" text-anchor="middle" font-weight="700">C</text><text x="400" y="435" font-size="27" fill="#5b6676" text-anchor="middle" font-weight="700">a/sen A = b/sen B = c/sen C</text>
+</svg>

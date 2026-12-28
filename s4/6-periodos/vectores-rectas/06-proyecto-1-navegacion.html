@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 1: navegación con vectores — Vectores y rectas · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Vectores y rectas — Proyecto 1: navegación con vectores">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Vectores y rectas</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-vectores-plano.html"><span>1. Vectores en el plano</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-operaciones.html"><span>2. Operaciones con vectores</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-ecuacion-recta.html"><span>3. La ecuación de la recta</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-navegacion.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 1: navegación con vectores</span></a></li>
+<li class="k-theory"><a href="07-paralelismo.html"><span>4. Paralelismo y perpendicularidad</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-mapa.html"><span class="badge">Proyecto</span><span>Proyecto 2: diseña un plano de calles</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Vectores y rectas</p>
+<h1>Proyecto 1: navegación con vectores</h1>
+
+<p>Un velero sale del puerto P = (0, 0) (coordenadas en km, x hacia el este, y hacia el norte). Navega con el vector u = (6, 8) hasta una boya y después con v = (5, −12) hasta una isla. Analiza la ruta.</p>
+<h2>Pasos</h2>
+<ol><li>Dibuja la ruta en papel cuadriculado y marca puerto, boya e isla con sus coordenadas.</li><li>Calcula la posición de la isla y el desplazamiento total u + v, con su módulo.</li><li>Calcula la distancia total navegada (|u| + |v|) y compárala con la distancia en línea recta.</li><li>Escribe la ecuación de la recta de regreso directo de la isla al puerto.</li></ol>
+
+<h2>Ejemplo calculado</h2>
+<h3>Ejemplo resuelto: la ruta del velero</h3>
+<ol><li>Boya: (0, 0) + (6, 8) = (6, 8). Isla: (6, 8) + (5, −12) = (11, −4).</li><li>Desplazamiento total: u + v = (11, −4), de módulo √(121 + 16) = √137 ≈ 11,70 km.</li><li>Distancia navegada: |u| = 10 km y |v| = 13 km; total 23 km, casi el doble que en línea recta.</li><li>Regreso directo: del puerto a la isla la dirección es (11, −4); la recta es (x, y) = t·(11, −4), o bien y = −(4÷11)x ≈ −0,36x.</li></ol>
+
+<ul class="checklist"><li>He dibujado la ruta con coordenadas.</li><li>He calculado posiciones sumando vectores.</li><li>He comparado distancia navegada y en línea recta.</li><li>He escrito la ecuación de la recta de regreso.</li></ul>
+
+<h2>Comprueba tu ruta</h2>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> La isla está en el punto…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">(11, 20)</button>
+<button type="button" class="quiz-opt" data-correct="true">(11, −4)</button>
+<button type="button" class="quiz-opt">(1, −4)</button>
+<button type="button" class="quiz-opt">(6, −4)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (6 + 5, 8 + (−12)) = (11, −4).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> La distancia total navegada es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">11,70 km</button>
+<button type="button" class="quiz-opt">18 km</button>
+<button type="button" class="quiz-opt">137 km</button>
+<button type="button" class="quiz-opt" data-correct="true">23 km</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> |u| + |v| = 10 + 13 = 23 km; 11,70 km es la distancia en línea recta.</div>
+</div>
+
+<div class="pager"><a class="prev" href="05-ecuacion-recta.html" rel="prev"><small>← Anterior</small>3. La ecuación de la recta</a><a class="next" href="07-paralelismo.html" rel="next"><small>Siguiente →</small>4. Paralelismo y perpendicularidad</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

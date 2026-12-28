@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Más ejercicios: con y sin reposición — Probabilidad y combinatoria · Maths</title>
+<meta name="description" content="Maths S3 — Probabilidad y combinatoria: Más ejercicios: con y sin reposición">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S3</a><p class="course-name">Probabilidad y combinatoria</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-diagramas-arbol.html"><span>1. Diagramas de árbol</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: árboles y probabilidad</span></a></li><li class="k-theory"><a href="03-principio-multiplicacion.html"><span>2. El principio de multiplicación</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html" class="active" aria-current="page"><span>Más ejercicios: con y sin reposición</span></a></li><li class="k-theory"><a href="05-con-sin-reposicion.html"><span>3. Con y sin reposición</span></a></li><li class="k-project"><a href="06-proyecto-1-juego.html"><span class="badge">Proyecto</span><span>Proyecto 1: Diseñar un juego de probabilidad</span></a></li><li class="k-theory"><a href="07-conteo-combinatoria.html"><span>4. Conteo: combinaciones sencillas</span></a></li><li class="k-project"><a href="08-proyecto-2-torneo.html"><span class="badge">Proyecto</span><span>Proyecto 2: Organizar un torneo</span></a></li><li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article>
+<h1>Más ejercicios: con y sin reposición</h1>
+<p class="crumb">S3 · Probabilidad y combinatoria</p>
+<p>Atención a si la bola se devuelve a la bolsa o no: eso cambia la segunda probabilidad.</p><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Bolsa con 3 rojas y 2 azules. Sacas una bola, la devuelves y sacas otra. ¿Probabilidad de dos rojas?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">6/20</button><button type="button" class="quiz-opt" data-correct="true">9/25</button><button type="button" class="quiz-opt">3/10</button><button type="button" class="quiz-opt">9/10</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Con reposición no cambia nada: 3/5 × 3/5 = 9/25.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> La misma bolsa, pero sin devolver la primera bola. ¿Probabilidad de dos rojas?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">9/25</button><button type="button" class="quiz-opt">2/5</button><button type="button" class="quiz-opt">6/25</button><button type="button" class="quiz-opt" data-correct="true">3/10</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Primera roja: 3/5. Quedan 2 rojas de 4: 2/4. Producto: 3/5 × 2/4 = 6/20 = 3/10.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> Sin reposición, ¿probabilidad de roja y luego azul (bolsa 3 rojas, 2 azules)?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt" data-correct="true">3/10</button><button type="button" class="quiz-opt">6/25</button><button type="button" class="quiz-opt">2/5</button><button type="button" class="quiz-opt">3/5</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3/5 × 2/4 = 6/20 = 3/10.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> Un menú tiene 3 primeros, 4 segundos y 2 postres. ¿Cuántos menús distintos hay?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">9</button><button type="button" class="quiz-opt">12</button><button type="button" class="quiz-opt" data-correct="true">24</button><button type="button" class="quiz-opt">36</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Principio de multiplicación: 3 × 4 × 2 = 24.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Un código tiene 2 letras (de 26) seguidas de 1 dígito (de 10), con repetición permitida. ¿Cuántos códigos hay?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">62</button><button type="button" class="quiz-opt">520</button><button type="button" class="quiz-opt" data-correct="true">6 760</button><button type="button" class="quiz-opt">1 352</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 26 × 26 × 10 = 6 760 códigos.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> Lanzas una moneda tres veces. ¿Probabilidad de tres caras?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt" data-correct="true">1/8</button><button type="button" class="quiz-opt">1/6</button><button type="button" class="quiz-opt">3/8</button><button type="button" class="quiz-opt">1/3</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 1/2 × 1/2 × 1/2 = 1/8.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>7.</strong> De 5 amigos hay que elegir una pareja para un trabajo, sin importar el orden. ¿Cuántas parejas posibles hay?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">20</button><button type="button" class="quiz-opt">25</button><button type="button" class="quiz-opt">5</button><button type="button" class="quiz-opt" data-correct="true">10</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Parejas ordenadas: 5 × 4 = 20; cada pareja se cuenta dos veces, así que 20 ÷ 2 = 10.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>8.</strong> ¿De cuántas formas se pueden ordenar 4 libros distintos en una estantería?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">16</button><button type="button" class="quiz-opt" data-correct="true">24</button><button type="button" class="quiz-opt">12</button><button type="button" class="quiz-opt">4</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 4 × 3 × 2 × 1 = 24 ordenaciones.</div>
+</div>
+<div class="pager"><a class="prev" href="03-principio-multiplicacion.html" rel="prev"><small>← Anterior</small>2. El principio de multiplicación</a><a class="next" href="05-con-sin-reposicion.html" rel="next"><small>Siguiente →</small>3. Con y sin reposición</a></div>
+</article></main></div>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
+</body>
+</html>

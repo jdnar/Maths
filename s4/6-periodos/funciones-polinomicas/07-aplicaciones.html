@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Polinomios cúbicos y aplicaciones — Funciones cuadráticas y polinómicas · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Funciones cuadráticas y polinómicas — 4. Polinomios cúbicos y aplicaciones">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Funciones cuadráticas y polinómicas</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-la-parabola.html"><span>1. La parábola: y = ax² + bx + c</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-vertice-raices.html"><span>2. Vértice, eje de simetría y raíces</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-formula-general.html"><span>3. Fórmula general y discriminante</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-area-maxima.html"><span class="badge">Proyecto</span><span>Proyecto 1: el recinto de área máxima</span></a></li>
+<li class="k-theory"><a href="07-aplicaciones.html" class="active" aria-current="page"><span>4. Polinomios cúbicos y aplicaciones</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-tiro.html"><span class="badge">Proyecto</span><span>Proyecto 2: analiza tu propio tiro</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Funciones cuadráticas y polinómicas</p>
+<h1>4. Polinomios cúbicos y aplicaciones</h1>
+
+<p>Cuando lanzas una pelota, su altura sigue (aproximadamente) una función cuadrática del tiempo: <strong>h(t) = −5t² + v<sub>0</sub>t + h<sub>0</sub></strong>, donde t está en segundos, h en metros y el −5 viene de la gravedad (la mitad de 9,8, redondeada). El vértice da la altura máxima y la raíz positiva, el instante de caída.</p>
+<figure class="diagram"><img src="images/diagrama-tiro.svg" alt="Trayectoria de un tiro con altura máxima de 20 metros a los 2 segundos y caída a los 4 segundos"><figcaption>h(t) = −5t² + 20t: sube hasta 20 m a los 2 s y vuelve al suelo a los 4 s.</figcaption></figure>
+
+<h3>Ejemplo resuelto: analizar un tiro</h3>
+<ol><li>Una pelota se lanza desde el suelo con h(t) = −5t² + 20t.</li><li>Altura máxima: t<sub>v</sub> = −20 ÷ (2 × (−5)) = 2 s; h(2) = −20 + 40 = 20 m.</li><li>Caída: −5t² + 20t = 0 → −5t(t − 4) = 0 → t = 0 (lanzamiento) o t = 4 s (caída).</li><li>A los 3 s: h(3) = −45 + 60 = 15 m, la misma altura que a 1 s, por simetría respecto a t = 2.</li></ol>
+
+<h3>Ejemplo resuelto: lanzamiento desde una azotea</h3>
+<ol><li>Desde 15 m de altura: h(t) = −5t² + 10t + 15.</li><li>Vértice: t<sub>v</sub> = −10 ÷ (−10) = 1 s; altura máxima h(1) = −5 + 10 + 15 = 20 m.</li><li>Caída: −5t² + 10t + 15 = 0. Dividiendo entre −5: t² − 2t − 3 = 0 → (t − 3)(t + 1) = 0.</li><li>Las raíces son t = 3 y t = −1; el tiempo negativo no tiene sentido aquí: cae a los 3 s.</li></ol>
+
+<h2>Optimizar es buscar el vértice</h2>
+<p>Muchos problemas de «lo mayor posible» o «lo menor posible» se reducen a una cuadrática: ingresos de una tienda según el precio, área con valla fija, coste de producción… El procedimiento es siempre el mismo: escribir la cantidad como función de una variable, comprobar el signo de a y calcular el vértice.</p>
+<h3>Ejemplo resuelto: precio que maximiza los ingresos</h3>
+<ol><li>Una tienda vende x camisetas al día si el precio es p euros, con x = 100 − 2p. Los ingresos son I(p) = p × (100 − 2p) = −2p² + 100p.</li><li>Vértice: p = −100 ÷ (−4) = 25 €. Entonces x = 100 − 50 = 50 camisetas e ingresos I = 25 × 50 = 1 250 €.</li><li>Con p = 20 € vendería 60 y ganaría 1 200 €; con p = 30 € vendería 40 y también 1 200 €. El vértice gana.</li></ol>
+
+<h2>Un paso más: polinomios cúbicos</h2>
+<p>Un <strong>polinomio cúbico</strong> tiene la forma p(x) = ax³ + bx² + cx + d, con a ≠ 0. Su gráfica tiene forma de S: viene de abajo (si a &gt; 0), sube, puede hacer una pequeña meseta o bajar un tramo, y termina subiendo. Puede cortar al eje x en uno, dos o tres puntos: sus <strong>raíces</strong>.</p>
+<h3>Ejemplo resuelto: leer una cúbica</h3>
+<ol><li>p(x) = x³ − 4x = x(x − 2)(x + 2). Las raíces son x = 0, x = 2 y x = −2: tres cortes con el eje x.</li><li>Valores: p(−1) = −1 + 4 = 3 y p(1) = 1 − 4 = −3. La gráfica baja entre las raíces −2 y 2 pasando por el origen.</li><li>Para x grande, domina x³: p(3) = 27 − 12 = 15 y sigue creciendo.</li></ol>
+
+<h3>Ejemplo resuelto: cúbica con una sola raíz</h3>
+<ol><li>p(x) = x³ + x = x(x² + 1). Como x² + 1 nunca vale 0, la única raíz es x = 0.</li><li>La gráfica cruza el eje x solo en el origen y siempre sube: p(−1) = −2, p(0) = 0, p(1) = 2.</li></ol>
+
+<div class="callout note"><strong>Interpretar siempre:</strong> una raíz negativa o un vértice fuera del intervalo válido pueden ser matemáticamente correctos pero no responder al problema. Di qué descartas y por qué.</div>
+
+<div class="pager"><a class="prev" href="06-proyecto-1-area-maxima.html" rel="prev"><small>← Anterior</small>Proyecto 1: el recinto de área máxima</a><a class="next" href="08-proyecto-2-tiro.html" rel="next"><small>Siguiente →</small>Proyecto 2: analiza tu propio tiro</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

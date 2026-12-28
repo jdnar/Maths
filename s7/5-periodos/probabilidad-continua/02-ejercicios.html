@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ejercicios: probabilidad continua — Probabilidad continua · Maths S7</title>
+<meta name="description" content="Maths S7 · 5 periodos — Probabilidad continua: Ejercicios: probabilidad continua">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Activar o desactivar el modo oscuro">☾ Oscuro</button></header><div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S7 · 5 periodos</a><p class="course-name">Probabilidad continua</p><ol><li class="k-theory"><a href="index.html" class=""><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-densidad.html" class=""><span>1. La función de densidad</span></a></li><li class="k-exercises"><a href="02-ejercicios.html" class="active" aria-current="page"><span>Ejercicios: probabilidad continua</span></a></li><li class="k-theory"><a href="03-uniforme-exponencial.html" class=""><span>2. Uniforme y exponencial</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html" class=""><span>Más ejercicios: probabilidad continua</span></a></li><li class="k-theory"><a href="05-esperanza-varianza.html" class=""><span>3. Esperanza y varianza con integrales</span></a></li><li class="k-project"><a href="06-proyecto-1.html" class=""><span class="badge">Proyecto</span><span>Proyecto 1: Tiempos de espera</span></a></li><li class="k-theory"><a href="07-normal-continua.html" class=""><span>4. La normal como densidad</span></a></li><li class="k-project"><a href="08-proyecto-2.html" class=""><span class="badge">Proyecto</span><span>Proyecto 2: Diseña tu densidad</span></a></li><li class="k-summary"><a href="09-resumen.html" class=""><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>Ejercicios: probabilidad continua</h1>
+<p class="crumb">S7 · 5 periodos · Función de densidad, uniforme, exponencial y normal, esperanza</p><p>Practica con preguntas tipo examen: elige una respuesta en cada una. Si fallas, revisa el error antes de reintentar; al acertar verás la explicación.</p><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> f(x) = 2x en [0,1]: P(X &lt; 0,5) es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">0,5</button><button type="button" class="quiz-opt" data-correct="true">0,25</button><button type="button" class="quiz-opt">1</button><button type="button" class="quiz-opt">0,125</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> ∫₀^0,5 2x dx = 0,25.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Para que kx² en [0,1] sea densidad, k vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">1</button><button type="button" class="quiz-opt">2</button><button type="button" class="quiz-opt" data-correct="true">3</button><button type="button" class="quiz-opt">1/3</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> ∫₀¹kx²dx = k/3 = 1 → k = 3.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> X uniforme en [0,10]: P(X &lt; 3) es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">3</button><button type="button" class="quiz-opt">0,1</button><button type="button" class="quiz-opt">0,7</button><button type="button" class="quiz-opt" data-correct="true">0,3</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Longitud favorable 3 de 10: 0,3.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> La media de la uniforme en [0,10] es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt" data-correct="true">5</button><button type="button" class="quiz-opt">10</button><button type="button" class="quiz-opt">2,5</button><button type="button" class="quiz-opt">0</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Punto medio del intervalo.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Exponencial λ = 0,5: la media es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">0,5</button><button type="button" class="quiz-opt" data-correct="true">2</button><button type="button" class="quiz-opt">1</button><button type="button" class="quiz-opt">4</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Media = 1/λ = 2.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> P(X = 3) para una variable continua es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">f(3)</button><button type="button" class="quiz-opt">0,5</button><button type="button" class="quiz-opt" data-correct="true">0</button><button type="button" class="quiz-opt">depende de la densidad</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Un punto no tiene área: probabilidad 0.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>7.</strong> La integral total de una densidad vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">0</button><button type="button" class="quiz-opt">la media</button><button type="button" class="quiz-opt">depende del dominio</button><button type="button" class="quiz-opt" data-correct="true">1</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es la probabilidad del suceso seguro.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>8.</strong> f(x) = 3x² en [0,1]: P(X &gt; 0,5) es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt" data-correct="true">0,875</button><button type="button" class="quiz-opt">0,125</button><button type="button" class="quiz-opt">0,5</button><button type="button" class="quiz-opt">0,375</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 1 − 0,5³ = 0,875.</div>
+</div><div class="pager"><a class="prev" href="01-densidad.html" rel="prev"><small>← Anterior</small>1. La función de densidad</a><a class="next" href="03-uniforme-exponencial.html" rel="next"><small>Siguiente →</small>2. Uniforme y exponencial</a></div></article></main></div>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body>
+</html>

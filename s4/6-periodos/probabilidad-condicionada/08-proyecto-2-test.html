@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 2: diseña e interpreta un test — Probabilidad condicionada · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Probabilidad condicionada — Proyecto 2: diseña e interpreta un test">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Probabilidad condicionada</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-sucesos.html"><span>1. Sucesos: unión e intersección</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-condicionada.html"><span>2. Probabilidad condicionada P(A|B)</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-independencia-arboles.html"><span>3. Independencia y diagramas de árbol</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-encuesta.html"><span class="badge">Proyecto</span><span>Proyecto 1: encuesta y tabla de contingencia</span></a></li>
+<li class="k-theory"><a href="07-bayes.html"><span>4. El teorema de Bayes (idea sencilla)</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-test.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 2: diseña e interpreta un test</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Probabilidad condicionada</p>
+<h1>Proyecto 2: diseña e interpreta un test</h1>
+
+<p>Elige un contexto: un filtro de correo basura, un detector de plagio, una prueba de dopaje o un test médico inventado. Fija la frecuencia previa y las tasas de acierto y falso positivo, y analiza qué significa un positivo.</p>
+<h2>Pasos</h2>
+<ol><li>Define el suceso buscado, su frecuencia previa y las probabilidades del test en cada grupo.</li><li>Imagina una población redonda (1 000 o 10 000 casos) y construye la tabla o el árbol con conteos.</li><li>Calcula P(buscado | positivo) y P(buscado | negativo).</li><li>Escribe una recomendación: ¿qué debería hacerse tras un positivo? ¿Repetir la prueba, buscar más evidencia…?</li></ol>
+
+<h2>Ejemplo calculado</h2>
+<h3>Ejemplo resuelto: filtro de correo basura</h3>
+<ol><li>El 40 % del correo es basura. El filtro marca como basura el 95 % de la basura y el 2 % del correo bueno.</li><li>De 1 000 correos: 400 basura y 600 buenos. Marcados: 0,95 × 400 = 380 de basura y 0,02 × 600 = 12 buenos.</li><li>P(basura | marcado) = 380 ÷ 392 ≈ 0,969, un 96,9 %: el filtro es fiable al marcar.</li><li>No marcados: 20 de basura y 588 buenos. P(basura | no marcado) = 20 ÷ 608 ≈ 0,033: de cada 100 correos en la bandeja, unos 3 son basura que se coló.</li></ol>
+
+<ul class="checklist"><li>He fijado frecuencia previa y tasas del test con justificación.</li><li>He usado conteos con una población redonda.</li><li>He calculado las dos condicionadas tras el resultado.</li><li>He escrito una recomendación razonada.</li></ul>
+
+<h2>Comprueba tu test</h2>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> En el ejemplo del correo, P(basura | marcado) es, aproximadamente…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">95 %</button>
+<button type="button" class="quiz-opt" data-correct="true">96,9 %</button>
+<button type="button" class="quiz-opt">40 %</button>
+<button type="button" class="quiz-opt">2 %</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 380 de los 392 marcados son basura: 380 ÷ 392 ≈ 0,969.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Si lo buscado es muy raro, un positivo suele ser…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">siempre verdadero</button>
+<button type="button" class="quiz-opt">imposible</button>
+<button type="button" class="quiz-opt">independiente de la frecuencia previa</button>
+<button type="button" class="quiz-opt" data-correct="true">a menudo un falso positivo, aunque el test sea bueno</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es la lección del test médico: la rareza previa domina la interpretación.</div>
+</div>
+
+<div class="pager"><a class="prev" href="07-bayes.html" rel="prev"><small>← Anterior</small>4. El teorema de Bayes (idea sencilla)</a><a class="next" href="09-resumen.html" rel="next"><small>Siguiente →</small>Resumen</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<title>Rectángulo de ocho por cinco centímetros con su perímetro</title>
+<rect x="0" y="0" width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="60" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1f2a44" text-anchor="middle">Perímetro: dar la vuelta a la figura</text><rect x="200" y="120" width="400" height="220" rx="8" fill="#d8f0de" stroke="#3aa655" stroke-width="6"/><text x="400" y="105" font-family="Verdana, Arial, sans-serif" font-size="32" font-weight="bold" fill="#1f2a44" text-anchor="middle">8 cm</text><text x="650" y="240" font-family="Verdana, Arial, sans-serif" font-size="32" font-weight="bold" fill="#1f2a44" text-anchor="middle">5 cm</text><text x="400" y="240" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1f2a44" text-anchor="middle">8 + 5 + 8 + 5</text><text x="400" y="395" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="bold" fill="#3aa655" text-anchor="middle">Perímetro = 26 cm</text>
+</svg>

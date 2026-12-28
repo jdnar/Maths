@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>Rectas y planos en el espacio</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="66" font-size="36" fill="#1f3a5f" text-anchor="middle" font-weight="700">Rectas y planos en el espacio</text>
+<circle cx="400" cy="228" r="112" fill="#ffffff" stroke="#b7791f" stroke-width="8"/>
+<text x="400" y="262" font-size="76" fill="#b7791f" text-anchor="middle" font-weight="700">r⃗</text>
+<text x="400" y="412" font-size="34" fill="#b7791f" text-anchor="middle" font-weight="700">S7 · 5 periodos</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<title>Un triángulo, un cuadrado y un círculo</title>
+<rect x="0" y="0" width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="65" font-family="Verdana, Arial, sans-serif" font-size="36" font-weight="bold" fill="#1f2a44" text-anchor="middle">Formas por todas partes</text><polygon points="150,150 80,330 230,330" fill="#dbe9fb" stroke="#4f83cc" stroke-width="5"/><rect x="300" y="180" width="150" height="150" rx="8" fill="#d8f0de" stroke="#3aa655" stroke-width="5"/><circle cx="590" cy="255" r="80" fill="#fde8d3" stroke="#f2994a" stroke-width="5"/><text x="155" y="395" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1f2a44" text-anchor="middle">Triángulo</text><text x="375" y="395" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1f2a44" text-anchor="middle">Cuadrado</text><text x="590" y="395" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1f2a44" text-anchor="middle">Círculo</text>
+</svg>

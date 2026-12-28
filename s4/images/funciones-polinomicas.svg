@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<title>Icono: x²</title>
+<rect x="0" y="0" width="240" height="240" fill="#fbfcfe"/>
+<rect x="10" y="10" width="220" height="220" rx="36" fill="#dbe9fb" stroke="#2e75b6" stroke-width="6"/><polyline points="65,-2341 67,-2174 69,-2013 70,-1858 72,-1708 74,-1564 76,-1426 78,-1293 80,-1166 82,-1045 83,-929 85,-819 87,-714 89,-616 91,-522 92,-435 94,-353 96,-277 98,-206 100,-141 102,-82 104,-28 105,20 107,62 109,99 111,130 113,155 114,175 116,189 118,198 120,200 122,198 124,189 126,175 127,155 129,130 131,99 133,62 135,20 136,-28 138,-82 140,-141 142,-206 144,-277 146,-353 148,-435 149,-522 151,-616 153,-714 155,-819 157,-929 158,-1045 160,-1166 162,-1293 164,-1426 166,-1564 168,-1708 170,-1858 171,-2013 173,-2174 175,-2341" fill="none" stroke="#2e75b6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="152" font-family="Verdana, Arial, sans-serif" font-size="64" font-weight="bold" fill="#2e75b6" text-anchor="middle">x²</text>
+</svg>

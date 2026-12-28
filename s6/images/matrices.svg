@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" font-family="system-ui, sans-serif">
+<title>Icono del tema</title>
+<rect width="240" height="240" fill="#fbfcfe"/>
+<rect x="14" y="14" width="212" height="212" rx="28" fill="#eef4fb" stroke="#2e75b6" stroke-width="6"/><path d="M 35 185 Q 85 185 115 120 T 205 55" fill="none" stroke="#2e75b6" stroke-width="7" stroke-linecap="round" opacity="0.35"/><text x="120" y="138" font-size="64" fill="#2e75b6" text-anchor="middle" font-weight="700">[A]</text>
+</svg>

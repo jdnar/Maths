@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Interés compuesto — Exponenciales y logaritmos · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Exponenciales y logaritmos — 2. Interés compuesto">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Exponenciales y logaritmos</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-crecimiento-exponencial.html"><span>1. Crecimiento exponencial: y = a · bˣ</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-interes-compuesto.html" class="active" aria-current="page"><span>2. Interés compuesto</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-logaritmos.html"><span>3. Logaritmos: la operación inversa</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-ahorro.html"><span class="badge">Proyecto</span><span>Proyecto 1: tu plan de ahorro</span></a></li>
+<li class="k-theory"><a href="07-aplicaciones.html"><span>4. Aplicaciones: población y decaimiento</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-dos-futuros.html"><span class="badge">Proyecto</span><span>Proyecto 2: dos futuros</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Exponenciales y logaritmos</p>
+<h1>2. Interés compuesto</h1>
+
+<p>Si depositas un capital C a un interés anual del r % y los intereses se suman al capital, cada año tu dinero se multiplica por (1 + r ÷ 100). Es un modelo exponencial:</p>
+<p style="text-align:center"><strong>Capital final = C · (1 + r ÷ 100)ᵗ</strong>, con t en años.</p>
+<p>La diferencia con el interés simple es que aquí los intereses también generan intereses: por eso la curva se va empinando.</p>
+<figure class="diagram"><img src="images/diagrama-interes.svg" alt="Barras del capital de 1000 euros al 5 por ciento anual durante 20 años"><figcaption>1 000 € al 5 % anual: en 20 años se convierten en unos 2 653 €, más del doble.</figcaption></figure>
+
+<h3>Ejemplo resuelto: 1 000 € al 5 % durante 10 años</h3>
+<ol><li>Factor anual: 1 + 5 ÷ 100 = 1,05. Modelo: y = 1 000 · 1,05ᵗ.</li><li>A los 10 años: y = 1 000 · 1,05¹⁰ ≈ 1 000 · 1,6289 ≈ 1 628,89 € (redondeado a céntimos).</li><li>Con interés simple ganarías 50 € cada año: 1 000 + 10 × 50 = 1 500 €. El compuesto da 128,89 € más.</li></ol>
+
+<h3>Ejemplo resuelto: comparar dos ofertas</h3>
+<ol><li>Oferta A: 2 000 € al 3 % durante 5 años → 2 000 · 1,03⁵ ≈ 2 318,55 €.</li><li>Oferta B: 2 000 € al 4 % durante 4 años → 2 000 · 1,04⁴ ≈ 2 339,72 €.</li><li>Gana la B, aunque sea un año menos: el tipo de interés pesa mucho porque se aplica sobre un capital que ya ha crecido.</li></ol>
+
+<div class="callout important"><strong>Ojo con las unidades:</strong> el exponente debe contar los mismos periodos que el tipo de interés. Si el interés es mensual, t cuenta meses y el factor es mensual.</div>
+
+<h2>¿Cuándo se duplica?</h2>
+<p>Al 5 % anual, el dinero se duplica cuando 1,05ᵗ = 2. Probando: 1,05¹⁴ ≈ 1,98 y 1,05¹⁵ ≈ 2,08, así que tarda entre 14 y 15 años (unos 14,2 años, como verás con logaritmos). Una regla rápida es la <strong>regla del 72</strong>: años para duplicar ≈ 72 ÷ porcentaje. Al 5 %: 72 ÷ 5 = 14,4 años, muy cerca del valor exacto.</p>
+<h3>Ejemplo resuelto: regla del 72</h3>
+<ol><li>Al 8 % anual: 72 ÷ 8 = 9 años para duplicar (el valor exacto es unos 9,0 años).</li><li>Al 2 % anual: 72 ÷ 2 = 36 años (exacto: unos 35,0 años). La regla es una aproximación útil, no una igualdad.</li></ol>
+
+<div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

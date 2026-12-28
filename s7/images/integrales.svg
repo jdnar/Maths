@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" font-family="system-ui, sans-serif">
+<title>Icono de Integrales: técnicas y aplicaciones</title>
+<rect width="240" height="240" fill="#fbfcfe"/>
+<circle cx="120" cy="112" r="78" fill="#ffffff" stroke="#2e75b6" stroke-width="7"/>
+<text x="120" y="140" font-size="58" fill="#2e75b6" text-anchor="middle" font-weight="700">∫</text>
+<path d="M45 208 Q120 182 195 208" fill="none" stroke="#2e75b6" stroke-width="6" stroke-linecap="round"/>
+</svg>

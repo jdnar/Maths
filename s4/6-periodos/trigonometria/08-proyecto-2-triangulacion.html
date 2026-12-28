@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 2: triangula tu barrio — Trigonometría · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos): Trigonometría — Proyecto 2: triangula tu barrio">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Trigonometría</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-circulo-unitario.html"><span>1. El círculo unitario</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-radianes.html"><span>2. Radianes y ángulos cualesquiera</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-teorema-seno.html"><span>3. El teorema del seno</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-altura.html"><span class="badge">Proyecto</span><span>Proyecto 1: la altura inaccesible</span></a></li>
+<li class="k-theory"><a href="07-teorema-coseno.html"><span>4. El teorema del coseno</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-triangulacion.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 2: triangula tu barrio</span></a></li>
+<li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Trigonometría</p>
+<h1>Proyecto 2: triangula tu barrio</h1>
+
+<p>Dibuja un mapa a escala de tres lugares de tu entorno (colegio, parque, biblioteca…) usando solo distancias medidas entre dos de ellos y ángulos. Es lo que hacían los topógrafos antes del GPS.</p>
+<h2>Pasos</h2>
+<ol><li>Elige tres puntos A, B y C que formen un triángulo no demasiado aplastado.</li><li>Mide la distancia AB (con pasos calibrados, cinta métrica o un mapa) y los ángulos en A y en B hacia C (con brújula o transportador sobre un plano).</li><li>Calcula el ángulo en C y usa el teorema del seno para hallar AC y BC.</li><li>Dibuja el triángulo a escala y comprueba las distancias midiendo sobre el dibujo.</li></ol>
+
+<h2>Ejemplo calculado</h2>
+<h3>Ejemplo resuelto: colegio, parque y biblioteca</h3>
+<ol><li>AB = 120 m entre el colegio (A) y el parque (B). Desde A, la biblioteca (C) se ve con un ángulo de 50° respecto a AB; desde B, con 35° respecto a BA.</li><li>Ángulo en C: 180° − 50° − 35° = 95°.</li><li>AC ÷ sen 35° = 120 ÷ sen 95° → AC = 120 × 0,5736 ÷ 0,9962 ≈ 69,1 m.</li><li>BC = 120 × sen 50° ÷ sen 95° ≈ 120 × 0,7660 ÷ 0,9962 ≈ 92,3 m. (Redondeos a una cifra decimal.)</li></ol>
+
+<ul class="checklist"><li>He elegido tres puntos y medido la base AB.</li><li>He medido los ángulos en A y en B.</li><li>He calculado AC y BC con el teorema del seno.</li><li>He dibujado a escala y comprobado las medidas.</li><li>He escrito la escala usada en el dibujo.</li></ul>
+
+<h2>Comprueba tu triangulación</h2>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> En el ejemplo, el ángulo en C vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">85°</button>
+<button type="button" class="quiz-opt" data-correct="true">95°</button>
+<button type="button" class="quiz-opt">15°</button>
+<button type="button" class="quiz-opt">145°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Los ángulos de un triángulo suman 180°: 180 − 50 − 35 = 95°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Con AB = 120 m, A = 50°, B = 35°, la distancia BC es, aproximadamente…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">69,1 m</button>
+<button type="button" class="quiz-opt">120 m</button>
+<button type="button" class="quiz-opt">153,2 m</button>
+<button type="button" class="quiz-opt" data-correct="true">92,3 m</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> BC = 120 × sen 50° ÷ sen 95° ≈ 92,3 m. El valor 69,1 m es AC.</div>
+</div>
+
+<div class="pager"><a class="prev" href="07-teorema-coseno.html" rel="prev"><small>← Anterior</small>4. El teorema del coseno</a><a class="next" href="09-resumen.html" rel="next"><small>Siguiente →</small>Resumen</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

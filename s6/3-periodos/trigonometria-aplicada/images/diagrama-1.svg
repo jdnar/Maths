@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" font-family="system-ui, sans-serif">
+<title>El triángulo rectángulo y sus razones</title>
+<rect width="800" height="450" fill="#fbfcfe"/>
+<text x="400" y="58" font-size="34" fill="#1f3a5f" text-anchor="middle" font-weight="700">El triángulo rectángulo y sus razones</text><polygon points="150,370 650,370 650,130" fill="#e8f1fa" stroke="#1f3a5f" stroke-width="6" stroke-linejoin="round"/><polygon points="610,370 610,330 650,330" fill="none" stroke="#1f3a5f" stroke-width="4" stroke-linejoin="round"/><text x="400" y="405" font-size="30" fill="#2e75b6" text-anchor="middle" font-weight="700">adyacente</text><text x="672" y="255" font-size="30" fill="#c0392b" text-anchor="middle" font-weight="700">opuesto</text><text x="350" y="215" font-size="30" fill="#2f855a" text-anchor="middle" font-weight="700">hipotenusa</text><text x="215" y="345" font-size="30" fill="#b7791f" text-anchor="middle" font-weight="700">α</text><text x="400" y="435" font-size="27" fill="#5b6676" text-anchor="middle" font-weight="700">sen α = opuesto/hipotenusa · tan α = opuesto/adyacente</text>
+</svg>
