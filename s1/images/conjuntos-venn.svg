@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<title>Icono: diagrama de Venn de dos conjuntos</title>
+<rect x="0" y="0" width="240" height="240" fill="#fbfcfe"/>
+<rect x="10" y="10" width="220" height="220" rx="36" fill="#e6fcf5" stroke="#0ca678" stroke-width="6"/><circle cx="95" cy="120" r="62" fill="#4f83cc" fill-opacity="0.3" stroke="#4f83cc" stroke-width="6"/><circle cx="150" cy="120" r="62" fill="#eb5757" fill-opacity="0.3" stroke="#eb5757" stroke-width="6"/><text x="122" y="132" font-family="Verdana, Arial, sans-serif" font-size="44" font-weight="bold" fill="#1f2a44" text-anchor="middle">∩</text>
+</svg>

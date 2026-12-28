@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img">
+<title>Icono: un cubo</title>
+<rect x="0" y="0" width="240" height="240" fill="#fbfcfe"/>
+<rect x="10" y="10" width="220" height="220" rx="36" fill="#e6f4ea" stroke="#2f9e44" stroke-width="6"/><polygon points="55,185 160,185 160,80 55,80" fill="#ffffff" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/><polygon points="55,80 160,80 207,33 102,33" fill="#ffffff" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/><polygon points="160,185 207,138 207,33 160,80" fill="#2f9e44" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+</svg>
