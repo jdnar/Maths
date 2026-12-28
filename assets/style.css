@@ -186,3 +186,7 @@ details.solucion[open] summary { margin-bottom: .5rem; }
 .quiz.solved .quiz-feedback { color: #1a7f37; }
 .quiz-explain { margin-top: 10px; border-left: 5px solid var(--tip-bar); background: var(--tip-bg); padding: 10px 16px; border-radius: 0 8px 8px 0; }
 .subject-card small { font-size: .82rem; font-weight: 500; color: var(--muted); }
+
+/* Maths: botones de año en la portada */
+.year-btn { justify-content: center; min-height: 140px; font-size: 2.6rem; font-weight: 800; letter-spacing: .02em; }
+@media (max-width: 560px) { .year-btn { min-height: 110px; font-size: 2rem; } }
