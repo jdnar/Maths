@@ -2,7 +2,8 @@
 
 Cursos de matemáticas en español para los años **S1 a S7**, con teoría paso a paso,
 ejemplos resueltos y ejercicios interactivos tipo test (4 opciones, con explicación
-al acertar) y dos proyectos por tema. Cada tema tiene 10 páginas y diagramas SVG.
+al acertar) y dos proyectos por tema (tres en S1 y S2, con problemas difíciles
+de reto y más diagramas). Cada tema tiene 10 páginas (11 en S1 y S2) y diagramas SVG.
 En **S4 y S5** hay dos opciones, **4 periodos** (estándar) y **6 periodos** (avanzada),
 y en **S6 y S7** tres: **3 periodos**, **5 periodos** y **Matemáticas profundas**
 (Further Mathematics), con 6 temas cada una; en total, 78 temas. S7 está orientado
@@ -11,26 +12,25 @@ también a la preparación del Bachillerato Europeo.
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
 
 En S1 y S2 cada tema indica su equivalente orientativo en los libros de Anaya
-(Matemáticas de 6.º de Primaria y de 1.º de ESO respectivamente), en la tarjeta
-del index de año y en la página «Empieza aquí» del tema; el número de unidad
-puede variar según la edición.
+(Matemáticas de 6.º de Primaria y de 1.º de ESO respectivamente) dentro del tema,
+en su página «Empieza aquí»; el número de unidad puede variar según la edición.
 
 ## Temas
 
 | Año | Tema | Páginas | Contenido |
 | --- | --- | --- | --- |
-| S1 | [Números y operaciones](s1/numeros-operaciones/) | 10 | naturales, prioridad de operaciones, divisibilidad y primos |
-| S1 | [Fracciones y decimales](s1/fracciones-decimales/) | 10 | equivalentes, operaciones sencillas y conversión |
-| S1 | [Geometría básica](s1/geometria-basica/) | 10 | ángulos, polígonos y simetría |
-| S1 | [Medidas, perímetros y áreas](s1/medidas-areas/) | 10 | conversiones, perímetros y áreas |
-| S1 | [Proporcionalidad](s1/proporcionalidad/) | 10 | regla de tres, escalas y porcentajes sencillos |
-| S1 | [Datos y gráficos](s1/datos-graficos/) | 10 | tablas, diagramas y media |
-| S2 | [Números enteros y racionales](s2/enteros-racionales/) | 10 | signos, valor absoluto y operaciones con fracciones |
-| S2 | [Potencias y raíces](s2/potencias-raices/) | 10 | propiedades, notación científica y raíz cuadrada |
-| S2 | [Álgebra y ecuaciones](s2/algebra-ecuaciones/) | 10 | expresiones y ecuaciones de primer grado |
-| S2 | [Triángulos y Pitágoras](s2/triangulos-pitagoras/) | 10 | teorema de Pitágoras y círculo |
-| S2 | [Porcentajes](s2/porcentajes/) | 10 | descuentos, IVA e interés simple |
-| S2 | [Probabilidad](s2/probabilidad/) | 10 | regla de Laplace y frecuencia relativa |
+| S1 | [Números y operaciones](s1/numeros-operaciones/) | 11 | naturales, prioridad de operaciones, divisibilidad y primos |
+| S1 | [Fracciones y decimales](s1/fracciones-decimales/) | 11 | equivalentes, operaciones sencillas y conversión |
+| S1 | [Geometría básica](s1/geometria-basica/) | 11 | ángulos, polígonos y simetría |
+| S1 | [Medidas, perímetros y áreas](s1/medidas-areas/) | 11 | conversiones, perímetros y áreas |
+| S1 | [Proporcionalidad](s1/proporcionalidad/) | 11 | regla de tres, escalas y porcentajes sencillos |
+| S1 | [Datos y gráficos](s1/datos-graficos/) | 11 | tablas, diagramas y media |
+| S2 | [Números enteros y racionales](s2/enteros-racionales/) | 11 | signos, valor absoluto y operaciones con fracciones |
+| S2 | [Potencias y raíces](s2/potencias-raices/) | 11 | propiedades, notación científica y raíz cuadrada |
+| S2 | [Álgebra y ecuaciones](s2/algebra-ecuaciones/) | 11 | expresiones y ecuaciones de primer grado |
+| S2 | [Triángulos y Pitágoras](s2/triangulos-pitagoras/) | 11 | teorema de Pitágoras y círculo |
+| S2 | [Porcentajes](s2/porcentajes/) | 11 | descuentos, IVA e interés simple |
+| S2 | [Probabilidad](s2/probabilidad/) | 11 | regla de Laplace y frecuencia relativa |
 | S3 | [Ecuaciones y sistemas](s3/ecuaciones-sistemas/) | 10 | sistemas 2×2 y problemas |
 | S3 | [Funciones lineales](s3/funciones-lineales/) | 10 | y = mx + n, pendiente y aplicaciones |
 | S3 | [Semejanza y Tales](s3/semejanza-tales/) | 10 | razón de semejanza y medidas indirectas |
@@ -104,7 +104,8 @@ puede variar según la edición.
 index.html      portada con tarjetas por año
 .nojekyll       sirve los archivos tal cual en GitHub Pages
 assets/         style.css, app.js (modo oscuro) y quiz.js (ejercicios tipo test)
-s1/ s2/ s3/     index de año + 6 temas (10 páginas cada uno) + images/ (iconos)
+s1/ s2/         index de año + 6 temas (11 páginas cada uno) + images/ (iconos)
+s3/             index de año + 6 temas (10 páginas cada uno) + images/ (iconos)
 s4/ s5/         selector de opción (4 o 6 periodos) + 4-periodos/ y 6-periodos/
 s6/ s7/         selector de opción (3 o 5 periodos o Matemáticas profundas)
                 + 3-periodos/, 5-periodos/ y matematicas-profundas/
@@ -113,7 +114,7 @@ s6/ s7/         selector de opción (3 o 5 periodos o Matemáticas profundas)
 
 Cada tema vive en `s<n>/<tema>/` (en S4–S7, `s<n>/<opción>/<tema>/`) con
 `index.html` (Empieza aquí), teoría, ejercicios y más ejercicios (test interactivo
-de 4 opciones), dos proyectos, resumen e `images/` (hero y diagramas SVG).
+de 4 opciones), dos proyectos (tres en S1 y S2), resumen e `images/` (hero y diagramas SVG).
 Los index muestran cada tema solo con imagen y nombre.
 
 ## Cómo verlo
