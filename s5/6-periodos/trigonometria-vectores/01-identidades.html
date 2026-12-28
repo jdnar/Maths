@@ -9,5 +9,68 @@
 <p>En el círculo de radio 1, un ángulo θ determina el punto (cos θ, sen θ). Por Pitágoras, <strong>sen²θ + cos²θ = 1</strong> para todo θ: es la <strong>identidad fundamental</strong>. De ella se despeja una razón conociendo la otra (cuidado con el signo según el cuadrante).</p>
   <figure class="diagram"><img src="images/identidad.svg" alt="Círculo unidad con coseno y seno como catetos de hipotenusa 1"><figcaption>La identidad fundamental es el teorema de Pitágoras en el círculo unidad.</figcaption></figure><h3>Ejemplo resuelto: si sen θ = 0,6 y θ es agudo, halla cos θ</h3><ol><li>cos²θ = 1 − sen²θ = 1 − 0,36 = 0,64.</li><li>cos θ = ±0,8; como θ es agudo, el coseno es positivo.</li><li>cos θ = 0,8. (Es el triángulo 3-4-5 escalado.)</li></ol><h3>Ejemplo resuelto: ángulo doble: sen(60°) desde sen(30°)</h3><ol><li>La fórmula del ángulo doble: sen(2θ) = 2 sen θ cos θ.</li><li>Con θ = 30°: sen 60° = 2 × 0,5 × (√3/2) = √3/2 ≈ 0,866.</li><li>Coincide con el valor conocido de sen 60°. ✓</li></ol><p>También existe cos(2θ) = cos²θ − sen²θ. La idea importante: las razones del ángulo doble se expresan con las del ángulo simple, sin necesidad de conocer θ.</p>
   <div class="callout warn"><strong>Error frecuente:</strong> sen(2θ) no es 2 sen θ. Con θ = 30°: sen 60° ≈ 0,866, mientras que 2 sen 30° = 1. El factor cos θ es imprescindible.</div>
+<!-- refuerzo:reaud-s5-6p-teoremas-seno-coseno -->
+<h2>Refuerzo: teoremas del seno y del coseno y área de un triángulo</h2>
+<p>Para triángulos <strong>no rectángulos</strong> valen, con la notación habitual (lado a opuesto al ángulo α, etc.): el <strong>teorema del coseno</strong>, a² = b² + c² − 2bc·cos α; el <strong>teorema del seno</strong>, a/sen α = b/sen β = c/sen γ; y el <strong>área</strong> = (1/2)·b·c·sen α. Se demuestran bajando la altura desde un vértice: la altura es h = c·sen α = b·sen γ (de ahí el teorema del seno y el área (1/2)·base·altura), y aplicando Pitágoras en los dos triángulos rectángulos que forma la altura sale el del coseno. Con α = 90° se recupera Pitágoras.</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s5-6p-teoremas-seno-coseno.svg" alt="Tarjetas con el teorema del coseno, el teorema del seno y la fórmula del área con el ángulo comprendido"><figcaption>La altura desde un vértice demuestra los tres resultados a la vez.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Lados b = 5, c = 7 con ángulo comprendido α = 60°: a² = 25 + 49 − 2·5·7·(1/2) = 39, a = √39 ≈ 6,24.</li><li>Área de ese triángulo: (1/2)·5·7·sen 60° = 17,5·(√3/2) ≈ 15,16.</li><li>Con b = 6, c = 8 y α = 30°: área = (1/2)·6·8·(1/2) = 12.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Con b = 3, c = 4 y α = 90°, el teorema del coseno da a igual a…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">5</button>
+<button type="button" class="quiz-opt">7</button>
+<button type="button" class="quiz-opt">√7</button>
+<button type="button" class="quiz-opt">25</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> a² = 9 + 16 − 0 = 25: es Pitágoras, a = 5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> En un triángulo, a = 10, α = 30° y β = 90°. El lado b vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt" data-correct="true">20</button>
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt">5√3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> b/sen 90° = 10/sen 30° = 20, luego b = 20.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Área con lados 6 y 8 y ángulo comprendido 30°:</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">24</button>
+<button type="button" class="quiz-opt" data-correct="true">12</button>
+<button type="button" class="quiz-opt">48</button>
+<button type="button" class="quiz-opt">6√3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (1/2)·6·8·sen 30° = 24·(1/2) = 12.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> El teorema del coseno se usa sobre todo cuando se conocen…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">dos ángulos y un lado</button>
+<button type="button" class="quiz-opt" data-correct="true">dos lados y el ángulo comprendido</button>
+<button type="button" class="quiz-opt">solo los ángulos</button>
+<button type="button" class="quiz-opt">el área</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Con dos lados y el ángulo entre ellos da el tercer lado directamente.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Si α es obtuso, cos α es negativo y a² resulta…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">menor que b² + c²</button>
+<button type="button" class="quiz-opt" data-correct="true">mayor que b² + c²</button>
+<button type="button" class="quiz-opt">igual a b² + c²</button>
+<button type="button" class="quiz-opt">negativo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> −2bc·cos α se vuelve positivo: el lado opuesto a un ángulo obtuso es el más largo.</div>
+</div>
+<!-- /refuerzo:reaud-s5-6p-teoremas-seno-coseno -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

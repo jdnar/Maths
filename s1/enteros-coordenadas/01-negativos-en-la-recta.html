@@ -27,8 +27,76 @@
 <h3>Ejemplo resuelto: |−12| y el opuesto de −4</h3>
 <ol><li>−12 está a 12 pasos del cero, así que |−12| = 12.</li><li>El opuesto de −4 está a 4 pasos al otro lado: es 4.</li></ol>
 <div class="callout important"><strong>Error frecuente:</strong> pensar que −10 es mayor que −2 porque 10 es mayor que 2. En la recta, −10 está mucho más a la izquierda: −10 &lt; −2.</div>
+<!-- refuerzo:transitividad-orden -->
+<h2>Refuerzo: la transitividad de &lt; y &gt;</h2>
+<p>Comparar enteros tiene una propiedad que usas sin darte cuenta: la <strong>transitividad</strong>. Si <em>a</em> &lt; <em>b</em> y <em>b</em> &lt; <em>c</em>, entonces seguro que <em>a</em> &lt; <em>c</em>, aunque no compares <em>a</em> y <em>c</em> directamente. En la recta es evidente: <em>a</em> está a la izquierda de <em>b</em> y <em>b</em> a la izquierda de <em>c</em>, así que <em>a</em> queda a la izquierda de <em>c</em>. Lo mismo vale con &gt;: si <em>a</em> &gt; <em>b</em> y <em>b</em> &gt; <em>c</em>, entonces <em>a</em> &gt; <em>c</em>.</p>
+<h3>Ejemplo resuelto: encadenar temperaturas</h3>
+<ol><li>El lunes hizo −8 °C, el martes −5 °C y el miércoles −1 °C.</li>
+<li>−8 &lt; −5 y −5 &lt; −1.</li>
+<li>Por transitividad, −8 &lt; −1: el lunes hizo más frío que el miércoles, sin mirar la recta otra vez.</li></ol>
+<h3>Ejemplo resuelto: ordenar usando cadenas</h3>
+<ol><li>Quieres ordenar −3, 4 y −7. Sabes que −7 &lt; −3 y que −3 &lt; 4.</li>
+<li>La cadena completa es −7 &lt; −3 &lt; 4, y la transitividad garantiza también −7 &lt; 4.</li></ol>
+<figure class="diagram"><img src="images/transitividad.svg" alt="Cajas que muestran la transitividad: si a es menor que b y b es menor que c, entonces a es menor que c"><figcaption>La transitividad permite encadenar comparaciones.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Si −9 &lt; −4 y −4 &lt; 0, ¿qué puedes afirmar?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">−9 &gt; 0</button>
+<button type="button" class="quiz-opt" data-correct="true">−9 &lt; 0</button>
+<button type="button" class="quiz-opt">−9 = 0</button>
+<button type="button" class="quiz-opt">No se puede saber</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Por transitividad: −9 &lt; −4 &lt; 0, así que −9 &lt; 0.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Si a &gt; b y b &gt; c, entonces…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">a &lt; c</button>
+<button type="button" class="quiz-opt">a = c</button>
+<button type="button" class="quiz-opt" data-correct="true">a &gt; c</button>
+<button type="button" class="quiz-opt">b es el mayor</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La transitividad también vale con &gt;: a &gt; b &gt; c implica a &gt; c.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> ¿Cuál es la cadena correcta de menor a mayor?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">−2 &lt; −6 &lt; 1</button>
+<button type="button" class="quiz-opt" data-correct="true">−6 &lt; −2 &lt; 1</button>
+<button type="button" class="quiz-opt">1 &lt; −2 &lt; −6</button>
+<button type="button" class="quiz-opt">−6 &lt; 1 &lt; −2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> En la recta, de izquierda a derecha: −6, −2, 1.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Tres ciudades: A está a −12 °C, B a −3 °C y C a 5 °C. ¿Cuál es la más fría?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">A</button>
+<button type="button" class="quiz-opt">B</button>
+<button type="button" class="quiz-opt">C</button>
+<button type="button" class="quiz-opt">Las tres igual</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> −12 &lt; −3 &lt; 5: la más fría es A, a −12 °C.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Si x &lt; 3 y 3 &lt; y, ¿qué es seguro?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">x &gt; y</button>
+<button type="button" class="quiz-opt">x = y</button>
+<button type="button" class="quiz-opt">y &lt; 3</button>
+<button type="button" class="quiz-opt" data-correct="true">x &lt; y</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> x &lt; 3 &lt; y implica x &lt; y por transitividad.</div>
+</div>
+<!-- /refuerzo:transitividad-orden -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios: enteros y coordenadas</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

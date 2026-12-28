@@ -7,5 +7,68 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S5 · 6 periodos</a><p class="course-name">Geometría del espacio</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-posiciones-relativas.html"><span>1. Posiciones relativas de rectas y planos</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li><li class="k-theory"><a href="03-angulos-distancias-solidos.html" class="active" aria-current="page"><span>2. Ángulos y distancias en sólidos</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li><li class="k-theory"><a href="05-secciones-planas.html"><span>3. Secciones planas</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: ¿Cabe en la maleta?</span></a></li><li class="k-theory"><a href="07-superficie-volumen-compuestos.html"><span>4. Superficie y volumen compuestos</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: La tienda de campaña</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: El depósito del jardín</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside>
 <main class="content"><article><p class="crumb">S5 · 6 periodos · Geometría del espacio</p><h1>2. Ángulos y distancias en sólidos</h1>
 <p>Casi todo cálculo en un sólido se reduce a encontrar el <strong>triángulo rectángulo escondido</strong> y aplicar Pitágoras o trigonometría. La diagonal de un ortoedro de lados a, b, c mide √(a² + b² + c²): dos Pitágoras seguidos. En una pirámide conviene distinguir <strong>altura</strong> (del vértice al centro de la base), <strong>apotema</strong> (del vértice al punto medio de un lado) y <strong>arista lateral</strong> (del vértice a una esquina).</p><figure class="diagram"><img src="images/diagonal-cubo.svg" alt="Diagonal de la cara y diagonal espacial de un cubo"><figcaption>Primero la diagonal de la cara (a√2), después la espacial (a√3).</figcaption></figure><figure class="diagram"><img src="images/piramide.svg" alt="Altura, apotema y arista lateral de una pirámide"><figcaption>Tres segmentos distintos desde el vértice: no los confundas.</figcaption></figure><h3>Ejemplo resuelto: pirámide cuadrada de base 6 y arista lateral 5</h3><ol><li>La semidiagonal de la base mide (6√2)/2 = 3√2 ≈ 4,24.</li><li>Altura: h = √(5² − (3√2)²) = √(25 − 18) = √7 ≈ 2,65.</li><li>Ángulo de la arista lateral con la base: sen θ = √7/5, θ ≈ 32°.</li></ol><figure class="diagram"><img src="images/angulo-diagonal.svg" alt="Ángulo de la diagonal del cubo con la base, unos 35 grados"><figcaption>La diagonal del cubo forma siempre unos 35,3° con la base, sea cual sea su tamaño.</figcaption></figure><div class="callout tip"><strong>Ángulo con un plano:</strong> es el ángulo entre la recta y su proyección sobre el plano. En el cubo, la diagonal forma arctan(1/√2) ≈ 35,3° con la base.</div>
+<!-- refuerzo:reaud-s5-6p-cono-secciones -->
+<h2>Refuerzo: altura del cono con ángulos y secciones por Tales</h2>
+<p>Las longitudes en sólidos se calculan en <strong>secciones planas</strong>: la sección axial de un cono es un triángulo isósceles de base 2r y lados la generatriz g, que se parte en dos triángulos rectángulos de catetos r y h e hipotenusa g. Con el ángulo α que la generatriz forma con la base: tan α = h/r y cos α = r/g. Con el ángulo en el vértice se trabaja con su mitad.</p><p>Un corte <strong>paralelo a la base</strong> de un cono o una pirámide da una figura semejante a la base (Tales en el espacio): a una fracción k de la altura desde el vértice, las longitudes se multiplican por k y las áreas por k². Lo mismo vale para las aristas de una pirámide: la sección por el vértice y la diagonal de la base reduce el problema a un triángulo plano.</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s5-6p-cono-secciones.svg" alt="Tarjetas con la tangente del ángulo de la generatriz, la relación de Pitágoras entre generatriz radio y altura, y el corte paralelo a la base"><figcaption>La sección axial convierte el cono en un triángulo rectángulo; Tales escala las secciones paralelas.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Cono de radio r = 5 cm y generatriz a 40° de la base: h = 5·tan 40° ≈ 5·0,839 ≈ 4,20 cm. Generatriz: g = 5/cos 40° ≈ 6,53 cm. Comprobación: √(25 + 17,6) ≈ 6,53 ✓</li><li>Corte paralelo a la base a mitad de altura desde el vértice (k = 1/2): el círculo sección tiene radio r/2 y área un cuarto de la base.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Cono de radio 6 y generatriz a 45° de la base: h vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">6</button>
+<button type="button" class="quiz-opt">6√2</button>
+<button type="button" class="quiz-opt">3</button>
+<button type="button" class="quiz-opt">12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> h = r·tan 45° = 6.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Si r = 3 y h = 4, la generatriz g vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">5</button>
+<button type="button" class="quiz-opt">7</button>
+<button type="button" class="quiz-opt">√7</button>
+<button type="button" class="quiz-opt">12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> g = √(9 + 16) = 5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Un corte paralelo a la base a 2/3 de la altura desde el vértice da una sección de área…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">2/3 de la base</button>
+<button type="button" class="quiz-opt" data-correct="true">4/9 de la base</button>
+<button type="button" class="quiz-opt">la misma</button>
+<button type="button" class="quiz-opt">1/3 de la base</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Las áreas escalan con k² = (2/3)² = 4/9.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> La sección axial de un cono es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">un círculo</button>
+<button type="button" class="quiz-opt" data-correct="true">un triángulo isósceles</button>
+<button type="button" class="quiz-opt">una elipse</button>
+<button type="button" class="quiz-opt">un rectángulo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Dos generatrices y el diámetro de la base.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Pirámide cuadrada de base 6 y altura 4: la arista lateral mide…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">√34 ≈ 5,83</button>
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt">√52 ≈ 7,21</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Semidiagonal de la base: 3√2; arista = √(18 + 16) = √34 ≈ 5,83.</div>
+</div>
+<!-- /refuerzo:reaud-s5-6p-cono-secciones -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

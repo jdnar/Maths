@@ -47,10 +47,73 @@
 
 <div class="callout note"><strong>Con o sin reposición:</strong> si devuelves la bola, las probabilidades no cambian entre extracciones; si no, hay que actualizar los conteos.</div>
 
+<!-- refuerzo:reaud-s4-4p-independencia-omega -->
+<h2>Refuerzo: independencia, Ω infinito y frecuencia relativa</h2>
+<p>Dos sucesos son <strong>independientes</strong> si saber que ocurrió uno no cambia la probabilidad del otro: en el árbol, las ramas de la segunda etapa llevan las mismas probabilidades salga lo que salga en la primera (por ejemplo, dos lanzamientos de una moneda, o extraer <em>con</em> devolución). Sin devolución hay dependencia: las probabilidades se actualizan.</p><p>El espacio muestral Ω puede ser <strong>infinito</strong>: «número de lanzamientos hasta que salga cara» puede ser 1, 2, 3, … sin tope. Y la probabilidad se entiende desde la <strong>frecuencia relativa</strong>: al repetir mucho un experimento, la frecuencia relativa de un suceso se estabiliza cerca de su probabilidad (ley de los grandes números).</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s4-4p-independencia-omega.svg" alt="Tarjetas que comparan extraer con devolución, donde las ramas del árbol no cambian, con extraer sin devolución, y un espacio muestral infinito"><figcaption>Independencia significa que la segunda etapa del árbol no depende de la primera.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Dos monedas: P(dos caras) = 0,5 × 0,5 = 0,25. Las ramas del segundo lanzamiento son 0,5/0,5 salga lo que salga: independientes.</li><li>Bolsa con 3 rojas y 7 azules, sin devolución: P(roja y roja) = (3/10)·(2/9) = 6/90 = 1/15 ≈ 0,067. La segunda rama cambió de 3/10 a 2/9: dependencia.</li><li>Lanzar una moneda 1000 veces: la frecuencia relativa de caras rondará 0,5, aunque en 10 lanzamientos pueda salir 0,8.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Extraer dos bolas con devolución: las extracciones son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">dependientes</button>
+<button type="button" class="quiz-opt" data-correct="true">independientes</button>
+<button type="button" class="quiz-opt">excluyentes</button>
+<button type="button" class="quiz-opt">exhaustivas</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Al devolver la bola, la composición no cambia: la segunda probabilidad no depende de la primera.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> P(dos caras) con dos monedas justas es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,5</button>
+<button type="button" class="quiz-opt" data-correct="true">0,25</button>
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt">0,75</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Independencia: 0,5 × 0,5 = 0,25.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> «Lanzamientos hasta la primera cara» tiene un espacio muestral…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">{1, 2}</button>
+<button type="button" class="quiz-opt">finito de 6 elementos</button>
+<button type="button" class="quiz-opt" data-correct="true">infinito: 1, 2, 3, …</button>
+<button type="button" class="quiz-opt">vacío</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Puede tardar cualquier número de lanzamientos: Ω no tiene tope.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Al repetir un experimento muchísimas veces, la frecuencia relativa…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">vale siempre 0,5</button>
+<button type="button" class="quiz-opt" data-correct="true">se acerca a la probabilidad del suceso</button>
+<button type="button" class="quiz-opt">crece sin parar</button>
+<button type="button" class="quiz-opt">es exactamente la probabilidad en cada tanda</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es la ley de los grandes números: se estabiliza cerca de la probabilidad.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Sin devolución, tras sacar una roja de una bolsa de 3 rojas y 7 azules, P(roja) pasa a ser…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">3/10</button>
+<button type="button" class="quiz-opt" data-correct="true">2/9</button>
+<button type="button" class="quiz-opt">3/9</button>
+<button type="button" class="quiz-opt">2/10</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Quedan 2 rojas de 9 bolas: 2/9. La probabilidad cambió: hay dependencia.</div>
+</div>
+<!-- /refuerzo:reaud-s4-4p-independencia-omega -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-juego.html" rel="next"><small>Siguiente →</small>Proyecto 1: diseña un juego justo</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

@@ -7,5 +7,68 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S5 · 4 periodos</a><p class="course-name">Modelos periódicos y radianes</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-radianes.html"><span>1. Radianes: medir ángulos con el arco</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li><li class="k-theory"><a href="03-seno-coseno-circulo.html" class="active" aria-current="page"><span>2. Seno y coseno en el círculo unitario</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li><li class="k-theory"><a href="05-amplitud-periodo-desplazamiento.html"><span>3. Amplitud, periodo y desplazamientos</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: El calendario de mareas de tu puerto</span></a></li><li class="k-theory"><a href="07-mareas-y-horas-de-luz.html"><span>4. Modelos reales: mareas y horas de luz</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: Horas de luz en dos ciudades</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: La noria y la temperatura del día</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside>
 <main class="content"><article><p class="crumb">S5 · 4 periodos · Modelos periódicos y radianes</p><h1>2. Seno y coseno en el círculo unitario</h1>
 <p>En el círculo de radio 1, un punto que forma un ángulo θ con el eje x positivo tiene coordenadas <strong>P = (cos θ, sen θ)</strong>. Así, el seno y el coseno dejan de ser «cosas de triángulos» y se convierten en funciones definidas para cualquier ángulo, también mayor que 360° o negativo: al dar vueltas, los valores se repiten cada 2π.</p><figure class="diagram"><img src="images/circulo-unitario.svg" alt="Punto en el círculo unitario con coordenadas coseno y seno"><figcaption>cos θ es la coordenada x y sen θ la coordenada y del punto del círculo unitario.</figcaption></figure><div class="tablewrap"><table><thead><tr><th scope="col">θ</th><th scope="col">0</th><th scope="col">π/6 (30°)</th><th scope="col">π/4 (45°)</th><th scope="col">π/3 (60°)</th><th scope="col">π/2 (90°)</th><th scope="col">π (180°)</th></tr></thead><tbody><tr><td>sen θ</td><td>0</td><td>1/2</td><td>√2/2 ≈ 0,71</td><td>√3/2 ≈ 0,87</td><td>1</td><td>0</td></tr><tr><td>cos θ</td><td>1</td><td>√3/2 ≈ 0,87</td><td>√2/2 ≈ 0,71</td><td>1/2</td><td>0</td><td>−1</td></tr></tbody></table></div><h3>Ejemplo resuelto: seno y coseno de 5π/6 (150°)</h3><ol><li>El punto está en el segundo cuadrante, simétrico del de π/6 respecto del eje y.</li><li>sen(5π/6) = sen(π/6) = 1/2. cos(5π/6) = −cos(π/6) = −√3/2 ≈ −0,87.</li><li>La coordenada y es positiva (arriba) y la x negativa (a la izquierda): los signos se leen en el dibujo.</li></ol><h3>Ejemplo resuelto: usar sen²θ + cos²θ = 1</h3><ol><li>Si sen θ = 0,6 y θ está en el primer cuadrante, cos²θ = 1 − 0,36 = 0,64.</li><li>cos θ = 0,8 (positivo en el primer cuadrante). Es Pitágoras en el círculo de radio 1.</li></ol><div class="callout tip"><strong>Truco:</strong> la gráfica de y = sen x es la coordenada y del punto al dar vueltas: sube a 1 en π/2, baja a 0 en π, a −1 en 3π/2 y vuelve a 0 en 2π. El coseno es la misma onda empezando en 1.</div>
+<!-- refuerzo:reaud-s5-4p-tangente-angulos-estandar -->
+<h2>Refuerzo: la gráfica de y = tan x y de dónde salen los ángulos estándar</h2>
+<p>La <strong>tangente</strong> también es periódica, pero su periodo es <strong>π</strong> (no 2π) y su gráfica tiene <strong>asíntotas verticales</strong> donde cos x = 0, es decir en x = π/2 + kπ: ahí tan x no existe y la curva se dispara a ±∞. En un periodo, tan x crece de −∞ a +∞ pasando por 0 en x = 0 y por 1 en x = π/4.</p><p>Los valores estándar no se memorizan sin más: se <strong>derivan</strong> de dos triángulos. El isósceles rectángulo de catetos 1 da hipotenusa √2 y sen 45° = cos 45° = √2/2. Medio triángulo equilátero de lado 2 da catetos 1 y √3, de donde sen 30° = 1/2, cos 30° = √3/2, sen 60° = √3/2 y cos 60° = 1/2.</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s5-4p-tangente-angulos-estandar.svg" alt="Tarjetas con el periodo pi de la tangente, sus asíntotas en pi medios más k pi y el valor tan de pi cuartos igual a 1"><figcaption>La tangente se repite cada π y no existe donde el coseno se anula.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>tan(π/4) = sen(π/4)/cos(π/4) = 1, porque seno y coseno coinciden en 45°.</li><li>En x = π/2 el punto del círculo unitario es (0, 1): cos = 0 y tan = 1/0 no existe: asíntota.</li><li>Medio equilátero: hipotenusa 2, cateto corto 1 (opuesto a 30°), cateto largo √(4 − 1) = √3. sen 30° = 1/2, cos 30° = √3/2.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> El periodo de y = tan x es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">2π</button>
+<button type="button" class="quiz-opt" data-correct="true">π</button>
+<button type="button" class="quiz-opt">π/2</button>
+<button type="button" class="quiz-opt">4π</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La tangente se repite cada π radianes.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> tan x no existe en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">x = 0</button>
+<button type="button" class="quiz-opt">x = π/4</button>
+<button type="button" class="quiz-opt" data-correct="true">x = π/2</button>
+<button type="button" class="quiz-opt">x = π</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> En π/2 el coseno vale 0 y no se puede dividir entre 0.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> sen 30° vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">√3/2</button>
+<button type="button" class="quiz-opt" data-correct="true">1/2</button>
+<button type="button" class="quiz-opt">√2/2</button>
+<button type="button" class="quiz-opt">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> En medio equilátero, el cateto opuesto a 30° es la mitad de la hipotenusa.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> cos 45° vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1/2</button>
+<button type="button" class="quiz-opt">√3/2</button>
+<button type="button" class="quiz-opt" data-correct="true">√2/2</button>
+<button type="button" class="quiz-opt">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Del triángulo isósceles rectángulo de catetos 1 e hipotenusa √2.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> tan 60° vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1/√3</button>
+<button type="button" class="quiz-opt" data-correct="true">√3</button>
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt">√3/2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> tan 60° = sen 60°/cos 60° = (√3/2)/(1/2) = √3.</div>
+</div>
+<!-- /refuerzo:reaud-s5-4p-tangente-angulos-estandar -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

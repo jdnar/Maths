@@ -47,10 +47,73 @@
 <li>√9 = 3 ∈ ℕ: ojo, no todo radical es irracional.</li>
 <li>√7 y π son irracionales. 22/7 es racional: es una buena aproximación de π, pero no es π.</li></ol></div>
 <div class="callout tip"><strong>Densidad:</strong> entre dos reales distintos siempre hay otro (por ejemplo, su media). La recta no tiene «siguiente número»: por eso aproximar es siempre posible con la precisión que quieras.</div>
+<!-- refuerzo:reaud-s4-6p-primos-delta-sigma -->
+<h2>Refuerzo: primos, m.c.d./m.c.m., Δ, Σ y decimales periódicos</h2>
+<p>La <strong>descomposición en factores primos</strong> organiza el cálculo en ℚ: con ella se obtienen el m.c.d. (primos comunes, menor exponente) y el m.c.m. (todos los primos, mayor exponente), se simplifican fracciones y se decide si un decimal es exacto (denominador simplificado solo con factores 2 y 5) o periódico. Todo racional se escribe q = a/b con a ∈ ℤ, b ∈ ℕ*, y todo decimal periódico se convierte en fracción restando múltiplos adecuados.</p><p>Dos notaciones que usarás mucho: <strong>Δ</strong> (delta) significa «variación de»: Δx = x<sub>final</sub> − x<sub>inicial</sub>. Y <strong>Σ</strong> (sigma) significa «suma de»: Σ<sub>i=1</sub><sup>4</sup> i = 1 + 2 + 3 + 4 = 10.</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s4-6p-primos-delta-sigma.svg" alt="Tarjetas con la descomposición en primos de 72, la notación delta para la variación y sigma para la suma de 1 a 4"><figcaption>Descomponer en primos da el m.c.d. y el m.c.m.; Δ nombra cambios y Σ nombra sumas.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>72 = 2³·3² y 108 = 2²·3³. m.c.d. = 2²·3² = 36; m.c.m. = 2³·3³ = 216. Comprobación: 36 × 216 = 7776 = 72 × 108 ✓</li><li>0,2727… como fracción: x = 0,2727…, 100x = 27,2727…, 99x = 27, x = 27/99 = 3/11.</li><li>Si la temperatura pasa de 18 °C a 23 °C, ΔT = 23 − 18 = +5 °C.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> El m.c.d.(72, 108) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">18</button>
+<button type="button" class="quiz-opt" data-correct="true">36</button>
+<button type="button" class="quiz-opt">54</button>
+<button type="button" class="quiz-opt">216</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 72 = 2³·3², 108 = 2²·3³; comunes con menor exponente: 2²·3² = 36.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> El m.c.m.(72, 108) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">108</button>
+<button type="button" class="quiz-opt">144</button>
+<button type="button" class="quiz-opt" data-correct="true">216</button>
+<button type="button" class="quiz-opt">432</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Todos los primos con mayor exponente: 2³·3³ = 216.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> 0,4545… como fracción es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">45/100</button>
+<button type="button" class="quiz-opt" data-correct="true">5/11</button>
+<button type="button" class="quiz-opt">4/9</button>
+<button type="button" class="quiz-opt">45/99 sin simplificar</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 99x = 45, x = 45/99 = 5/11.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Si x pasa de 7 a 3, Δx vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">4</button>
+<button type="button" class="quiz-opt" data-correct="true">−4</button>
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt">−10</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Δx = valor final − inicial = 3 − 7 = −4.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Σ<sub>i=1</sub><sup>5</sup> i vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt" data-correct="true">15</button>
+<button type="button" class="quiz-opt">25</button>
+<button type="button" class="quiz-opt">5</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 1 + 2 + 3 + 4 + 5 = 15.</div>
+</div>
+<!-- /refuerzo:reaud-s4-6p-primos-delta-sigma -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

@@ -52,10 +52,73 @@
 <li>Despeja y simplifica: x = 27/99 = <strong>3/11</strong>. Comprobación: 3 ÷ 11 = 0,2727… ✓</li></ol></div>
 <div class="callout note"><strong>Ejemplo resuelto (mixto).</strong> 1,2333…: con x = 1,2333…, 10x = 12,333… y 100x = 123,333… Restando, 90x = 111, así que x = 111/90 = <strong>37/30</strong>.</div>
 <div class="callout tip"><strong>Error típico:</strong> creer que 0,999… es «casi 1». Con el método: x = 0,999…, 10x = 9,999…, 9x = 9 y x = 1 exactamente. Es el mismo número con dos escrituras.</div>
+<!-- refuerzo:reaud-s4-4p-mcm-mcd -->
+<h2>Refuerzo: m.c.d., m.c.m. y simplificar en ℚ</h2>
+<p>El <strong>máximo común divisor</strong> (m.c.d.) de dos enteros es el mayor entero que divide a ambos; el <strong>mínimo común múltiplo</strong> (m.c.m.) es el menor múltiplo positivo común. Descomponiendo en factores primos: en el m.c.d. se toman los primos comunes con el <em>menor</em> exponente y en el m.c.m. todos los primos con el <em>mayor</em> exponente. Sirven para simplificar fracciones (dividir por el m.c.d.) y para sumarlas (denominador común = m.c.m.).</p><p>También hay que distinguir el <strong>valor exacto</strong> del <strong>aproximado</strong>: 1/3 es exacto; 0,333 es una aproximación. La calculadora trabaja en modo aproximado salvo que conserve la fracción: comprueba siempre si el resultado debe darse exacto o redondeado.</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s4-4p-mcm-mcd.svg" alt="Tarjetas con la descomposición de 36 y 48, su máximo común divisor 12 y su mínimo común múltiplo 144"><figcaption>36 = 2²·3² y 48 = 2⁴·3: el m.c.d. toma 2²·3 = 12 y el m.c.m. toma 2⁴·3² = 144.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>36 = 2²·3² y 48 = 2⁴·3.</li><li>m.c.d.(36, 48) = 2²·3 = 12; simplifica 36/48 = 3/4 dividiendo por 12.</li><li>m.c.m.(36, 48) = 2⁴·3² = 144; es el denominador común de 5/36 + 7/48 = (20 + 21)/144 = 41/144.</li><li>Comprobación: m.c.d. × m.c.m. = 12 × 144 = 1728 = 36 × 48.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> El m.c.d.(36, 48) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">6</button>
+<button type="button" class="quiz-opt" data-correct="true">12</button>
+<button type="button" class="quiz-opt">18</button>
+<button type="button" class="quiz-opt">144</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 36 = 2²·3² y 48 = 2⁴·3; primos comunes con menor exponente: 2²·3 = 12.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> El m.c.m.(36, 48) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">72</button>
+<button type="button" class="quiz-opt">96</button>
+<button type="button" class="quiz-opt" data-correct="true">144</button>
+<button type="button" class="quiz-opt">1728</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Todos los primos con mayor exponente: 2⁴·3² = 16·9 = 144.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Simplificada al máximo, 36/48 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">6/8</button>
+<button type="button" class="quiz-opt" data-correct="true">3/4</button>
+<button type="button" class="quiz-opt">9/12</button>
+<button type="button" class="quiz-opt">12/16</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Se divide numerador y denominador por el m.c.d., 12: 36/48 = 3/4.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Para sumar 1/6 + 1/8, el denominador común mínimo es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">14</button>
+<button type="button" class="quiz-opt" data-correct="true">24</button>
+<button type="button" class="quiz-opt">48</button>
+<button type="button" class="quiz-opt">2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> m.c.m.(6, 8) = 24; 1/6 + 1/8 = 4/24 + 3/24 = 7/24.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> ¿Cuál es un valor exacto de 1/3?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,333</button>
+<button type="button" class="quiz-opt">0,34</button>
+<button type="button" class="quiz-opt" data-correct="true">la fracción 1/3 (o 0,333…)</button>
+<button type="button" class="quiz-opt">33 %</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 0,333 y 33 % son aproximaciones; el valor exacto es la fracción o el decimal periódico completo.</div>
+</div>
+<!-- /refuerzo:reaud-s4-4p-mcm-mcd -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

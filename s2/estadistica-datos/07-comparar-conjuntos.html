@@ -12,7 +12,75 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S2</a><p class="course-name">Estadística: recoger y comparar datos</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-disenar-encuesta.html"><span>1. Diseñar una encuesta</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: encuestas y tipos de datos</span></a></li><li class="k-theory"><a href="03-frecuencias-agrupadas.html"><span>2. Tablas de frecuencias agrupadas</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: frecuencias agrupadas</span></a></li><li class="k-theory"><a href="05-lineas-y-sectores.html"><span>3. Diagramas de líneas y de sectores</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: Encuesta a la clase</span></a></li><li class="k-theory"><a href="07-comparar-conjuntos.html" class="active" aria-current="page"><span>4. Comparar dos conjuntos de datos</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: Dos equipos, ¿cuál es más regular?</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Informe de datos de la semana</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>4. Comparar dos conjuntos de datos</h1>
 <p class="crumb">S2 · Estadística: recoger y comparar datos</p>
 <p>Para comparar dos conjuntos no basta un solo número. La <strong>media</strong> (suma entre número de datos) y la <strong>mediana</strong> (valor central ordenado) dicen dónde está el centro; el <strong>rango</strong> (máximo − mínimo) dice cuánto se dispersan los datos.</p><figure class="diagram"><img src="images/comparar-conjuntos.svg" alt="Dos conjuntos con la misma media 10 pero rangos 8 y 16"><figcaption>Misma media, distinta dispersión: el rango lo revela.</figcaption></figure><p>Dos clases pueden tener la misma media y ser muy distintas: una con notas parecidas y otra con notas extremas. La mediana resiste mejor los valores extremos que la media: un solo dato muy grande arrastra la media, pero apenas mueve la mediana.</p><h3>Ejemplo resuelto: Media, mediana y rango</h3><ol><li>Datos: 4, 6, 6, 8, 11.</li><li>Media: (4 + 6 + 6 + 8 + 11) ÷ 5 = 35 ÷ 5 = 7.</li><li>Mediana: el central, 6. Rango: 11 − 4 = 7.</li></ol><h3>Ejemplo resuelto: Comparar dos equipos</h3><ol><li>Equipo A: media 10, rango 8. Equipo B: media 10, rango 16.</li><li>Centros iguales, pero B es mucho menos regular: sus resultados varían el doble.</li></ol><div class="callout note"><strong>Idea clave: </strong>Centro (media y mediana) más dispersión (rango): así se comparan dos conjuntos.</div>
+<!-- refuerzo:moda-comparar -->
+<h2>Refuerzo: la moda al comparar dos conjuntos de datos</h2>
+<p>Para comparar dos conjuntos se usan varias medidas a la vez: la <strong>media</strong> y la <strong>mediana</strong> localizan el centro, la <strong>moda</strong> dice qué valor se repite más (el valor típico) y el <strong>rango</strong> mide la dispersión. Un solo número puede engañar: dos conjuntos pueden tener la misma media y el mismo rango y aun así ser distintos, y la moda y la mediana lo revelan.</p>
+<h3>Ejemplo resuelto: misma media, distinto valor típico</h3>
+<ol><li>A: 2, 3, 3, 4, 8. Suma 20, media 4; mediana 3; moda 3; rango 8 − 2 = 6.</li>
+<li>B: 1, 4, 4, 4, 7. Suma 20, media 4; mediana 4; moda 4; rango 7 − 1 = 6.</li>
+<li>Conclusión: misma media y dispersión, pero en B el valor típico (moda y mediana, 4) es mayor que en A (3).</li></ol>
+<h3>Ejemplo resuelto: elegir la medida adecuada</h3>
+<ol><li>Para la talla de camiseta más vendida manda la moda: es la que hay que tener en stock.</li>
+<li>Para comparar la regularidad de dos equipos manda el rango: menor rango, más regular.</li></ol>
+<figure class="diagram"><img src="images/moda-comparar.svg" alt="Cajas que comparan dos conjuntos con la misma media y rango pero distinta mediana y moda"><figcaption>Añade la moda a la media, la mediana y el rango al comparar.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> La moda de 5, 7, 7, 9, 7, 10 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt" data-correct="true">7</button>
+<button type="button" class="quiz-opt">9</button>
+<button type="button" class="quiz-opt">10</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El 7 se repite tres veces: es la moda.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> A: 2, 3, 3, 4, 8 y B: 1, 4, 4, 4, 7 tienen…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">distinta media</button>
+<button type="button" class="quiz-opt" data-correct="true">la misma media y el mismo rango</button>
+<button type="button" class="quiz-opt">la misma moda</button>
+<button type="button" class="quiz-opt">distinto rango</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Ambas suman 20 (media 4) y su rango es 6; difieren en mediana y moda.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> ¿Qué medida conviene para la talla más vendida?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">La media</button>
+<button type="button" class="quiz-opt">El rango</button>
+<button type="button" class="quiz-opt" data-correct="true">La moda</button>
+<button type="button" class="quiz-opt">La mediana</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La talla más vendida es el valor más frecuente: la moda.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> La mediana de 1, 4, 4, 4, 7 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt" data-correct="true">4</button>
+<button type="button" class="quiz-opt">7</button>
+<button type="button" class="quiz-opt">20</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El valor central ordenado es el tercero: 4.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Dos conjuntos con la misma media pueden diferir en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">nada</button>
+<button type="button" class="quiz-opt" data-correct="true">la moda y el rango</button>
+<button type="button" class="quiz-opt">solo el total</button>
+<button type="button" class="quiz-opt">el número de datos siempre</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La media no lo dice todo: moda, mediana y rango pueden diferir.</div>
+</div>
+<!-- /refuerzo:moda-comparar -->
 <div class="pager"><a class="prev" href="06-proyecto-1.html" rel="prev"><small>← Anterior</small>Proyecto 1: Encuesta a la clase</a><a class="next" href="08-proyecto-2.html" rel="next"><small>Siguiente →</small>Proyecto 2: Dos equipos, ¿cuál es más regular?</a></div></article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

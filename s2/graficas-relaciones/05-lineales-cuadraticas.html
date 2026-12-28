@@ -12,7 +12,75 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S2</a><p class="course-name">Gráficas, tablas y relaciones</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-tabla-a-grafica.html"><span>1. De la tabla a la gráfica</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: leer y dibujar gráficas</span></a></li><li class="k-theory"><a href="03-distancia-tiempo.html"><span>2. Gráficas distancia-tiempo</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: distancia, tiempo y velocidad</span></a></li><li class="k-theory"><a href="05-lineales-cuadraticas.html" class="active" aria-current="page"><span>3. Relaciones lineales y cuadráticas</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: El viaje en bici de la clase</span></a></li><li class="k-theory"><a href="07-coste-fijo.html"><span>4. Coste fijo y coste por unidad</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: ¿Qué tarifa conviene?</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Llenar el depósito</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>3. Relaciones lineales y cuadráticas</h1>
 <p class="crumb">S2 · Gráficas, tablas y relaciones</p>
 <p>Una relación <strong>lineal</strong> crece siempre lo mismo: su tabla tiene diferencias constantes y su gráfica es una <strong>recta</strong>. Una relación <strong>cuadrática</strong> crece cada vez más deprisa: las diferencias aumentan y la gráfica es una <strong>curva</strong> que se empina.</p><div class="tablewrap"><table><thead><tr><th scope="col">x</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr><td>y = 2x + 1</td><td>1</td><td>3</td><td>5</td><td>7</td><td>9</td></tr><tr><td>y = x²</td><td>0</td><td>1</td><td>4</td><td>9</td><td>16</td></tr></tbody></table></div><figure class="diagram"><img src="images/lineal-cuadratica.svg" alt="Recta de y igual a 2x más 1 junto a la curva de y igual a x al cuadrado"><figcaption>La recta sube siempre igual; la curva se empina cada vez más.</figcaption></figure><p>Para reconocerlas sin dibujar, mira las <strong>diferencias</strong> de y cuando x aumenta de 1 en 1: si son iguales (2, 2, 2, 2), es lineal; si crecen (1, 3, 5, 7), es cuadrática.</p><h3>Ejemplo resuelto: Comprobar un punto</h3><ol><li>¿Está el punto (4, 9) en y = 2x + 1?</li><li>Sustituye x = 4: 2 × 4 + 1 = 9. Sí, está.</li><li>En y = x², x = 4 da 16, así que (4, 9) no está en la curva.</li></ol><h3>Ejemplo resuelto: Predecir con la fórmula</h3><ol><li>Para y = x², el valor en x = 5 es 5² = 25.</li><li>La diferencia desde x = 4 es 25 − 16 = 9, mayor que las anteriores.</li></ol><div class="callout note"><strong>Idea clave: </strong>Diferencias constantes → recta (lineal). Diferencias que crecen → curva (cuadrática).</div>
+<!-- refuerzo:trazar-lineal-cuadratica -->
+<h2>Refuerzo: trazar las gráficas y el cuadrado que crece</h2>
+<p>Para <strong>trazar</strong> la gráfica de una relación de una variable: haz una tabla de valores, marca los puntos (x, y) y únelos. Con y = 2x + 1 salen (0, 1), (1, 3), (2, 5), (3, 7): están alineados y la gráfica es una recta. Con y = x² salen (0, 0), (1, 1), (2, 4), (3, 9), (4, 16): la gráfica es una curva que se empina cada vez más (una parábola). El ejemplo clásico es el cuadrado que crece: si el lado es x, el perímetro es 4x (lineal: crece siempre lo mismo) y el área es x² (cuadrática: crece cada vez más deprisa). Con x = 5: perímetro 20 y área 25.</p>
+<h3>Ejemplo resuelto: trazar y = x² hasta x = 4</h3>
+<ol><li>Tabla: x = 0, 1, 2, 3, 4 da y = 0, 1, 4, 9, 16.</li>
+<li>Marca los cinco puntos y únelos con una curva suave, no con segmentos rectos.</li>
+<li>Las diferencias 1, 3, 5, 7 crecen: señal de relación cuadrática.</li></ol>
+<h3>Ejemplo resuelto: ¿lineal o cuadrática?</h3>
+<ol><li>La circunferencia de un círculo de radio r es 2πr: lineal en r.</li>
+<li>El área del círculo es πr²: cuadrática en r. Si r se duplica, el área se multiplica por 4.</li></ol>
+<figure class="diagram"><img src="images/trazar-graficas.svg" alt="Cajas con los puntos de una relación lineal y una cuadrática y el perímetro y área de un cuadrado creciente"><figcaption>Reconocer y trazar gráficas de relaciones lineales y cuadráticas de una variable.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Los puntos de y = x² para x = 0, 1, 2, 3 son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">(0,0) (1,1) (2,4) (3,9)</button>
+<button type="button" class="quiz-opt">(0,0) (1,2) (2,4) (3,6)</button>
+<button type="button" class="quiz-opt">(0,1) (1,2) (2,3) (3,4)</button>
+<button type="button" class="quiz-opt">(0,0) (1,1) (2,2) (3,3)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 0² = 0, 1² = 1, 2² = 4, 3² = 9.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Un cuadrado de lado 6 tiene perímetro y área…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">24 y 36</button>
+<button type="button" class="quiz-opt">36 y 24</button>
+<button type="button" class="quiz-opt">12 y 36</button>
+<button type="button" class="quiz-opt">24 y 12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Perímetro 4 × 6 = 24 (lineal); área 6² = 36 (cuadrática).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Si el lado del cuadrado se duplica, su área…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">se duplica</button>
+<button type="button" class="quiz-opt" data-correct="true">se multiplica por 4</button>
+<button type="button" class="quiz-opt">se multiplica por 8</button>
+<button type="button" class="quiz-opt">no cambia</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El área es x²: (2x)² = 4x², cuatro veces mayor.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> La gráfica de y = 3x − 1 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">una curva que se empina</button>
+<button type="button" class="quiz-opt" data-correct="true">una recta</button>
+<button type="button" class="quiz-opt">una circunferencia</button>
+<button type="button" class="quiz-opt">una escalera</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Relación lineal: diferencias constantes y gráfica recta.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> En la tabla de y = x² las diferencias son 1, 3, 5, 7. Eso indica…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">relación lineal</button>
+<button type="button" class="quiz-opt" data-correct="true">relación cuadrática</button>
+<button type="button" class="quiz-opt">que no hay relación</button>
+<button type="button" class="quiz-opt">un error</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Diferencias que crecen: relación cuadrática.</div>
+</div>
+<!-- /refuerzo:trazar-lineal-cuadratica -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios: distancia, tiempo y velocidad</a><a class="next" href="06-proyecto-1.html" rel="next"><small>Siguiente →</small>Proyecto 1: El viaje en bici de la clase</a></div></article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

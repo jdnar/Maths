@@ -47,10 +47,73 @@
 
 <div class="callout note"><strong>Elegir bien:</strong> con valores extremos, la mediana; con datos repartidos sin extremos, la media usa toda la información. La moda sirve también para datos no numéricos (color favorito, talla…).</div>
 
+<!-- refuerzo:reaud-s4-4p-centro-tabla -->
+<h2>Refuerzo: media, mediana y moda desde una tabla de frecuencias</h2>
+<p>Cuando los datos vienen en una <strong>tabla de frecuencias</strong>, cada valor x se repite f veces. La media es <strong>x̄ = Σ(f·x) / Σf</strong> (suma de valor por frecuencia, entre el total de datos). La <strong>moda</strong> es el valor con mayor frecuencia. Para la <strong>mediana</strong> se usan las frecuencias acumuladas: se busca la posición central (n+1)/2 si n es impar, o las dos centrales si n es par, y se mira en qué valor caen.</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s4-4p-centro-tabla.svg" alt="Tarjetas con la fórmula de la media desde una tabla de frecuencias, la moda como mayor frecuencia y la mediana buscada con frecuencias acumuladas"><figcaption>La tabla resume los datos; las frecuencias acumuladas localizan la mediana sin escribirlos todos.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Notas 4, 5, 6, 7 con frecuencias 2, 5, 2, 1 (n = 10).</li><li>Media: (4·2 + 5·5 + 6·2 + 7·1)/10 = (8 + 25 + 12 + 7)/10 = 52/10 = 5,2.</li><li>Moda: el 5, con frecuencia 5, la mayor.</li><li>Mediana: posiciones 5.ª y 6.ª. Acumuladas: hasta el 4 van 2 datos; hasta el 5 van 7. Ambas posiciones caen en el 5: mediana = 5.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Valores 2 y 8 con frecuencias 3 y 1: la media es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt" data-correct="true">3,5</button>
+<button type="button" class="quiz-opt">4</button>
+<button type="button" class="quiz-opt">14</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (2·3 + 8·1)/4 = 14/4 = 3,5. Promediar 2 y 8 sin ponderar daría 5, que es el error típico.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> En una tabla, la moda es el valor con…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">mayor valor</button>
+<button type="button" class="quiz-opt" data-correct="true">mayor frecuencia</button>
+<button type="button" class="quiz-opt">frecuencia acumulada mayor</button>
+<button type="button" class="quiz-opt">posición central</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La moda es el valor que más se repite: el de mayor frecuencia.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Con n = 10 datos, la mediana es la media de las posiciones…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">4.ª y 5.ª</button>
+<button type="button" class="quiz-opt" data-correct="true">5.ª y 6.ª</button>
+<button type="button" class="quiz-opt">10.ª</button>
+<button type="button" class="quiz-opt">1.ª y 10.ª</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Con n par se promedian los dos datos centrales: el 5.º y el 6.º.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Si las frecuencias acumuladas son 2, 7, 9, 10 para los valores 4, 5, 6, 7, el dato de la posición 8 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">4</button>
+<button type="button" class="quiz-opt">5</button>
+<button type="button" class="quiz-opt" data-correct="true">6</button>
+<button type="button" class="quiz-opt">7</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Hasta el 5 hay 7 datos; el 8.º ya es un 6.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> La media desde una tabla se calcula como…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Σx/Σf</button>
+<button type="button" class="quiz-opt" data-correct="true">Σ(f·x)/Σf</button>
+<button type="button" class="quiz-opt">Σ(f+x)/n</button>
+<button type="button" class="quiz-opt">el valor central</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Cada valor pesa según su frecuencia: Σ(f·x) entre el total de datos Σf.</div>
+</div>
+<!-- /refuerzo:reaud-s4-4p-centro-tabla -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

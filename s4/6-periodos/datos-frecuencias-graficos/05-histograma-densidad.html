@@ -46,10 +46,73 @@
 <tr><td>30-40</td><td>10</td><td>10</td><td>1,0</td><td>10</td></tr></tbody></table></div>
 <div class="callout note"><strong>Ejemplo resuelto.</strong> La clase 10-30 tiene más datos (30) que la 0-10 (20), pero su barra es más baja (densidad 1,5 frente a 2,0) porque es el doble de ancha. Lo que se compara visualmente es el área: 30 frente a 20. La zona más «densa» de datos es 0-10.</div>
 <div class="callout tip"><strong>Error típico:</strong> dibujar alturas = frecuencias con clases desiguales. La clase ancha parecerá desproporcionadamente importante.</div>
+<!-- refuerzo:reaud-s4-6p-tallo-hojas -->
+<h2>Refuerzo: diagrama de tallo y hojas</h2>
+<p>Para conjuntos pequeños (<strong>N ≤ 25</strong>) el <strong>diagrama de tallo y hojas</strong> ordena los datos sin perder ninguno: cada dato se parte en <em>tallo</em> (las decenas, por ejemplo) y <em>hoja</em> (las unidades). A diferencia del histograma, conserva los valores exactos y de un vistazo se leen la forma, la mediana y los valores extremos. Hay que indicar siempre la clave: «3 | 5 significa 35».</p>
+<figure class="diagram"><img src="images/refuerzo-reaud-s4-6p-tallo-hojas.svg" alt="Tarjetas con la clave de un diagrama de tallo y hojas, su uso con 25 datos como máximo y la lectura de la mediana"><figcaption>El tallo ordena y las hojas conservan cada valor exacto: ideal para conjuntos pequeños.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Datos: 12, 15, 15, 18, 21, 21, 21, 24, 27, 30 (N = 10).</li><li>Tallo 1: hojas 2, 5, 5, 8. Tallo 2: hojas 1, 1, 1, 4, 7. Tallo 3: hoja 0. Clave: 1 | 2 = 12.</li><li>La mediana es la media de los datos 5.º y 6.º: ambos son 21, así que la mediana es 21. La moda también es 21 (tres hojas iguales en el tallo 2).</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Con clave «2 | 7 = 27», la fila «3 | 0 4 4» representa…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">30, 34, 34</button>
+<button type="button" class="quiz-opt">3, 0, 4, 4</button>
+<button type="button" class="quiz-opt">300, 44</button>
+<button type="button" class="quiz-opt">34 solamente</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Cada hoja se pega al tallo: 30, 34 y 34.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> El diagrama de tallo y hojas se recomienda para…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">miles de datos</button>
+<button type="button" class="quiz-opt" data-correct="true">N ≤ 25 datos numéricos</button>
+<button type="button" class="quiz-opt">datos nominales</button>
+<button type="button" class="quiz-opt">solo porcentajes</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Con muchos datos las filas se hacen ilegibles; ahí manda el histograma.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Ventaja del tallo y hojas frente al histograma:</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">es más bonito</button>
+<button type="button" class="quiz-opt" data-correct="true">conserva los valores exactos</button>
+<button type="button" class="quiz-opt">no necesita clave</button>
+<button type="button" class="quiz-opt">sirve para categorías</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Del histograma no se recuperan los datos; del tallo y hojas, sí.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> En el ejemplo, el rango de los datos es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">18</button>
+<button type="button" class="quiz-opt">21</button>
+<button type="button" class="quiz-opt">30</button>
+<button type="button" class="quiz-opt">12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Máximo 30 menos mínimo 12: rango 18.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> En un tallo y hojas, la moda se reconoce por…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">la fila más larga con hojas repetidas en el mismo tallo</button>
+<button type="button" class="quiz-opt">el tallo mayor</button>
+<button type="button" class="quiz-opt">la primera hoja</button>
+<button type="button" class="quiz-opt">la clave</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El valor que más se repite aparece como hojas iguales seguidas.</div>
+</div>
+<!-- /refuerzo:reaud-s4-6p-tallo-hojas -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-alturas-clase.html" rel="next"><small>Siguiente →</small>Proyecto 1: Alturas de la clase</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>
