@@ -14,9 +14,9 @@
 <p>La clase sortea 3 plazas entre 20 alumnos y, además, un «capitán de viaje» entre los elegidos. Calcula cuántos resultados posibles hay en cada etapa y la probabilidad de que tú y tu mejor amigo salgáis elegidos (en cualquier orden).</p><figure class="diagram"><img src="images/diagrama-6.svg" alt="Esquema prior por verosimilitud entre evidencia"><figcaption>Prior, verosimilitud y evidencia: el orden de cálculo que evita errores.</figcaption></figure><h2>Pasos</h2><ol><li>Cuenta los grupos de 3: C(20,3).</li><li>Cuenta los resultados con capitán: multiplica por las opciones de capitán dentro del grupo.</li><li>Para «tú y tu amigo dentro», fijaos a los dos y elige el tercero entre los 18 restantes.</li><li>Divide casos favorables entre casos totales y simplifica.</li><li>Escribe una frase interpretando la probabilidad en lenguaje llano.</li></ol><h2>Ejemplo</h2><p>Ejemplo más pequeño: 2 plazas entre 5 alumnos: C(5,2) = 10 grupos; que salgas tú y tu amigo es 1 grupo de 10, probabilidad 1/10.</p><h2>Lista de comprobación</h2><ul class="checklist"><li>Se distingue grupo (sin orden) de capitán (con orden).</li><li>C(20,3) está calculado y comprobado.</li><li>La probabilidad pedida está simplificada.</li><li>Hay una interpretación en una frase.</li></ul><h2>Comprueba tu cálculo</h2><p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p><div class="quiz" data-quiz>
 <p class="quiz-q"><strong>1.</strong> C(20,3) vale…</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt">60</button>
-<button type="button" class="quiz-opt">6840</button>
 <button type="button" class="quiz-opt" data-correct="true">1140</button>
+<button type="button" class="quiz-opt">6840</button>
+<button type="button" class="quiz-opt">60</button>
 <button type="button" class="quiz-opt">8000</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
@@ -25,10 +25,10 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>2.</strong> Si ya saliste elegido, ¿cuántos capitanes posibles hay dentro del grupo?</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt" data-correct="true">3</button>
+<button type="button" class="quiz-opt">1</button>
 <button type="button" class="quiz-opt">20</button>
 <button type="button" class="quiz-opt">17</button>
-<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt" data-correct="true">3</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
 <div class="quiz-explain" hidden><strong>Explicación:</strong> El capitán se elige entre los 3 del grupo.</div>
