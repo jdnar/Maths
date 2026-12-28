@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 3: Rolle para contar raíces — Teoremas del análisis · Maths S6 · Matemáticas profundas</title>
+<meta name="description" content="Maths S6 · Matemáticas profundas — Teoremas del análisis: Proyecto 3: Rolle para contar raíces">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Activar o desactivar el modo oscuro">☾ Oscuro</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S6 · Matemáticas profundas</a><p class="course-name">Teoremas del análisis</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-valor-intermedio.html"><span>1. Teorema del valor intermedio</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: valor intermedio y Rolle</span></a></li><li class="k-theory"><a href="03-rolle-valor-medio.html"><span>2. Rolle y el teorema del valor medio</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: valor medio y punto fijo</span></a></li><li class="k-theory"><a href="05-lipschitz.html"><span>3. Funciones Lipschitz</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: Bisección programada a mano</span></a></li><li class="k-theory"><a href="07-punto-fijo.html"><span>4. Teorema del punto fijo e iteración</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: El punto fijo del coseno</span></a></li><li class="k-project"><a href="09-proyecto-3.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 3: Rolle para contar raíces</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>Proyecto 3: Rolle para contar raíces</h1>
+<p class="crumb">S6 · Matemáticas profundas · Valor intermedio, Rolle, valor medio, Lipschitz y punto fijo</p>
+<p>Demuestra que x⁵ + x − 1 = 0 tiene exactamente una raíz real: existencia por valor intermedio y unicidad porque la derivada nunca se anula (si hubiera dos raíces, Rolle daría un punto con derivada cero). Localízala con bisección en [0,1].</p><h2>Pasos</h2><ol><li>Existencia: signos en 0 y 1 y continuidad.</li><li>Derivada 5x⁴+1 &gt; 0 siempre: f estrictamente creciente.</li><li>Unicidad por Rolle o por monotonía estricta, explicando la equivalencia.</li><li>Bisección: 4 pasos en [0,1] con tabla.</li><li>Redacta la demostración completa en orden.</li></ol><h2>Ejemplo</h2><p>Ejemplo: f(0) = −1, f(1) = 1: hay raíz en (0,1); f′ &gt; 0 impide una segunda.</p><h2>Lista de comprobación</h2><ul class="checklist"><li>Existencia y unicidad separadas y justificadas.</li><li>Papel de Rolle explícito.</li><li>Bisección con signos correctos.</li><li>Demostración redactada, no solo cálculos.</li></ul><h2>Comprueba tu cálculo</h2><p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> La derivada de x⁵+x−1 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">x⁴+1</button>
+<button type="button" class="quiz-opt">5x⁴</button>
+<button type="button" class="quiz-opt" data-correct="true">5x⁴+1</button>
+<button type="button" class="quiz-opt">5x+1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Derivando: 5x⁴ + 1 &gt; 0 siempre.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> f(0,5) para f = x⁵+x−1 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">negativo</button>
+<button type="button" class="quiz-opt">positivo</button>
+<button type="button" class="quiz-opt">cero</button>
+<button type="button" class="quiz-opt">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 0,03125 + 0,5 − 1 &lt; 0: la raíz está en (0,5; 1).</div>
+</div>
+<div class="pager"><a class="prev" href="08-proyecto-2.html" rel="prev"><small>← Anterior</small>Proyecto 2: El punto fijo del coseno</a><a class="next" href="10-resumen.html" rel="next"><small>Siguiente →</small>Resumen</a></div></article></main></div>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body>
+</html>
