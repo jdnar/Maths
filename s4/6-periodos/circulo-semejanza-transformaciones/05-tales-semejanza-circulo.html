@@ -172,6 +172,69 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> (3/4)ⁿ → 0.</div>
 </div>
 <!-- /extra:s4-6p-sierpinski-areas -->
+<!-- revision2:s4-6p-copiar-angulo-triangulos -->
+<h2>Extra (opcional): copiar un ángulo midiendo longitudes: triángulos rectángulos</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Un ángulo se puede reproducir sin transportador, solo midiendo longitudes. Sobre un lado del ángulo marca un punto A y baja la perpendicular al otro lado, con pie H: queda un triángulo rectángulo OHA. Mide los catetos OH y HA. En el sitio nuevo traza una semirrecta, marca H′ con O′H′ = OH, levanta la perpendicular en H′ y marca A′ con H′A′ = HA: el triángulo O′H′A′ es congruente con OHA (mismos catetos y ángulo recto), así que el ángulo en O′ es <strong>exactamente el mismo</strong>. Y ni siquiera hace falta el mismo tamaño: si multiplicas los dos catetos por el mismo factor, el triángulo es semejante y el ángulo no cambia, porque su tangente, cateto opuesto ÷ cateto adyacente, es la misma. Es la misma idea de los planos y mapas a escala: las longitudes se multiplican por la escala y los ángulos se conservan.</p>
+<figure class="diagram"><img src="images/revision2-s4-6p-copiar-angulo-triangulos.svg" alt="Dos triángulos rectángulos semejantes de catetos 6 y 8 e hipotenusa 10, y 3 y 4 e hipotenusa 5, con el mismo ángulo agudo"><figcaption>Mismos catetos: ángulo congruente. Catetos proporcionales: mismo ángulo a otra escala.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Quieres copiar un ángulo θ. En un lado marca A y baja la perpendicular al otro lado: pie H, con OH = 6 cm y HA = 8 cm.</li><li>La hipotenusa sale con Pitágoras: OA = √(6² + 8²) = √100 = 10 cm, y tan θ = 8/6 = 4/3, así que θ ≈ 53,1°.</li><li>En el papel nuevo dibuja el triángulo a mitad de tamaño: catetos 3 cm y 4 cm, hipotenusa 5 cm.</li><li>Como 4/3 = 8/6, la tangente es la misma y el ángulo copiado es θ, aunque el triángulo sea más pequeño.</li><li>Al revés también funciona: si en un plano a escala mides los catetos de un rincón, el ángulo real es el del triángulo medido, sin corregir por la escala.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Un ángulo tiene catetos 6 y 8 en su triángulo rectángulo. ¿Qué catetos dan el mismo ángulo?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">6 y 9</button>
+<button type="button" class="quiz-opt" data-correct="true">9 y 12</button>
+<button type="button" class="quiz-opt">8 y 6</button>
+<button type="button" class="quiz-opt">12 y 12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 9 y 12 son 6 y 8 por 1,5: misma razón 4/3. Intercambiarlos daría el complementario.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> La tangente del ángulo copiado con catetos adyacente 6 y opuesto 8 es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">6/8</button>
+<button type="button" class="quiz-opt" data-correct="true">8/6</button>
+<button type="button" class="quiz-opt">8/10</button>
+<button type="button" class="quiz-opt">6/10</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Tangente = opuesto ÷ adyacente = 8/6; 8/10 sería el seno.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> En un plano a escala 1:50, un ángulo de una habitación mide en el plano 90°. En la realidad mide…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">90°</button>
+<button type="button" class="quiz-opt">1,8°</button>
+<button type="button" class="quiz-opt">4500°</button>
+<button type="button" class="quiz-opt">Depende del tamaño de la habitación</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La escala multiplica longitudes, no ángulos.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Copias un ángulo con catetos idénticos a los originales. Los dos triángulos son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">solo semejantes</button>
+<button type="button" class="quiz-opt" data-correct="true">congruentes</button>
+<button type="button" class="quiz-opt">isósceles</button>
+<button type="button" class="quiz-opt">equiláteros</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Mismos catetos y ángulo recto: congruentes, y el ángulo copiado es exacto.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Si duplicas solo el cateto opuesto y dejas el adyacente, el ángulo…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">se duplica exactamente</button>
+<button type="button" class="quiz-opt" data-correct="true">crece, pero no se duplica</button>
+<button type="button" class="quiz-opt">no cambia</button>
+<button type="button" class="quiz-opt">se hace la mitad</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La tangente se duplica, pero el ángulo no: tan 53,1° = 4/3 y tan 69,4° = 8/3.</div>
+</div>
+<!-- /revision2:s4-6p-copiar-angulo-triangulos -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-noria-arco-sector.html" rel="next"><small>Siguiente →</small>Proyecto 1: La noria: arcos y sectores</a></div>
 </article>
 </main>

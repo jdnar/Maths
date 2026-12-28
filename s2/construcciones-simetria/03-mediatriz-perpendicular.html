@@ -151,6 +151,68 @@
 <h3>Ejemplo resuelto</h3><ol><li>Mediatriz de AB: dobla A sobre B y marca el pliegue; cualquier punto P del pliegue cumple PA = PB.</li><li>Bisectriz: dobla un lado del ángulo sobre el otro con el vértice fijo; el pliegue parte el ángulo en dos iguales.</li><li>Comprobación: despliega y mide con la regla PA y PB para dos puntos del pliegue: deben coincidir.</li></ol>
 <h3>Ejercicios de la sección</h3><div class="quiz" data-quiz><p class="quiz-q"><strong>E1.</strong> Al doblar A sobre B, el pliegue es…</p><div class="quiz-options"><button type="button" class="quiz-opt">la recta AB</button><button type="button" class="quiz-opt" data-correct="true">la mediatriz de AB</button><button type="button" class="quiz-opt">una paralela a AB</button><button type="button" class="quiz-opt">la bisectriz de A</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> La reflexión que intercambia A y B tiene por eje la mediatriz.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E2.</strong> Todo punto P del pliegue cumple…</p><div class="quiz-options"><button type="button" class="quiz-opt">PA = 2·PB</button><button type="button" class="quiz-opt" data-correct="true">PA = PB</button><button type="button" class="quiz-opt">PA + PB = AB</button><button type="button" class="quiz-opt">P es el punto medio</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> La reflexión conserva distancias y fija P: PA = PB.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E3.</strong> Para plegar la bisectriz de un ángulo hay que hacer coincidir…</p><div class="quiz-options"><button type="button" class="quiz-opt" data-correct="true">los dos lados del ángulo</button><button type="button" class="quiz-opt">el vértice con un lado</button><button type="button" class="quiz-opt">dos puntos cualesquiera</button><button type="button" class="quiz-opt">el ángulo con su suplementario</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> El eje de simetría del ángulo es su bisectriz.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E4.</strong> Si doblas una recta sobre sí misma, el pliegue es…</p><div class="quiz-options"><button type="button" class="quiz-opt">paralelo a ella</button><button type="button" class="quiz-opt" data-correct="true">perpendicular a ella</button><button type="button" class="quiz-opt">la propia recta</button><button type="button" class="quiz-opt">una diagonal</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> La reflexión que deja la recta invariante pero la invierte tiene eje perpendicular.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E5.</strong> Plegar papel construye porque cada pliegue es…</p><div class="quiz-options"><button type="button" class="quiz-opt">una traslación</button><button type="button" class="quiz-opt" data-correct="true">una simetría axial</button><button type="button" class="quiz-opt">una homotecia</button><button type="button" class="quiz-opt">un giro de 90°</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Doblar es reflejar una mitad del papel sobre la otra.</div></div>
 <!-- /revision:rev-s2-plegado-papel -->
+<!-- revision2:s2-construir-herramienta-tecnologica -->
+<h2>Refuerzo: construir con una herramienta tecnológica: dependencia y prueba de arrastre</h2>
+<p>Con un programa de <strong>geometría dinámica</strong> (tipo GeoGebra) no se dibuja a ojo: se <strong>construye</strong>. Los puntos que colocas tú son <strong>libres</strong>; todo lo demás (punto medio, intersecciones, mediatriz, bisectriz, paralela o perpendicular por un punto) es <strong>dependiente</strong>: el programa lo recalcula cada vez que mueves un punto libre, y la relación geométrica se mantiene siempre. Las herramientas son las mismas ideas que con regla y compás: círculos con centro en los extremos para la mediatriz, círculos iguales sobre los lados para la bisectriz, y las herramientas de recta paralela y perpendicular.</p><p>La comprobación es la <strong>prueba de arrastre</strong>: mueve los puntos libres a posiciones extremas. Si la mediatriz sigue pasando por el punto medio y perpendicular al segmento, la construcción es robusta. Si algo se rompe, era un dibujo a ojo disfrazado: una recta trazada «más o menos» perpendicular deja de serlo en cuanto arrastras.</p>
+<figure class="diagram"><img src="images/revision2-s2-construir-herramienta-tecnologica.svg" alt="Mediatriz construida con geometría dinámica: dos círculos con centros A y B, sus intersecciones y la mediatriz dependiente que se mantiene al arrastrar"><figcaption>Si al arrastrar los puntos libres la relación se mantiene, es una construcción; si se rompe, era un dibujo a ojo.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Coloca dos puntos libres A(0, 0) y B(6, 0) y el segmento AB.</li><li>Traza el círculo de centro A que pasa por B y el de centro B que pasa por A (radio 6 los dos).</li><li>Marca sus intersecciones C y D: están en x = 3, porque equidistan de A y de B. La recta CD es la mediatriz, x = 3.</li><li>Arrastra B hasta (8, 2): el punto medio pasa a ser (4, 1) y la mediatriz gira sola hasta quedar perpendicular a AB (pendiente de AB: 1/4; de la mediatriz: −4).</li><li>Si hubieras dibujado la vertical x = 3 a ojo, al arrastrar B seguiría vertical y ya no sería la mediatriz: la prueba de arrastre lo delata.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> En geometría dinámica, un punto dependiente es el que…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">no se puede mover nunca</button>
+<button type="button" class="quiz-opt" data-correct="true">el programa recalcula a partir de los puntos libres</button>
+<button type="button" class="quiz-opt">se coloca a ojo</button>
+<button type="button" class="quiz-opt">solo sirve para decorar</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Depende de los libres: si estos se mueven, él se recalcula manteniendo la relación.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> La prueba de arrastre sirve para comprobar que…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">el dibujo es bonito</button>
+<button type="button" class="quiz-opt" data-correct="true">la construcción mantiene la relación geométrica al mover los puntos libres</button>
+<button type="button" class="quiz-opt">el programa es rápido</button>
+<button type="button" class="quiz-opt">los puntos son grandes</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Una construcción robusta sobrevive a arrastrar; un dibujo a ojo se rompe.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Construyes la mediatriz de AB y arrastras B a otro sitio. La mediatriz…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">se queda donde estaba</button>
+<button type="button" class="quiz-opt" data-correct="true">se mueve sola y sigue siendo la mediatriz del nuevo AB</button>
+<button type="button" class="quiz-opt">desaparece</button>
+<button type="button" class="quiz-opt">se convierte en la bisectriz</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es dependiente de A y B: se recalcula en cada posición.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> ¿Cuál de estas es una construcción y no un dibujo a ojo?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Una recta que parece perpendicular</button>
+<button type="button" class="quiz-opt" data-correct="true">La perpendicular por un punto creada con la herramienta de perpendicular</button>
+<button type="button" class="quiz-opt">Un círculo trazado a pulso</button>
+<button type="button" class="quiz-opt">Un punto medio estimado a ojo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La herramienta impone la relación; a ojo solo se aproxima.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> El punto medio de AB creado con la herramienta de punto medio, al arrastrar A…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">se queda fijo</button>
+<button type="button" class="quiz-opt" data-correct="true">se desplaza manteniéndose en el centro de AB</button>
+<button type="button" class="quiz-opt">se sale del segmento</button>
+<button type="button" class="quiz-opt">se duplica</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es dependiente: siempre está en el centro del segmento actual.</div>
+</div>
+<!-- /revision2:s2-construir-herramienta-tecnologica -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios: bisectrices y mediatrices</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios: construcciones y ejes de simetría</a></div></article></main></div>
 <script src="../../assets/app.js"></script>
 <script src="../../assets/quiz.js"></script>

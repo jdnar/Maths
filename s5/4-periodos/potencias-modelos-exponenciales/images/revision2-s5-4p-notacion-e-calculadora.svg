@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+<title>Leer la pantalla: notación E</title>
+<rect x="0" y="0" width="800" height="500" fill="#fbfcfe"/>
+<text x="400" y="52" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#1f2a44" text-anchor="middle">Leer la pantalla: notación E</text>
+<rect x="140" y="110" width="520" height="270" rx="22" fill="#1f2a44"/><rect x="180" y="145" width="440" height="95" rx="10" fill="#e6f4ea"/><text x="600" y="215" font-family="Verdana, Arial, sans-serif" font-size="52" font-weight="bold" fill="#1f2a44" text-anchor="end">6.02E23</text><text x="400" y="315" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#ffffff" text-anchor="middle">= 6,02 × 10²³</text><text x="400" y="435" font-family="Verdana, Arial, sans-serif" font-size="26" fill="#5b6676" text-anchor="middle">3.2E-4 = 3,2 × 10⁻⁴ = 0,00032</text>
+</svg>

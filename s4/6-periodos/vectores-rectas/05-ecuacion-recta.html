@@ -118,6 +118,68 @@
 <h3>Ejemplo resuelto</h3><ol><li>m = 2, n variable: paralelas de pendiente 2.</li><li>Perpendicular a y = 2x + 1: pendiente −1/2; por (0,1): y = −x/2 + 1.</li><li>Producto de pendientes: 2·(−1/2) = −1. ✓</li></ol>
 <h3>Ejercicios de la sección</h3><div class="quiz" data-quiz><p class="quiz-q"><strong>E1.</strong> Fijar m y variar n produce rectas…</p><div class="quiz-options"><button type="button" class="quiz-opt">perpendiculares</button><button type="button" class="quiz-opt" data-correct="true">paralelas</button><button type="button" class="quiz-opt">concurrentes</button><button type="button" class="quiz-opt">horizontales</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Misma pendiente, distinto corte.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E2.</strong> La perpendicular a una recta de pendiente 3 tiene pendiente…</p><div class="quiz-options"><button type="button" class="quiz-opt">3</button><button type="button" class="quiz-opt" data-correct="true">−1/3</button><button type="button" class="quiz-opt">1/3</button><button type="button" class="quiz-opt">−3</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Producto de pendientes = −1.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E3.</strong> Dos rectas no verticales son perpendiculares si m₁·m₂ vale…</p><div class="quiz-options"><button type="button" class="quiz-opt">1</button><button type="button" class="quiz-opt" data-correct="true">−1</button><button type="button" class="quiz-opt">0</button><button type="button" class="quiz-opt">m₁ + m₂</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Del producto escalar (1,m₁)·(1,m₂) = 1 + m₁m₂ = 0.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E4.</strong> La perpendicular a y = −x + 4 por el origen es…</p><div class="quiz-options"><button type="button" class="quiz-opt">y = −x</button><button type="button" class="quiz-opt" data-correct="true">y = x</button><button type="button" class="quiz-opt">y = 4x</button><button type="button" class="quiz-opt">x = 0</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Pendiente −1/(−1) = 1 y pasa por (0,0).</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E5.</strong> La recta horizontal y = 5 es perpendicular a…</p><div class="quiz-options"><button type="button" class="quiz-opt">y = −5</button><button type="button" class="quiz-opt" data-correct="true">la vertical x = 2</button><button type="button" class="quiz-opt">y = x + 5</button><button type="button" class="quiz-opt">ninguna</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Horizontal y vertical son perpendiculares; −1/m no aplica con m = 0.</div></div>
 <!-- /revision:rev-s4-6p-deslizadores-rectas -->
+<!-- revision2:s4-6p-ecuacion-recta-tres-datos -->
+<h2>Refuerzo: la ecuación y = mx + n desde tres tipos de datos</h2>
+<p>Una recta no vertical queda determinada por su pendiente m y su ordenada en el origen n, y hay tres maneras típicas de obtenerlos. <strong>1) Dos puntos</strong> (x₁, y₁) y (x₂, y₂): m = (y₂ − y₁)/(x₂ − x₁) y después se sustituye un punto en y = mx + n para despejar n. <strong>2) Un punto y la pendiente</strong>: se usa directamente la forma punto-pendiente <strong>y − y₀ = m(x − x₀)</strong> y se desarrolla. <strong>3) Solo la gráfica</strong>: n se lee donde la recta corta el eje y, y m se lee como <strong>subida ÷ avance</strong> entre dos puntos de la cuadrícula: si al avanzar 1 en x la recta sube 2, m = 2; si baja, m es negativa. La única recta sin forma y = mx + n es la vertical, x = a, porque su pendiente no está definida.</p>
+<figure class="diagram"><img src="images/revision2-s4-6p-ecuacion-recta-tres-datos.svg" alt="Gráfica de la recta y igual a 2x menos 1: corte con el eje y en menos 1, punto 2,3 y triángulo de subida 2 y avance 1 para leer la pendiente"><figcaption>Desde la gráfica: n es el corte con el eje y y m es subida entre avance.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Datos: el punto (2, 3) y la pendiente m = 2. Forma punto-pendiente: y − 3 = 2(x − 2).</li><li>Desarrolla: y − 3 = 2x − 4, luego y = 2x − 1.</li><li>Comprobación con dos puntos: (2, 3) y (5, 9) dan m = (9 − 3)/(5 − 2) = 6/3 = 2 y 3 = 2·2 + n da n = −1. La misma recta.</li><li>Comprobación solo con la gráfica: corta el eje y en −1 (n = −1) y entre (0, −1) y (1, 1) sube 2 al avanzar 1 (m = 2). La misma recta otra vez.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> La recta por (1, 4) con pendiente m = 3 tiene ecuación…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">y = 3x + 4</button>
+<button type="button" class="quiz-opt" data-correct="true">y = 3x + 1</button>
+<button type="button" class="quiz-opt">y = x + 3</button>
+<button type="button" class="quiz-opt">y = 3x − 1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y − 4 = 3(x − 1) da y = 3x + 1; el 4 es la y del punto, no n.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> En una gráfica, una recta corta el eje y en 5 y al avanzar 2 en x baja 6. Su ecuación es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">y = 3x + 5</button>
+<button type="button" class="quiz-opt" data-correct="true">y = −3x + 5</button>
+<button type="button" class="quiz-opt">y = −2x + 5</button>
+<button type="button" class="quiz-opt">y = 5x − 3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> m = subida/avance = −6/2 = −3 y n = 5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> La pendiente de la recta por (2, 3) y (6, 11) es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">8</button>
+<button type="button" class="quiz-opt">4</button>
+<button type="button" class="quiz-opt" data-correct="true">2</button>
+<button type="button" class="quiz-opt">1/2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> m = (11 − 3)/(6 − 2) = 8/4 = 2; no confundir con la subida sola.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> ¿Qué recta no se puede escribir como y = mx + n?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">y = 5</button>
+<button type="button" class="quiz-opt" data-correct="true">x = 5</button>
+<button type="button" class="quiz-opt">y = −x</button>
+<button type="button" class="quiz-opt">y = 2x − 1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La vertical x = 5 no tiene pendiente definida; y = 5 es horizontal, m = 0.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Si una recta pasa por (0, −2) y tiene pendiente −1/2, en x = 4 vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0</button>
+<button type="button" class="quiz-opt" data-correct="true">−4</button>
+<button type="button" class="quiz-opt">−2</button>
+<button type="button" class="quiz-opt">2</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y = −(1/2)x − 2; en x = 4: −2 − 2 = −4.</div>
+</div>
+<!-- /revision2:s4-6p-ecuacion-recta-tres-datos -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-navegacion.html" rel="next"><small>Siguiente →</small>Proyecto 1: navegación con vectores</a></div>
 </article>
 </main>
