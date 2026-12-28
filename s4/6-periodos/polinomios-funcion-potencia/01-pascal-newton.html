@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. El triángulo de Pascal y el binomio de Newton — Polinomios y función potencia · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos, ref. 2019-01-D-49): Polinomios y función potencia — 1. El triángulo de Pascal y el binomio de Newton">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Polinomios y función potencia</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-pascal-newton.html" class="active" aria-current="page"><span>1. El triángulo de Pascal y el binomio de Newton</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-expandir-factorizar-binomio.html"><span>2. Expandir y factorizar con el binomio</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-funcion-potencia-paridad.html"><span>3. La función potencia y = axⁿ</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-monedas-pascal.html"><span class="badge">Proyecto</span><span>Proyecto 1: Monedas y Pascal</span></a></li>
+<li class="k-theory"><a href="07-comparar-potencias-ecuaciones.html"><span>4. Comparar potencias y resolver xⁿ = c</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-deposito-cubico.html"><span class="badge">Proyecto</span><span>Proyecto 2: El depósito cúbico</span></a></li>
+<li class="k-project"><a href="09-proyecto-3-poster-potencias.html"><span class="badge">Proyecto</span><span>Proyecto 3: Póster de potencias</span></a></li>
+<li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Polinomios y función potencia</p>
+<h1>1. El triángulo de Pascal y el binomio de Newton</h1>
+
+<p>Desarrollar (a + b)² = a² + 2ab + b² ya lo conoces. Para potencias mayores, los coeficientes forman el <strong>triángulo de Pascal</strong>: cada número es la suma de los dos que tiene encima.</p>
+<figure class="diagram"><img src="images/pascal.svg" alt="Filas del triángulo de Pascal con cada número suma de los dos de encima"><figcaption>Cada número es la suma de los dos que tiene encima: así se construye sin memorizar.</figcaption></figure>
+<p>La fila n da los coeficientes de (a + b)ⁿ. La fila 4 es 1, 4, 6, 4, 1, así que:</p>
+<p style="text-align:center"><strong>(a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴</strong></p>
+<p>Observa el patrón: el exponente de a baja de 4 a 0, el de b sube de 0 a 4, y en cada término suman 4. Es el <strong>binomio de Newton</strong>. El coeficiente del término a^(n−k)b^k se escribe C(n, k), «n sobre k»: por ejemplo C(5, 2) = 10.</p>
+<figure class="diagram"><img src="images/expansion.svg" alt="Tarjetas con coeficientes 1 3 3 1 aplicados a x más 2 al cubo"><figcaption>Coeficientes de Pascal por potencias decrecientes de x y crecientes del 2.</figcaption></figure>
+<div class="callout note"><strong>Ejemplo resuelto.</strong> Desarrolla (x + 2)³.
+<ol><li>Coeficientes de la fila 3: 1, 3, 3, 1.</li>
+<li>Términos: 1·x³ + 3·x²·2 + 3·x·2² + 1·2³.</li>
+<li>Simplifica: <strong>x³ + 6x² + 12x + 8</strong>. Comprobación con x = 1: 3³ = 27 y 1 + 6 + 12 + 8 = 27 ✓</li></ol></div>
+<div class="callout tip"><strong>Error típico:</strong> (a + b)ⁿ ≠ aⁿ + bⁿ. Los términos del medio, con los coeficientes de Pascal, son la mayor parte del desarrollo.</div>
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Frecuencias acumuladas, ojiva y percentiles — Datos, frecuencias y gráficos · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos, ref. 2019-01-D-49): Datos, frecuencias y gráficos — 2. Frecuencias acumuladas, ojiva y percentiles">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Datos, frecuencias y gráficos</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-niveles-agrupar-clases.html"><span>1. Niveles de medida y datos agrupados</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-acumuladas-ojiva-percentiles.html" class="active" aria-current="page"><span>2. Frecuencias acumuladas, ojiva y percentiles</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-histograma-densidad.html"><span>3. Histograma y densidad de frecuencia</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-alturas-clase.html"><span class="badge">Proyecto</span><span>Proyecto 1: Alturas de la clase</span></a></li>
+<li class="k-theory"><a href="07-estimar-media-mediana.html"><span>4. Estimar media y mediana con datos agrupados</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-tiempos-transporte.html"><span class="badge">Proyecto</span><span>Proyecto 2: Tiempos de transporte y densidad</span></a></li>
+<li class="k-project"><a href="09-proyecto-3-comparar-grupos.html"><span class="badge">Proyecto</span><span>Proyecto 3: Comparar dos grupos</span></a></li>
+<li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Datos, frecuencias y gráficos</p>
+<h1>2. Frecuencias acumuladas, ojiva y percentiles</h1>
+
+<p>La frecuencia <strong>acumulada</strong> hasta una clase cuenta los datos menores o iguales que su extremo superior. Su gráfica, la <strong>ojiva</strong>, permite leer medianas y percentiles sin tener los datos sueltos.</p>
+<div class="tablewrap"><table><thead><tr><th scope="col">Clase</th><th scope="col">Frecuencia</th><th scope="col">Acumulada</th></tr></thead><tbody>
+<tr><td>0-10</td><td>4</td><td>4</td></tr>
+<tr><td>10-20</td><td>9</td><td>13</td></tr>
+<tr><td>20-30</td><td>7</td><td>20</td></tr></tbody></table></div>
+<figure class="diagram"><img src="images/ojiva.svg" alt="Ojiva acumulada de 20 datos con la mediana señalada"><figcaption>La mediana estimada se lee donde la acumulada llega a la mitad: 10 datos.</figcaption></figure>
+<div class="callout note"><strong>Ejemplo resuelto.</strong> Con la tabla (20 datos):
+<ol><li>Datos ≤ 20: la acumulada es <strong>13</strong>, el 65 % del total.</li>
+<li>La mediana deja 10 datos por debajo: está en la clase 10-20, porque la acumulada pasa de 4 a 13 ahí.</li>
+<li>El percentil 75 deja 15 datos por debajo: está en la clase 20-30.</li></ol></div>
+<p>La ojiva se dibuja con puntos en los extremos superiores de clase (10, 4), (20, 13), (30, 20), partiendo de (0, 0), y uniendo con segmentos: dentro de cada clase se supone que los datos se reparten uniformemente.</p>
+<div class="callout tip"><strong>Comprobación:</strong> la última acumulada es el total de datos y la ojiva nunca baja.</div>
+<div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

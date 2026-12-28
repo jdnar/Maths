@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ejercicios — Modelos lineales y sistemas · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos, ref. 2019-01-D-49): Modelos lineales y sistemas — Ejercicios">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Modelos lineales y sistemas</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-funcion-lineal-modelo.html"><span>1. La función lineal como modelo</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html" class="active" aria-current="page"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-sistemas-discusion.html"><span>2. Sistemas y su discusión</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-equilibrio-dos-modelos.html"><span>3. Dos modelos en competencia: el equilibrio</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-tarifas-gimnasio.html"><span class="badge">Proyecto</span><span>Proyecto 1: Tarifas de gimnasio</span></a></li>
+<li class="k-theory"><a href="07-inecuaciones-region-factible.html"><span>4. Inecuaciones y región factible</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-produccion-region.html"><span class="badge">Proyecto</span><span>Proyecto 2: Producción y región factible</span></a></li>
+<li class="k-project"><a href="09-proyecto-3-presupuesto-viaje.html"><span class="badge">Proyecto</span><span>Proyecto 3: Presupuesto de viaje</span></a></li>
+<li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Modelos lineales y sistemas</p>
+<h1>Ejercicios</h1>
+<p>Modelos lineales: pendiente, valor inicial y dominio. Elige la respuesta correcta en cada pregunta. Si fallas, puedes intentarlo otra vez; al acertar verás la explicación.</p>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> En y = 5 + 2x (€ según horas), la pendiente 2 significa…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">el precio inicial</button>
+<button type="button" class="quiz-opt">2 horas gratis</button>
+<button type="button" class="quiz-opt" data-correct="true">2 € por cada hora</button>
+<button type="button" class="quiz-opt">el total</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> m es el ritmo de cambio con unidades: 2 €/h. El valor inicial es n = 5 €.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Con el modelo anterior, 10 horas cuestan…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">25 €</button>
+<button type="button" class="quiz-opt">20 €</button>
+<button type="button" class="quiz-opt">50 €</button>
+<button type="button" class="quiz-opt">15 €</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y = 5 + 2·10 = 25 €.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>3.</strong> Un depósito de 100 litros pierde 5 por minuto. Su modelo es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">y = 5x + 100</button>
+<button type="button" class="quiz-opt">y = −5x</button>
+<button type="button" class="quiz-opt">y = 100x − 5</button>
+<button type="button" class="quiz-opt" data-correct="true">y = 100 − 5x</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Empieza en 100 (n) y baja a ritmo 5/min (m = −5): y = 100 − 5x, válido hasta x = 20.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>4.</strong> El dominio con sentido de ese depósito es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">todo ℝ</button>
+<button type="button" class="quiz-opt" data-correct="true">0 ≤ x ≤ 20</button>
+<button type="button" class="quiz-opt">x ≥ 100</button>
+<button type="button" class="quiz-opt">x ≤ 0</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Se vacía en 20 minutos: fuera de [0, 20] el modelo daría litros negativos o pasados.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>5.</strong> Si y = 5 + 2x y tienes 25 €, las horas que puedes pagar son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">12,5</button>
+<button type="button" class="quiz-opt">15</button>
+<button type="button" class="quiz-opt" data-correct="true">10</button>
+<button type="button" class="quiz-opt">5</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 25 = 5 + 2x → 2x = 20 → x = 10 h.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>6.</strong> Una pendiente negativa en un modelo significa que…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">la magnitud decrece con x</button>
+<button type="button" class="quiz-opt">el modelo está mal</button>
+<button type="button" class="quiz-opt">el valor inicial es negativo</button>
+<button type="button" class="quiz-opt">no hay solución</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> m &lt; 0 es un ritmo de decrecimiento, como el depósito que se vacía.</div>
+</div>
+<div class="pager"><a class="prev" href="01-funcion-lineal-modelo.html" rel="prev"><small>← Anterior</small>1. La función lineal como modelo</a><a class="next" href="03-sistemas-discusion.html" rel="next"><small>Siguiente →</small>2. Sistemas y su discusión</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

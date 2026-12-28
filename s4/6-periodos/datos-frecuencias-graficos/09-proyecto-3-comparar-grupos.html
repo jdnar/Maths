@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 3: Comparar dos grupos — Datos, frecuencias y gráficos · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos, ref. 2019-01-D-49): Datos, frecuencias y gráficos — Proyecto 3: Comparar dos grupos">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Datos, frecuencias y gráficos</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-niveles-agrupar-clases.html"><span>1. Niveles de medida y datos agrupados</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-acumuladas-ojiva-percentiles.html"><span>2. Frecuencias acumuladas, ojiva y percentiles</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-histograma-densidad.html"><span>3. Histograma y densidad de frecuencia</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-alturas-clase.html"><span class="badge">Proyecto</span><span>Proyecto 1: Alturas de la clase</span></a></li>
+<li class="k-theory"><a href="07-estimar-media-mediana.html"><span>4. Estimar media y mediana con datos agrupados</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-tiempos-transporte.html"><span class="badge">Proyecto</span><span>Proyecto 2: Tiempos de transporte y densidad</span></a></li>
+<li class="k-project"><a href="09-proyecto-3-comparar-grupos.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 3: Comparar dos grupos</span></a></li>
+<li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Datos, frecuencias y gráficos</p>
+<h1>Proyecto 3: Comparar dos grupos</h1>
+
+<p><strong>Objetivo:</strong> comparar distribuciones y auditar su presentación.</p>
+<h2>Datos</h2>
+<p>Notas agrupadas de dos grupos. Grupo A: 0-10: 2, 10-20: 8, 20-30: 5 (15 alumnos). Grupo B: 0-10: 6, 10-20: 6, 20-30: 3 (15 alumnos).</p>
+<h2>Pasos</h2>
+<ol>
+<li>Estima la media de cada grupo con marcas de clase 5, 15, 25.</li>
+<li>Estima la mediana de cada grupo por interpolación u ojiva.</li>
+<li>Dibuja los dos histogramas con la misma escala y compara centro, dispersión y forma.</li>
+<li>Un informe afirma «el grupo A es mejor en todo». Matízalo con tus números: ¿hay algo en lo que B no salga peor?</li>
+<li>Redibuja uno de los histogramas empezando el eje vertical en 2 y explica por qué eso sería engañoso en un histograma.</li>
+</ol>
+<h2>Entrega</h2>
+<p>Estimaciones, histogramas comparables y la discusión crítica.</p>
+<h2>Comprobación</h2>
+<p>Dos preguntas para verificar que el proyecto ha quedado claro.</p>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> La media estimada del grupo A (frecuencias 2, 8, 5; marcas 5, 15, 25) es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">15</button>
+<button type="button" class="quiz-opt">13</button>
+<button type="button" class="quiz-opt" data-correct="true">17</button>
+<button type="button" class="quiz-opt">255</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (2·5 + 8·15 + 5·25)/15 = (10 + 120 + 125)/15 = 255/15 = 17.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> La media estimada del grupo B (6, 6, 3) es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">13</button>
+<button type="button" class="quiz-opt">17</button>
+<button type="button" class="quiz-opt">15</button>
+<button type="button" class="quiz-opt">11</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> (6·5 + 6·15 + 3·25)/15 = (30 + 90 + 75)/15 = 195/15 = 13, menor que la de A.</div>
+</div>
+<div class="pager"><a class="prev" href="08-proyecto-2-tiempos-transporte.html" rel="prev"><small>← Anterior</small>Proyecto 2: Tiempos de transporte y densidad</a><a class="next" href="10-resumen.html" rel="next"><small>Siguiente →</small>Resumen</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
+</body>
+</html>

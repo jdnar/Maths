@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Histograma y densidad de frecuencia — Datos, frecuencias y gráficos · S4 · Maths</title>
+<meta name="description" content="Maths S4 (6 periodos, ref. 2019-01-D-49): Datos, frecuencias y gráficos — 3. Histograma y densidad de frecuencia">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 6 periodos</a>
+  <p class="course-name">Datos, frecuencias y gráficos</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-niveles-agrupar-clases.html"><span>1. Niveles de medida y datos agrupados</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-acumuladas-ojiva-percentiles.html"><span>2. Frecuencias acumuladas, ojiva y percentiles</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-histograma-densidad.html" class="active" aria-current="page"><span>3. Histograma y densidad de frecuencia</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-alturas-clase.html"><span class="badge">Proyecto</span><span>Proyecto 1: Alturas de la clase</span></a></li>
+<li class="k-theory"><a href="07-estimar-media-mediana.html"><span>4. Estimar media y mediana con datos agrupados</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-tiempos-transporte.html"><span class="badge">Proyecto</span><span>Proyecto 2: Tiempos de transporte y densidad</span></a></li>
+<li class="k-project"><a href="09-proyecto-3-comparar-grupos.html"><span class="badge">Proyecto</span><span>Proyecto 3: Comparar dos grupos</span></a></li>
+<li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 6 periodos · Datos, frecuencias y gráficos</p>
+<h1>3. Histograma y densidad de frecuencia</h1>
+
+<p>Si todas las clases tienen la misma amplitud, la altura de cada barra del histograma puede ser la frecuencia. Pero si las amplitudes son <strong>distintas</strong>, eso engaña: una clase ancha acumula más datos solo por ser ancha. La solución es que el <strong>área</strong> de la barra sea la frecuencia, y la altura, la <strong>densidad de frecuencia</strong>:</p>
+<p style="text-align:center"><strong>densidad = frecuencia / amplitud</strong></p>
+<figure class="diagram"><img src="images/densidad.svg" alt="Barras de anchuras distintas con áreas proporcionales a la frecuencia"><figcaption>Densidad = frecuencia/amplitud. La clase 10-30 es ancha y baja, pero su área manda.</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th scope="col">Clase</th><th scope="col">Amplitud</th><th scope="col">Frecuencia</th><th scope="col">Densidad</th><th scope="col">Área</th></tr></thead><tbody>
+<tr><td>0-10</td><td>10</td><td>20</td><td>2,0</td><td>20</td></tr>
+<tr><td>10-30</td><td>20</td><td>30</td><td>1,5</td><td>30</td></tr>
+<tr><td>30-40</td><td>10</td><td>10</td><td>1,0</td><td>10</td></tr></tbody></table></div>
+<div class="callout note"><strong>Ejemplo resuelto.</strong> La clase 10-30 tiene más datos (30) que la 0-10 (20), pero su barra es más baja (densidad 1,5 frente a 2,0) porque es el doble de ancha. Lo que se compara visualmente es el área: 30 frente a 20. La zona más «densa» de datos es 0-10.</div>
+<div class="callout tip"><strong>Error típico:</strong> dibujar alturas = frecuencias con clases desiguales. La clase ancha parecerá desproporcionadamente importante.</div>
+<div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-alturas-clase.html" rel="next"><small>Siguiente →</small>Proyecto 1: Alturas de la clase</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>

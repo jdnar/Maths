@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. ℚ y los decimales periódicos — Números, raíces y proporcionalidad · S4 · Maths</title>
+<meta name="description" content="Maths S4 (4 periodos, ref. 2019-01-D-48): Números, raíces y proporcionalidad — 1. ℚ y los decimales periódicos">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button>
+  <a class="brand" href="../../../index.html">Maths</a>
+  <span class="spacer"></span>
+  <button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Navegación del tema">
+  <a class="back" href="../index.html">← Temas de S4 · 4 periodos</a>
+  <p class="course-name">Números, raíces y proporcionalidad</p>
+  <ol>
+<li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li>
+<li class="k-theory"><a href="01-racionales-decimales-periodicos.html" class="active" aria-current="page"><span>1. ℚ y los decimales periódicos</span></a></li>
+<li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li>
+<li class="k-theory"><a href="03-radicales-simplificar-racionalizar.html"><span>2. Radicales: simplificar y racionalizar</span></a></li>
+<li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li>
+<li class="k-theory"><a href="05-proporcionalidad-directa.html"><span>3. Proporcionalidad directa y su gráfica</span></a></li>
+<li class="k-project"><a href="06-proyecto-1-receta-mercado.html"><span class="badge">Proyecto</span><span>Proyecto 1: La receta y el mercado</span></a></li>
+<li class="k-theory"><a href="07-proporcionalidad-inversa.html"><span>4. Proporcionalidad inversa y su gráfica</span></a></li>
+<li class="k-project"><a href="08-proyecto-2-bombas-deposito.html"><span class="badge">Proyecto</span><span>Proyecto 2: Bombas y depósito</span></a></li>
+<li class="k-project"><a href="09-proyecto-3-diagonal-baldosa.html"><span class="badge">Proyecto</span><span>Proyecto 3: La diagonal de la baldosa</span></a></li>
+<li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li>
+  </ol>
+</aside>
+<main class="content">
+<article>
+<p class="crumb">S4 · 4 periodos · Números, raíces y proporcionalidad</p>
+<h1>1. ℚ y los decimales periódicos</h1>
+
+<p>Los <strong>números racionales</strong> ℚ son los que se pueden escribir como fracción p/q con q ≠ 0: enteros, fracciones y decimales exactos o periódicos. Al dividir p entre q solo pueden pasar dos cosas: la división termina o un bloque de cifras empieza a repetirse.</p>
+<figure class="diagram"><img src="images/decimales.svg" alt="Tarjetas con 3/8 igual a 0,375 exacto, 2/11 periódico puro y 5/6 periódico mixto"><figcaption>El denominador decide: si solo tiene factores 2 y 5, el decimal es exacto; si no, aparece un periodo.</figcaption></figure>
+<h2>De fracción a decimal</h2>
+<p>Divide numerador entre denominador. Si el denominador (con la fracción simplificada) solo tiene factores 2 y 5, el decimal es <strong>exacto</strong>: 3/8 = 0,375. Si tiene otros factores, es <strong>periódico</strong>: puro si el periodo empieza justo tras la coma (2/11 = 0,1818…, periodo 18) y mixto si hay cifras antes del periodo (5/6 = 0,8333…, anteperiodo 8 y periodo 3). También 7/11 = 0,6363…</p>
+<div class="callout note"><strong>Ejemplo resuelto.</strong> Clasifica 9/24 y 9/22.
+<ol><li>Simplifica primero: 9/24 = 3/8, y 8 = 2³, así que es exacto: 0,375.</li>
+<li>9/22 ya está simplificada y 22 = 2 · 11 tiene un factor 11: será periódico mixto. Al dividir: 9/22 = 0,4090909…</li></ol></div>
+<h2>De decimal periódico a fracción</h2>
+<p>El truco es restar dos múltiplos del número para que el periodo se cancele.</p>
+<div class="callout note"><strong>Ejemplo resuelto.</strong> Escribe 0,2727… como fracción.
+<ol><li>Llama x = 0,2727… El periodo tiene 2 cifras, así que multiplica por 100: 100x = 27,2727…</li>
+<li>Resta: 100x − x = 27,2727… − 0,2727… = 27. Queda 99x = 27.</li>
+<li>Despeja y simplifica: x = 27/99 = <strong>3/11</strong>. Comprobación: 3 ÷ 11 = 0,2727… ✓</li></ol></div>
+<div class="callout note"><strong>Ejemplo resuelto (mixto).</strong> 1,2333…: con x = 1,2333…, 10x = 12,333… y 100x = 123,333… Restando, 90x = 111, así que x = 111/90 = <strong>37/30</strong>.</div>
+<div class="callout tip"><strong>Error típico:</strong> creer que 0,999… es «casi 1». Con el método: x = 0,999…, 10x = 9,999…, 9x = 9 y x = 1 exactamente. Es el mismo número con dos escrituras.</div>
+<div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
+</article>
+</main>
+</div>
+<script src="../../../assets/app.js"></script>
+</body>
+</html>
