@@ -28,8 +28,80 @@
 <div class="callout important"><strong>No los confundas:</strong> el m.c.d. es un divisor, así que es menor o igual que los números. El m.c.m. es un múltiplo, así que es mayor o igual que los números. Si tu m.c.d. sale más grande que los números, algo va mal.</div>
 
 <figure class="diagram"><img src="images/multiplos-6-y-8.svg" alt="Múltiplos de 6 y de 8 con el 24 destacado como primer múltiplo común"><figcaption>El 24 es el primer múltiplo que comparten el 6 y el 8.</figcaption></figure>
+<!-- refuerzo:factorizacion-primos-mcm-mcd -->
+<h2>Refuerzo: factorización en primos y m.c.m./m.c.d. de tres números</h2>
+<p>Todo número compuesto se puede escribir como producto de números primos: es su <strong>factorización en primos</strong>. Con el <strong>árbol de factores</strong> vas partiendo el número en dos factores hasta que todas las «hojas» sean primas. El resultado es el mismo empieces por donde empieces.</p>
+<figure class="diagram"><img src="images/arbol-factores-60.svg" alt="Árbol de factores del 60 con las hojas primas 2, 3, 2 y 5"><figcaption>60 = 6 × 10 = (2 × 3) × (2 × 5) = 2² × 3 × 5.</figcaption></figure>
+<h3>Ejemplo resuelto: factorizar 84</h3>
+<ol><li>84 = 2 × 42.</li><li>42 = 2 × 21 y 21 = 3 × 7.</li><li>Hojas primas: 2, 2, 3, 7. Así que 84 = 2² × 3 × 7. Comprobación: 4 × 3 × 7 = 84 ✓</li></ol>
+<p>Con las factorizaciones escritas con exponentes, el m.c.d. y el m.c.m. salen sin hacer listas largas, también con <strong>tres números</strong>:</p>
+<ul><li><strong>m.c.d.</strong>: primos comunes a todos, con el exponente <em>menor</em>.</li>
+<li><strong>m.c.m.</strong>: todos los primos que aparecen, con el exponente <em>mayor</em>.</li></ul>
+<h3>Ejemplo resuelto: m.c.d. y m.c.m. de 12, 18 y 30</h3>
+<ol><li>Factoriza: 12 = 2² × 3; 18 = 2 × 3²; 30 = 2 × 3 × 5.</li>
+<li>m.c.d.: primos en los tres, exponente menor: 2¹ × 3¹ = 6.</li>
+<li>m.c.m.: todos los primos, exponente mayor: 2² × 3² × 5 = 4 × 9 × 5 = 180.</li>
+<li>Comprobación: 180 ÷ 12 = 15, 180 ÷ 18 = 10 y 180 ÷ 30 = 6: es múltiplo de los tres, y ningún número menor lo es.</li></ol>
+<div class="callout important"><strong>Ojo:</strong> en el m.c.d. un primo que falta en un solo número ya no entra (el 5 no está en 12 ni en 18). En el m.c.m. entra todo primo que aparezca en cualquiera.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> ¿Cuál es la factorización en primos de 36?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">2³ × 3</button>
+<button type="button" class="quiz-opt" data-correct="true">2² × 3²</button>
+<button type="button" class="quiz-opt">6²</button>
+<button type="button" class="quiz-opt">2² × 3³</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 36 = 4 × 9 = 2² × 3². 6² vale 36, pero 6 no es primo.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> ¿Cuánto vale el m.c.d.(24, 36, 60)?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">6</button>
+<button type="button" class="quiz-opt">24</button>
+<button type="button" class="quiz-opt" data-correct="true">12</button>
+<button type="button" class="quiz-opt">360</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 24 = 2³ × 3, 36 = 2² × 3², 60 = 2² × 3 × 5. Comunes con exponente menor: 2² × 3 = 12.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> ¿Cuánto vale el m.c.m.(6, 10, 15)?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">60</button>
+<button type="button" class="quiz-opt" data-correct="true">30</button>
+<button type="button" class="quiz-opt">90</button>
+<button type="button" class="quiz-opt">900</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 6 = 2 × 3, 10 = 2 × 5, 15 = 3 × 5. Con exponente mayor: 2 × 3 × 5 = 30. No hace falta multiplicar los tres números.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> ¿Cuánto vale el m.c.m.(8, 12, 18)?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">36</button>
+<button type="button" class="quiz-opt">144</button>
+<button type="button" class="quiz-opt">24</button>
+<button type="button" class="quiz-opt" data-correct="true">72</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 8 = 2³, 12 = 2² × 3, 18 = 2 × 3². Exponentes mayores: 2³ × 3² = 8 × 9 = 72.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> En el árbol de factores de 90, ¿qué hojas primas quedan?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">2, 3, 3, 5</button>
+<button type="button" class="quiz-opt">9 y 10</button>
+<button type="button" class="quiz-opt">2, 3, 15</button>
+<button type="button" class="quiz-opt">3, 3, 10</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 90 = 2 × 45 = 2 × 3 × 15 = 2 × 3 × 3 × 5, es decir, 90 = 2 × 3² × 5. Las hojas deben ser todas primas.</div>
+</div>
+<!-- /refuerzo:factorizacion-primos-mcm-mcd -->
 <div class="pager"><a class="prev" href="06-proyecto-1-fiesta-de-la-clase.html" rel="prev"><small>← Anterior</small>Proyecto 1: La fiesta de la clase</a><a class="next" href="08-proyecto-2-autobuses-que-coinciden.html" rel="next"><small>Siguiente →</small>Proyecto 2: Autobuses que coinciden</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

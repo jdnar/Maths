@@ -48,10 +48,87 @@
 
 <div class="callout note"><strong>Sucesos incompatibles:</strong> si A y B no pueden ocurrir a la vez, P(A ∩ B) = 0 y la fórmula se reduce a sumar.</div>
 
+<!-- refuerzo:espacio-muestral-venn -->
+<h2>Refuerzo: espacio muestral, particiones y sucesos excluyentes y exhaustivos</h2>
+<p>El <strong>espacio muestral</strong> Ω es el conjunto de todos los resultados posibles; un <strong>suceso</strong> es un subconjunto de Ω y en el <strong>diagrama de Venn</strong> el rectángulo representa Ω entero, incluida la zona «ninguno». Dos sucesos son <strong>excluyentes</strong> (incompatibles) si A ∩ B = ∅, y <strong>exhaustivos</strong> si A ∪ B = Ω. Son propiedades independientes: puede darse una sin la otra.</p>
+<p>Cuando varios sucesos son excluyentes dos a dos y exhaustivos en conjunto, forman una <strong>partición</strong> de Ω: cada resultado cae en exactamente una parte y las probabilidades suman 1. Las particiones son la herramienta clave de lo que viene después (probabilidad total y Bayes): cualquier suceso A se reparte entre las partes, P(A) = P(A ∩ B1) + P(A ∩ B2) + …</p>
+<figure class="diagram"><img src="images/refuerzo-espacio-muestral-venn.svg" alt="Rectángulo del espacio muestral dividido en tres partes sin solape B1 con 1 y 2, B2 con 3 y 4 y B3 con 5 y 6, cruzadas por una elipse discontinua que representa el suceso A"><figcaption>B1 = {1, 2}, B2 = {3, 4} y B3 = {5, 6} parten Ω sin solapes ni huecos; A se reparte entre las tres partes.</figcaption></figure>
+<h3>Ejemplo resuelto: una partición con un dado</h3>
+<ol><li>Ω = {1, 2, 3, 4, 5, 6}. B1 = {1, 2}, B2 = {3, 4}, B3 = {5, 6}: ningún resultado está en dos partes y ninguno queda fuera.</li><li>Es una partición: P(B1) + P(B2) + P(B3) = 2÷6 + 2÷6 + 2÷6 = 1.</li><li>Sea A = par = {2, 4, 6}. Se reparte: A ∩ B1 = {2}, A ∩ B2 = {4}, A ∩ B3 = {6}.</li><li>P(A) = 1÷6 + 1÷6 + 1÷6 = 3÷6 = 0,5, sumando el trozo de A en cada parte.</li><li>En cambio, {1, 2} y {2, 3} no forman partición (se solapan en el 2 y dejan huecos), y {1, 2, 3} y {4, 5} son excluyentes pero no exhaustivos: falta el 6.</li></ol>
+<div class="callout note"><strong>Comprueba las dos condiciones:</strong> sin solapes (excluyentes dos a dos) <em>y</em> sin huecos (exhaustivos). Solo entonces las probabilidades suman 1 y puedes repartir cualquier suceso entre las partes.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Se lanzan una moneda y un dado. El espacio muestral tiene…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">8 resultados</button>
+<button type="button" class="quiz-opt" data-correct="true">12 resultados</button>
+<button type="button" class="quiz-opt">6 resultados</button>
+<button type="button" class="quiz-opt">2 resultados</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Cada cara de la moneda se combina con cada cara del dado: 2 · 6 = 12 resultados.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Unos sucesos forman una partición de Ω si…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">tienen todos la misma probabilidad</button>
+<button type="button" class="quiz-opt" data-correct="true">son excluyentes dos a dos y exhaustivos en conjunto</button>
+<button type="button" class="quiz-opt">son exhaustivos aunque se solapen</button>
+<button type="button" class="quiz-opt">cada uno contiene a Ω</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Partición = sin solapes y sin huecos: cada resultado cae en exactamente una parte.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> B1, B2 y B3 forman una partición, con P(B1) = 0,2 y P(B2) = 0,35. P(B3) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,55</button>
+<button type="button" class="quiz-opt" data-correct="true">0,45</button>
+<button type="button" class="quiz-opt">0,07</button>
+<button type="button" class="quiz-opt">no se puede saber</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> En una partición las probabilidades suman 1: P(B3) = 1 − 0,2 − 0,35 = 0,45.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> A y B son excluyentes, con P(A) = 0,25 y P(B) = 0,4. La probabilidad de que no ocurra ninguno es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,65</button>
+<button type="button" class="quiz-opt">0,1</button>
+<button type="button" class="quiz-opt" data-correct="true">0,35</button>
+<button type="button" class="quiz-opt">0</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Son excluyentes pero no exhaustivos: P(ninguno) = 1 − 0,25 − 0,4 = 0,35.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> A y B son exhaustivos pero se solapan, con P(A) = 0,7, P(B) = 0,5 y P(A ∩ B) = 0,2. P(A ∪ B) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1,2</button>
+<button type="button" class="quiz-opt">0,9</button>
+<button type="button" class="quiz-opt" data-correct="true">1</button>
+<button type="button" class="quiz-opt">0,35</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> P(A ∪ B) = 0,7 + 0,5 − 0,2 = 1, como debe ser si son exhaustivos. Sumar sin restar el solape daría 1,2, imposible.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R6.</strong> Con una partición B1, B2, B3: P(A ∩ B1) = 0,12, P(A ∩ B2) = 0,18 y P(A ∩ B3) = 0,05. P(A) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,00108</button>
+<button type="button" class="quiz-opt" data-correct="true">0,35</button>
+<button type="button" class="quiz-opt">0,18</button>
+<button type="button" class="quiz-opt">1</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> A se reparte entre las partes sin solape: P(A) = 0,12 + 0,18 + 0,05 = 0,35.</div>
+</div>
+<!-- /refuerzo:espacio-muestral-venn -->
+
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

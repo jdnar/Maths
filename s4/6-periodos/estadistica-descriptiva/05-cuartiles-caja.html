@@ -48,10 +48,88 @@
 
 <div class="callout note"><strong>Métodos de cuartiles:</strong> hay varias convenciones para calcular Q1 y Q3 y pueden diferir ligeramente. En este curso usamos la mediana de cada mitad; lo importante es interpretar el diagrama.</div>
 
+<!-- refuerzo:iqr-atipicos -->
+<h2>Refuerzo: cercas de Tukey, valores atípicos y qué hacer con ellos</h2>
+<p>El <strong>rango</strong> (máximo − mínimo) usa solo dos datos, y el <strong>rango intercuartílico</strong> RIC = Q3 − Q1 mide la mitad central. Para decidir con un criterio fijo si un dato es un <strong>valor atípico</strong> se usa la regla de Tukey, con las <strong>cercas</strong>:</p>
+<p style="text-align:center"><strong>cerca inferior = Q1 − 1,5·RIC &nbsp;·&nbsp; cerca superior = Q3 + 1,5·RIC</strong></p>
+<p>Todo dato fuera de las cercas se marca como atípico. En el diagrama de caja no se alarga el bigote hasta él: el bigote llega al último dato dentro de las cercas y cada atípico se dibuja como un punto. El factor 1,5 es una convención (a veces se usa 3 para atípicos «extremos»); es una señal para investigar, no una sentencia.</p>
+<figure class="diagram"><img src="images/refuerzo-iqr-atipicos.svg" alt="Diagrama de caja con Q1 igual a 15, mediana 18, Q3 igual a 21, cercas en 6 y 30, bigote superior hasta 22 y el valor 45 como punto atípico"><figcaption>RIC = 6; las cercas son 6 y 30. El 45 queda fuera y se dibuja como punto; el bigote llega hasta 22.</figcaption></figure>
+<h3>Ejemplo resuelto: cercas paso a paso</h3>
+<ol><li>Datos ordenados (11 valores): 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 45. Rango = 45 − 12 = 33.</li><li>Mediana = 18. Mitad inferior 12, 14, 15, 16, 17 → Q1 = 15. Mitad superior 19, 20, 21, 22, 45 → Q3 = 21.</li><li>RIC = 21 − 15 = 6. La mitad central ocupa solo 6 unidades, frente a un rango de 33.</li><li>1,5·RIC = 9. Cercas: 15 − 9 = 6 y 21 + 9 = 30.</li><li>El 45 supera la cerca superior: atípico. El bigote superior se detiene en 22 y el 45 se dibuja como punto.</li><li>La media es 219 ÷ 11 ≈ 19,9, arrastrada hacia el 45; la mediana (18) y el RIC (6) resumen mejor el grupo típico. Antes de decidir nada con el 45, se revisa su origen: ¿error de registro o un caso real excepcional?</li></ol>
+<div class="callout note"><strong>Qué hacer con un atípico:</strong> revisar si es un error (y corregirlo o excluirlo documentándolo), y si es real, mantenerlo, usar resúmenes resistentes (mediana y RIC) y comentarlo en las conclusiones. Borrarlo sin motivo falsea el estudio.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Datos con Q1 = 15 y Q3 = 21. El rango intercuartílico vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">36</button>
+<button type="button" class="quiz-opt" data-correct="true">6</button>
+<button type="button" class="quiz-opt">18</button>
+<button type="button" class="quiz-opt">3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> RIC = Q3 − Q1 = 21 − 15 = 6.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Con Q3 = 21 y RIC = 6, la cerca superior vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">27</button>
+<button type="button" class="quiz-opt" data-correct="true">30</button>
+<button type="button" class="quiz-opt">24</button>
+<button type="button" class="quiz-opt">39</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Q3 + 1,5·RIC = 21 + 9 = 30. Sumar solo el RIC daría 27.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> En el ejemplo, el bigote superior del diagrama de caja llega hasta…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">45, el máximo</button>
+<button type="button" class="quiz-opt">30, la cerca</button>
+<button type="button" class="quiz-opt" data-correct="true">22, el mayor dato no atípico</button>
+<button type="button" class="quiz-opt">21, que es Q3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El bigote llega al último dato dentro de las cercas (22); el 45 se dibuja como punto suelto.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Con cercas 6 y 30, un dato igual a 5 sería…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">normal, porque está cerca de 6</button>
+<button type="button" class="quiz-opt" data-correct="true">atípico por abajo</button>
+<button type="button" class="quiz-opt">el primer cuartil</button>
+<button type="button" class="quiz-opt">la mediana</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 5 &lt; 6: queda por debajo de la cerca inferior, así que es atípico aunque esté «cerca».</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Un atípico muy alto afecta sobre todo a…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">la mediana y el RIC</button>
+<button type="button" class="quiz-opt" data-correct="true">la media y el rango</button>
+<button type="button" class="quiz-opt">solo a la moda</button>
+<button type="button" class="quiz-opt">a ninguna medida</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La media y el rango usan el valor extremo; la mediana y el RIC son resistentes.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R6.</strong> Al detectar un valor atípico, lo correcto es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">borrarlo siempre en silencio</button>
+<button type="button" class="quiz-opt" data-correct="true">revisar su origen y, si es real, mantenerlo y comentarlo</button>
+<button type="button" class="quiz-opt">cambiarlo por la mediana</button>
+<button type="button" class="quiz-opt">repetir el estudio entero</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Primero se comprueba si es un error; si es un dato real, se conserva y se usan resúmenes resistentes.</div>
+</div>
+<!-- /refuerzo:iqr-atipicos -->
+
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-datos-clase.html" rel="next"><small>Siguiente →</small>Proyecto 1: datos reales de la clase</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

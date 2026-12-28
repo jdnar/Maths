@@ -47,10 +47,90 @@
 
 <div class="callout note"><strong>Interpretar la pendiente:</strong> en un problema, la pendiente siempre lleva unidades: euros por kilo, kilómetros por hora, grados por minuto…</div>
 
+<!-- refuerzo:relacion-funcion-fx -->
+<h2>Refuerzo: relación o función, prueba de la recta vertical y notación f(x)</h2>
+<p>Una <strong>relación</strong> entre x e y es cualquier conjunto de parejas (x, y): una tabla, una gráfica o una ecuación. Es una <strong>función</strong> si a cada valor de x le corresponde <em>un único</em> valor de y. Que un mismo y se repita para x distintos no es problema; lo prohibido es que un mismo x tenga dos y distintos.</p>
+<p>En la gráfica se comprueba con la <strong>prueba de la recta vertical</strong>: si alguna recta vertical corta la gráfica en dos o más puntos, ese x tendría varios y y no es función. Si toda vertical corta como mucho una vez, sí lo es.</p>
+<p>La <strong>notación f(x)</strong> se lee «f de x» y nombra el valor de salida cuando la entrada es x; no es una multiplicación. Escribir f(4) = 11 significa que al punto de la gráfica con x = 4 le corresponde y = 11, es decir, el punto (4, 11).</p>
+<figure class="diagram"><img src="images/refuerzo-recta-vertical.svg" alt="Dos gráficas: una parábola cortada una sola vez por una recta vertical discontinua y una circunferencia cortada dos veces por otra recta vertical"><figcaption>La vertical corta la parábola una vez (es función) y la circunferencia dos veces (no es función).</figcaption></figure>
+<h3>Ejemplo resuelto: ¿función o solo relación?</h3>
+<ol><li>Relación {(1, 2), (2, 3), (1, 4)}: el x = 1 aparece con y = 2 y con y = 4. No es función.</li><li>Relación {(1, 2), (2, 2), (3, 5)}: cada x tiene un solo y, aunque el y = 2 se repita. Sí es función.</li><li>La circunferencia x² + y² = 25 no es función: para x = 3 salen y = 4 e y = −4, y una vertical la corta dos veces.</li><li>La parábola y = x² sí es función: cada vertical la corta una sola vez.</li></ol>
+<h3>Ejemplo resuelto: trabajar con f(x)</h3>
+<ol><li>Sea f(x) = 2x + 3. Entonces f(4) = 2·4 + 3 = 11: el punto (4, 11) está en la gráfica.</li><li>Resolver f(x) = 9 es buscar la entrada que da salida 9: 2x + 3 = 9 → x = 3, y se comprueba con f(3) = 9.</li><li>La y = mx + n de esta página se escribe también f(x) = mx + n: es la misma recta, con nombre para la salida.</li></ol>
+<div class="callout tip"><strong>Error típico:</strong> leer f(x) como «f por x». f es el nombre de la función y x la entrada; f(4) es un número, la salida para la entrada 4.</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> La relación {(2, 5), (3, 7), (2, 9)} es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">una función</button>
+<button type="button" class="quiz-opt" data-correct="true">no es función: el x = 2 tiene dos valores de y</button>
+<button type="button" class="quiz-opt">una función porque los y son distintos</button>
+<button type="button" class="quiz-opt">una recta vertical</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Un mismo x (2) aparece con y = 5 y con y = 9: eso rompe la definición de función.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> La relación {(1, 4), (2, 4), (3, 4)} es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">no es función: se repite el y</button>
+<button type="button" class="quiz-opt" data-correct="true">una función: cada x tiene un único y</button>
+<button type="button" class="quiz-opt">no es función: es constante</button>
+<button type="button" class="quiz-opt">una circunferencia</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Que el y se repita no importa; lo que no puede repetirse con distinto y es el x. Es la función constante f(x) = 4.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Si f(x) = x² − 3, f(−2) vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">−7</button>
+<button type="button" class="quiz-opt" data-correct="true">1</button>
+<button type="button" class="quiz-opt">−1</button>
+<button type="button" class="quiz-opt">7</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> f(−2) = (−2)² − 3 = 4 − 3 = 1. El cuadrado de −2 es 4, no −4.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Si f(x) = 3x − 5 y f(x) = 10, entonces x vale…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">25</button>
+<button type="button" class="quiz-opt" data-correct="true">5</button>
+<button type="button" class="quiz-opt">10</button>
+<button type="button" class="quiz-opt">3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3x − 5 = 10 → 3x = 15 → x = 5. Se comprueba: f(5) = 15 − 5 = 10.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Una gráfica es la de una función si…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">toda recta horizontal la corta una vez</button>
+<button type="button" class="quiz-opt" data-correct="true">ninguna recta vertical la corta más de una vez</button>
+<button type="button" class="quiz-opt">pasa por el origen</button>
+<button type="button" class="quiz-opt">es una línea recta</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Es la prueba de la recta vertical: dos cortes con la misma vertical serían dos y para un mismo x.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R6.</strong> Escribir f(4) = 11 significa que…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">f multiplicado por 4 es 11</button>
+<button type="button" class="quiz-opt" data-correct="true">el punto (4, 11) está en la gráfica de f</button>
+<button type="button" class="quiz-opt">el punto (11, 4) está en la gráfica de f</button>
+<button type="button" class="quiz-opt">x vale 11 cuando y vale 4</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La entrada es 4 y la salida 11: la pareja (x, y) es (4, 11), en ese orden.</div>
+</div>
+<!-- /refuerzo:relacion-funcion-fx -->
+
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

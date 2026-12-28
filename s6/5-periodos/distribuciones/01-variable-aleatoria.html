@@ -13,7 +13,55 @@
 <main class="content"><article><h1>1. Variables aleatorias, esperanza y varianza</h1>
 <p class="crumb">S6 · 5 periodos · Binomial, normal, esperanza y varianza</p>
 <p>Una <strong>variable aleatoria</strong> X asigna un número a cada resultado. Su <strong>esperanza</strong> E(X) = Σ x·P(X = x) es la media a largo plazo; su <strong>varianza</strong> Var(X) = E(X²) − (E(X))² mide la dispersión, y σ = √Var(X).</p><p>La esperanza es lineal: E(aX + b) = a·E(X) + b. La varianza: Var(aX + b) = a²·Var(X) (sumar b no dispersa).</p><figure class="diagram"><img src="images/diagrama-1.svg" alt="Tarjetas con las fórmulas de esperanza y varianza"><figcaption>Esperanza y varianza y cómo se transforman.</figcaption></figure><h3>Ejemplo resuelto 1: Esperanza de un dado</h3><ol><li>X = resultado de un dado justo: valores 1 a 6 con probabilidad 1/6.</li><li>E(X) = (1 + 2 + 3 + 4 + 5 + 6)/6 = 21/6 = 3,5.</li><li>Nunca sale 3,5, pero es la media a largo plazo.</li></ol><h3>Ejemplo resuelto 2: Varianza de un juego</h3><ol><li>Un juego paga 10 € con probabilidad 0,2 y 0 € con probabilidad 0,8.</li><li>E(X) = 10 × 0,2 = 2 €. E(X²) = 100 × 0,2 = 20.</li><li>Var(X) = 20 − 2² = 16; σ = 4 €.</li></ol><div class="callout important"><strong>Error frecuente:</strong> creer que la esperanza es el valor más probable. Es una media, no una moda.</div>
+<!-- refuerzo:s6-distribuciones-funcion-distribucion -->
+<h2>Refuerzo: función de distribución, uniforme discreta y varianza</h2>
+<p>La <strong>función de distribución</strong> de X es F(x) = P(X ≤ x): la probabilidad acumulada hasta x. En el caso discreto es una <strong>escalera</strong>: constante entre valores posibles y con un salto en cada valor x₀ de altura P(X = x₀). Empieza en 0, termina en 1 y nunca decrece. Su uso estrella es convertir intervalos en restas: <strong>P(a &lt; X ≤ b) = F(b) − F(a)</strong>. Fíjate en los extremos: el valor a queda fuera y el b dentro, porque F(a) ya incluye la probabilidad de a.</p>
+<figure class="diagram"><img src="images/refuerzo-funcion-distribucion.svg" alt="Escalera de la función de distribución con saltos de 0,1, 0,2, 0,4 y 0,3 en los valores 0, 1, 2 y 3"><figcaption>F(x) acumula probabilidad: cada salto es P(X = x).</figcaption></figure>
+<h3>Ejemplo resuelto: leer F y restar</h3>
+<ol><li>X vale 0, 1, 2, 3 con probabilidades 0,1; 0,2; 0,4; 0,3. Acumulando: F(0) = 0,1, F(1) = 0,3, F(2) = 0,7, F(3) = 1.</li><li>Entre valores no cambia: F(1,5) = F(1) = 0,3, porque hasta 1,5 solo han podido salir 0 y 1.</li><li>P(0 &lt; X ≤ 2) = F(2) − F(0) = 0,7 − 0,1 = 0,6. Comprobación directa: P(X = 1) + P(X = 2) = 0,2 + 0,4 = 0,6. ✓</li></ol>
+<p>La <strong>distribución uniforme discreta</strong> da la misma probabilidad a cada uno de m valores: P(X = x) = 1/m. Si los valores son los enteros de a a b, hay m = b − a + 1 valores (¡el +1 es el error clásico!), la esperanza es el punto medio E(X) = (a + b)/2 y Var(X) = (m² − 1)/12. El dado justo es el ejemplo modelo: m = 6, E(X) = 3,5 y Var(X) = 35/12 ≈ 2,92.</p>
+<h3>Ejemplo resuelto: Var(X) = E(X²) − [E(X)]² completo</h3>
+<ol><li>Con la X del ejemplo anterior: E(X) = 0×0,1 + 1×0,2 + 2×0,4 + 3×0,3 = 1,9.</li><li>Eleva primero los valores y luego promedia: E(X²) = 0×0,1 + 1×0,2 + 4×0,4 + 9×0,3 = 4,5.</li><li>Var(X) = E(X²) − [E(X)]² = 4,5 − 1,9² = 4,5 − 3,61 = 0,89; σ = √0,89 ≈ 0,94.</li><li>Orden importa: E(X²) no es [E(X)]². Si restas al revés o sin elevar, la varianza sale negativa o absurda: señal de error.</li></ol>
+<h3>Comprueba lo aprendido</h3>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Con la X del ejemplo (probabilidades 0,1; 0,2; 0,4; 0,3 en 0, 1, 2, 3), F(1,5) vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">0,2</button><button type="button" class="quiz-opt" data-correct="true">0,3</button><button type="button" class="quiz-opt">0,7</button><button type="button" class="quiz-opt">0,1</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Hasta 1,5 solo caben 0 y 1: F(1,5) = 0,1 + 0,2 = 0,3. F no sube entre valores posibles.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Con la misma X, P(0 &lt; X ≤ 2) vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">0,7</button><button type="button" class="quiz-opt">0,8</button><button type="button" class="quiz-opt">0,3</button><button type="button" class="quiz-opt" data-correct="true">0,6</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> P(0 &lt; X ≤ 2) = F(2) − F(0) = 0,7 − 0,1 = 0,6. Dar 0,7 es olvidar restar F(0).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> X es uniforme discreta en los enteros de 2 a 7. P(X = 5) vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">1/5</button><button type="button" class="quiz-opt">1/7</button><button type="button" class="quiz-opt" data-correct="true">1/6</button><button type="button" class="quiz-opt">1/2</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Hay m = 7 − 2 + 1 = 6 valores equiprobables: P(X = 5) = 1/6.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Para esa uniforme discreta de 2 a 7, E(X) vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">2,5</button><button type="button" class="quiz-opt">4</button><button type="button" class="quiz-opt">5</button><button type="button" class="quiz-opt" data-correct="true">4,5</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La esperanza es el punto medio: (2 + 7)/2 = 4,5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Si E(X) = 1,9 y E(X²) = 4,5, Var(X) vale…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">4,5</button><button type="button" class="quiz-opt" data-correct="true">0,89</button><button type="button" class="quiz-opt">2,6</button><button type="button" class="quiz-opt">8,11</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Var(X) = E(X²) − [E(X)]² = 4,5 − 3,61 = 0,89.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R6.</strong> Con la X del ejemplo, el salto de F en x = 2, es decir F(2) − F(1), es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">0,7</button><button type="button" class="quiz-opt">0,3</button><button type="button" class="quiz-opt" data-correct="true">0,4</button><button type="button" class="quiz-opt">1,0</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El salto en un valor es su probabilidad: P(X = 2) = 0,4 = 0,7 − 0,3.</div>
+</div>
+<!-- /refuerzo:s6-distribuciones-funcion-distribucion -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios: esperanza y binomial</a></div></article></main></div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

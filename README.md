@@ -9,7 +9,8 @@ y diagramas SVG.
 En **S4 y S5** hay dos opciones, **4 periodos** (estándar) y **6 periodos** (avanzada),
 y en **S6 y S7** tres: **3 periodos**, **5 periodos** y **Matemáticas profundas**
 (Further Mathematics). En total, 130 temas, alineados con los syllabus oficiales
-de Matemáticas de las Escuelas Europeas (S1–S3, S4–S5 4p/6p y S6–S7 3p/5p/profundas). S7 está orientado
+de Matemáticas de las Escuelas Europeas (S1–S3, S4–S5 4p/6p y S6–S7 3p/5p/profundas),
+incluidas secciones de refuerzo dentro de 25 temas existentes. S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/

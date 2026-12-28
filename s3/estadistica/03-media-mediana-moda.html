@@ -19,8 +19,78 @@
 <h3>Ejemplo resuelto: Media con tabla de frecuencias: hermanos (0→3, 1→9, 2→11, 3→5, 4→2)</h3><ol><li>Multiplica cada valor por su frecuencia: 0×3 = 0; 1×9 = 9; 2×11 = 22; 3×5 = 15; 4×2 = 8.</li><li>Suma: 0 + 9 + 22 + 15 + 8 = 54 hermanos en total.</li><li>Media = 54 ÷ 30 = <strong>1,8 hermanos</strong> por alumno.</li></ol><p><strong>Resultado:</strong> Media de 1,8 hermanos.</p>
 <div class="callout note"><strong>Idea clave:</strong> La media no tiene por qué ser un valor que aparezca en los datos (nadie tiene 1,8 hermanos) ni un número entero. Es un resumen, no un dato.</div>
 
+<!-- refuerzo:media-mediana-moda-tabla-frecuencias -->
+<h2>Refuerzo: media, mediana y moda desde una tabla de frecuencias</h2>
+<p>Con datos agrupados en una tabla no hace falta escribir la lista completa. Añade dos columnas: <strong><em>f·x</em></strong> (valor por frecuencia) para la media y la <strong>frecuencia acumulada</strong> (suma corrida de frecuencias) para localizar la mediana. La moda se lee directamente: el valor con mayor frecuencia.</p>
+<figure class="diagram"><img src="images/frecuencias-acumuladas-libros.svg" alt="Barras de libros leídos con la frecuencia y la frecuencia acumulada de cada valor"><figcaption>La frecuencia acumulada dice en qué valor caen las posiciones centrales.</figcaption></figure>
+<h3>Ejemplo resuelto: libros leídos en un mes</h3>
+<table><thead><tr><th>Libros (x)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody>
+<tr><td>Frecuencia (f)</td><td>2</td><td>5</td><td>8</td><td>4</td><td>1</td></tr>
+<tr><td>f·x</td><td>0</td><td>5</td><td>16</td><td>12</td><td>4</td></tr>
+<tr><td>Acumulada</td><td>2</td><td>7</td><td>15</td><td>19</td><td>20</td></tr></tbody></table>
+<ol><li>Total de datos: 2 + 5 + 8 + 4 + 1 = 20. Suma de f·x: 0 + 5 + 16 + 12 + 4 = 37. Media = 37 ÷ 20 = 1,85 libros.</li>
+<li>Mediana: con 20 datos, las posiciones centrales son la 10.ª y la 11.ª. La acumulada llega a 7 en el valor 1 y a 15 en el valor 2, así que ambas posiciones caen en el 2: mediana = 2.</li>
+<li>Moda: el valor con mayor frecuencia es 2 (f = 8).</li></ol>
+<p>Si el total es impar, la mediana es el dato de la posición central: con 15 datos, el 8.º, que se localiza igual con la acumulada. Y ojo: al dividir para la media se divide entre el <strong>total de datos</strong> (suma de frecuencias), no entre el número de valores distintos de la tabla.</p>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> Tabla: valores 2, 3, 4, 5 con frecuencias 3, 7, 6, 4. ¿Cuál es la media?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">3,5</button>
+<button type="button" class="quiz-opt" data-correct="true">3,55</button>
+<button type="button" class="quiz-opt">17,75</button>
+<button type="button" class="quiz-opt">71</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> f·x: 6 + 21 + 24 + 20 = 71. Total de datos: 20. Media = 71 ÷ 20 = 3,55.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Con la misma tabla (valores 2, 3, 4, 5; frecuencias 3, 7, 6, 4), ¿cuál es la mediana?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">3</button>
+<button type="button" class="quiz-opt">4</button>
+<button type="button" class="quiz-opt" data-correct="true">3,5</button>
+<button type="button" class="quiz-opt">5</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Acumuladas: 3, 10, 16, 20. La posición 10.ª es un 3 y la 11.ª es un 4: mediana = (3 + 4) ÷ 2 = 3,5.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> Con la misma tabla, ¿cuál es la moda?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">7</button>
+<button type="button" class="quiz-opt">4</button>
+<button type="button" class="quiz-opt">2</button>
+<button type="button" class="quiz-opt" data-correct="true">3</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La mayor frecuencia es 7, que corresponde al valor 3. La moda es el valor, no su frecuencia.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> Tabla: valores 10, 20, 30 con frecuencias 4, 9, 7. ¿Cuál es la mediana?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">20</button>
+<button type="button" class="quiz-opt">15</button>
+<button type="button" class="quiz-opt">30</button>
+<button type="button" class="quiz-opt">25</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Total 20 datos; acumuladas 4, 13, 20. Las posiciones 10.ª y 11.ª caen en el valor 20: mediana = 20.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> Al calcular la media desde una tabla de frecuencias, ¿entre qué se divide la suma de f·x?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Entre el número de valores distintos</button>
+<button type="button" class="quiz-opt">Entre la mayor frecuencia</button>
+<button type="button" class="quiz-opt" data-correct="true">Entre el total de datos (suma de frecuencias)</button>
+<button type="button" class="quiz-opt">Entre el valor máximo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Se divide entre cuántos datos hay en total: la suma de todas las frecuencias.</div>
+</div>
+<!-- /refuerzo:media-mediana-moda-tabla-frecuencias -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios: frecuencias y resúmenes</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios: gráficos y resúmenes</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

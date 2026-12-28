@@ -9,7 +9,58 @@
 </head>
 <body>
 <header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Activar o desactivar el modo oscuro">☾ Oscuro</button></header><div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S7 · 5 periodos</a><p class="course-name">Rectas y planos en el espacio</p><ol><li class="k-theory"><a href="index.html" class=""><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-recta-espacio.html" class=""><span>1. La recta en el espacio</span></a></li><li class="k-exercises"><a href="02-ejercicios.html" class=""><span>Ejercicios: rectas y planos en el espacio</span></a></li><li class="k-theory"><a href="03-plano-ecuacion.html" class=""><span>2. El plano y su vector normal</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html" class=""><span>Más ejercicios: rectas y planos en el espacio</span></a></li><li class="k-theory"><a href="05-posiciones-relativas.html" class=""><span>3. Posiciones relativas</span></a></li><li class="k-project"><a href="06-proyecto-1.html" class=""><span class="badge">Proyecto</span><span>Proyecto 1: La habitación en 3D</span></a></li><li class="k-theory"><a href="07-distancias-angulos.html" class="active" aria-current="page"><span>4. Distancias y ángulos (idea)</span></a></li><li class="k-project"><a href="08-proyecto-2.html" class=""><span class="badge">Proyecto</span><span>Proyecto 2: Trayectorias que se cruzan</span></a></li><li class="k-summary"><a href="09-resumen.html" class=""><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>4. Distancias y ángulos (idea)</h1>
-<p class="crumb">S7 · 5 periodos · Ecuaciones paramétricas, posiciones relativas y distancias</p><p>Distancia de un punto P al plano ax + by + cz = d: |a·x₀ + b·y₀ + c·z₀ − d| ÷ √(a² + b² + c²). El ángulo entre planos es el ángulo entre sus normales (producto escalar). Dos rectas pueden cruzarse sin cortarse ni ser paralelas: rectas que se cruzan.</p><h3>Ejemplo resuelto 1: Distancia punto-plano</h3><ol><li>Distancia de P(1, 2, 3) al plano x + 2y + 2z = 5.</li><li>Numerador: |1 + 4 + 6 − 5| = 6.</li><li>Denominador: √(1 + 4 + 4) = 3.</li><li>Distancia = 6 ÷ 3 = 2 unidades.</li></ol><h3>Ejemplo resuelto 2: Ángulo entre planos</h3><ol><li>Ángulo entre x + y = 1 y x − y = 2 (planos verticales).</li><li>Normales: (1,1,0) y (1,−1,0). Producto escalar: 1 − 1 + 0 = 0.</li><li>Normales perpendiculares: planos perpendiculares (90°).</li><li>El producto escalar nulo delata la perpendicularidad.</li></ol><div class="callout note"><strong>Antes de calcular una distancia, pregunta:</strong> ¿distancia entre qué y qué? Punto-plano, punto-recta y rectas que se cruzan tienen fórmulas distintas.</div><div class="pager"><a class="prev" href="06-proyecto-1.html" rel="prev"><small>← Anterior</small>Proyecto 1: La habitación en 3D</a><a class="next" href="08-proyecto-2.html" rel="next"><small>Siguiente →</small>Proyecto 2: Trayectorias que se cruzan</a></div></article></main></div>
+<p class="crumb">S7 · 5 periodos · Ecuaciones paramétricas, posiciones relativas y distancias</p><p>Distancia de un punto P al plano ax + by + cz = d: |a·x₀ + b·y₀ + c·z₀ − d| ÷ √(a² + b² + c²). El ángulo entre planos es el ángulo entre sus normales (producto escalar). Dos rectas pueden cruzarse sin cortarse ni ser paralelas: rectas que se cruzan.</p><h3>Ejemplo resuelto 1: Distancia punto-plano</h3><ol><li>Distancia de P(1, 2, 3) al plano x + 2y + 2z = 5.</li><li>Numerador: |1 + 4 + 6 − 5| = 6.</li><li>Denominador: √(1 + 4 + 4) = 3.</li><li>Distancia = 6 ÷ 3 = 2 unidades.</li></ol><h3>Ejemplo resuelto 2: Ángulo entre planos</h3><ol><li>Ángulo entre x + y = 1 y x − y = 2 (planos verticales).</li><li>Normales: (1,1,0) y (1,−1,0). Producto escalar: 1 − 1 + 0 = 0.</li><li>Normales perpendiculares: planos perpendiculares (90°).</li><li>El producto escalar nulo delata la perpendicularidad.</li></ol><div class="callout note"><strong>Antes de calcular una distancia, pregunta:</strong> ¿distancia entre qué y qué? Punto-plano, punto-recta y rectas que se cruzan tienen fórmulas distintas.</div><!-- refuerzo:s7-rectas-planos-producto-mixto -->
+<h2>Refuerzo: producto mixto, distancias y ángulos en 3D</h2>
+<p>El <strong>producto mixto</strong> de u, v y w es [u, v, w] = u · (v × w), y se calcula como el determinante de la matriz con los tres vectores. Su valor absoluto es el <strong>volumen del paralelepípedo</strong> que generan; el tetraedro con esas aristas tiene volumen |[u, v, w]|/6. El signo solo indica la orientación. Y el criterio que más se usa: <strong>[u, v, w] = 0 si y solo si u, v y w son coplanares</strong> (el paralelepípedo se aplasta). Con puntos: A, B, C, D son coplanares si [AB, AC, AD] = 0.</p>
+<figure class="diagram"><img src="images/refuerzo-producto-mixto.svg" alt="Paralelepípedo generado por los vectores u, v y w, de volumen el valor absoluto del producto mixto"><figcaption>Volumen = |u · (v × w)|; si vale 0, los vectores son coplanares.</figcaption></figure>
+<h3>Ejemplo resuelto: volumen y coplanaridad</h3>
+<ol><li>u = (2, 0, 0), v = (0, 3, 0), w = (1, 1, 2). Primero v × w = (3×2 − 0×1, 0×1 − 0×2, 0×1 − 3×1) = (6, 0, −3).</li><li>Producto mixto: u · (v × w) = 2×6 + 0 + 0 = 12. El paralelepípedo tiene volumen 12 y el tetraedro, 12/6 = 2.</li><li>Si w fuera (1, 1, 0), el mixto valdría 0: los tres vectores estarían en el plano z = 0, coplanares.</li></ol>
+<p><strong>Distancias.</strong> Punto-plano: para P(x₀, y₀, z₀) y el plano ax + by + cz = d, d(P, plano) = |a·x₀ + b·y₀ + c·z₀ − d| / √(a² + b² + c²). Punto-recta: si la recta pasa por A con dirección u, d(P, recta) = |(P − A) × u| / |u| (el área del paralelogramo dividida por su base). Bonus con el mixto: la distancia entre dos rectas que se cruzan, de direcciones u y v y puntos A y B, es |[AB, u, v]| / |u × v|.</p>
+<h3>Ejemplos resueltos: dos distancias</h3>
+<ol><li>P(2, −1, 3) al plano 2x − y + 2z = 4: numerador |4 + 1 + 6 − 4| = 7 (ojo: −y con y = −1 suma), denominador √(4 + 1 + 4) = 3. Distancia = 7/3 ≈ 2,33.</li><li>P(3, 0, 0) a la recta por el origen con dirección u = (1, 2, 2): (P − A) × u = (3, 0, 0) × (1, 2, 2) = (0, −6, 6), de módulo √72 = 6√2.</li><li>Divide por |u| = 3: distancia = 2√2 ≈ 2,83. Olvidar esta división es el error típico.</li></ol>
+<p><strong>Ángulos</strong> (siempre el agudo, entre 0° y 90°). Entre planos: el de sus normales, cos φ = |n₁ · n₂| / (|n₁|·|n₂|). Entre recta y plano: es el complementario del ángulo entre la dirección u y la normal n, así que sin φ = |u · n| / (|u|·|n|). Si u · n = 0 la recta es paralela al plano (φ = 0°); si u es paralela a n, la recta es perpendicular al plano (φ = 90°).</p>
+<h3>Ejemplos resueltos: dos ángulos</h3>
+<ol><li>Recta de dirección u = (1, 0, 1) y plano de normal n = (0, 0, 1): sin φ = 1/√2, luego φ = 45°.</li><li>Planos de normales n₁ = (1, 0, 1) y n₂ = (0, 0, 1): cos φ = 1/(√2·1) = 1/√2, luego φ = 45°. Mismos vectores, distinta fórmula: no los mezcles.</li></ol>
+<h3>Comprueba lo aprendido</h3>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R1.</strong> El volumen del paralelepípedo de u = (2, 0, 0), v = (0, 3, 0), w = (1, 1, 2) es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">2</button><button type="button" class="quiz-opt" data-correct="true">12</button><button type="button" class="quiz-opt">−12</button><button type="button" class="quiz-opt">36</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> v × w = (6, 0, −3) y u · (v × w) = 12. El volumen es el valor absoluto; 2 sería el del tetraedro.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R2.</strong> Tres vectores u, v, w son coplanares si y solo si…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">u · v = 0</button><button type="button" class="quiz-opt">u × v = 0</button><button type="button" class="quiz-opt" data-correct="true">[u, v, w] = 0</button><button type="button" class="quiz-opt">u + v + w = 0</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El producto mixto nulo significa volumen cero: el paralelepípedo está aplastado en un plano.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R3.</strong> La distancia de P(2, −1, 3) al plano 2x − y + 2z = 4 es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">7</button><button type="button" class="quiz-opt">5/3</button><button type="button" class="quiz-opt" data-correct="true">7/3</button><button type="button" class="quiz-opt">1</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> |4 + 1 + 6 − 4| / √(4 + 1 + 4) = 7/3. El 5/3 sale de equivocarse con el signo de −y.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R4.</strong> La distancia de P(3, 0, 0) a la recta por el origen con dirección (1, 2, 2) es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">6√2</button><button type="button" class="quiz-opt">√2</button><button type="button" class="quiz-opt">3</button><button type="button" class="quiz-opt" data-correct="true">2√2</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> |(3, 0, 0) × (1, 2, 2)| / |(1, 2, 2)| = 6√2 / 3 = 2√2.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R5.</strong> El ángulo entre una recta de dirección u = (0, 3, 4) y un plano de normal n = (0, 0, 1) cumple sin φ = 4/5, así que φ ≈ …</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">36,9°</button><button type="button" class="quiz-opt" data-correct="true">53,1°</button><button type="button" class="quiz-opt">90°</button><button type="button" class="quiz-opt">0°</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> φ = arcsin(0,8) ≈ 53,1°. El 36,9° es el ángulo con la normal, el complementario.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>R6.</strong> El ángulo entre dos planos de normales n₁ = (1, 1, 0) y n₂ = (1, 0, 1) es…</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">45°</button><button type="button" class="quiz-opt">30°</button><button type="button" class="quiz-opt">90°</button><button type="button" class="quiz-opt" data-correct="true">60°</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> cos φ = |n₁ · n₂| / (|n₁|·|n₂|) = 1/(√2·√2) = 1/2, luego φ = 60°.</div>
+</div>
+<!-- /refuerzo:s7-rectas-planos-producto-mixto -->
+<div class="pager"><a class="prev" href="06-proyecto-1.html" rel="prev"><small>← Anterior</small>Proyecto 1: La habitación en 3D</a><a class="next" href="08-proyecto-2.html" rel="next"><small>Siguiente →</small>Proyecto 2: Trayectorias que se cruzan</a></div></article></main></div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>
