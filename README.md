@@ -18,7 +18,7 @@ sugeridas, ampliación e historia en S1–S5, y los temas opcionales de Matemát
 profundas S7 resumidos en los temas cercanos; cónicas y series ya son temas
 completos). Una verificación final independiente de los seis syllabus añadió
 50 secciones más (refuerzos y Extras) con los últimos huecos parciales y
-actividades sugeridas que faltaban. S7 está orientado
+actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.275 ejercicios tipo test y 1.092 archivos SVG. S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
@@ -28,7 +28,9 @@ de la lista oficial de la EEB3 (sección española, serie Operación Mundo:
 6.º de Primaria, 1.º, 2.º y 3.º de ESO, 4.º de ESO Académicas y
 1.º y 2.º de Bachillerato; las opciones sin libro en la lista —S4/S5 de
 4 periodos y S6/S7 de 3 periodos— remiten orientativamente al libro del
-curso equivalente) dentro del tema, en su página «Empieza aquí», nunca en
+curso equivalente; Matemáticas profundas de S6 y S7 tampoco tienen libro
+en la lista y remiten orientativamente al del curso equivalente) dentro
+del tema, en su página «Empieza aquí», nunca en
 los index de año; la correspondencia es aproximada y los temas sin
 equivalente en ese curso lo indican.
 
@@ -145,7 +147,7 @@ equivalente en ese curso lo indican.
 | S7 · 3 periodos | [Exponenciales y logaritmos](s7/3-periodos/exponenciales-logaritmos/) | 10 | ecuaciones y crecimiento |
 | S7 · 3 periodos | [Derivadas y optimización](s7/3-periodos/derivadas-optimizacion/) | 10 | máximos, mínimos y problemas |
 | S7 · 3 periodos | [Integrales y áreas](s7/3-periodos/integrales-areas/) | 10 | primitivas y área bajo la curva |
-| S7 · 3 periodos | [Probabilidad y normal](s7/3-periodos/probabilidad-normal/) | 10 | binomial, normal e intervalos |
+| S7 · 3 periodos | [Probabilidad y distribución normal](s7/3-periodos/probabilidad-normal/) | 10 | binomial, normal e intervalos |
 | S7 · 3 periodos | [Estadística e inferencia](s7/3-periodos/estadistica-inferencia/) | 10 | estimación e intervalos de confianza idea |
 | S7 · 3 periodos | [Modelización matemática](s7/3-periodos/modelizacion/) | 10 | proyecto final tipo Bachillerato |
 | S7 · 3 periodos | [Estadística bidimensional](s7/3-periodos/estadistica-bidimensional/) | 11 | Pearson, regresión por mínimos cuadrados y linealización |
