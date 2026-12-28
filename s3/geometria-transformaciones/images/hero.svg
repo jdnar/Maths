@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Cubo, cilindro y cono de colores con una flecha de giro">
+<title>Un cubo, un cilindro y un cono: sólidos para medir superficie y volumen</title>
+<rect x="0" y="0" width="640" height="400" fill="#fbfcfe"/>
+<text x="320" y="58" font-family="Verdana, Arial, sans-serif" font-size="34" font-weight="bold" fill="#1f2a44" text-anchor="middle">Transformar y medir sólidos</text>
+<polygon points="70,170 115,125 245,125 200,170" fill="#7fb2dd"/>
+<polygon points="200,170 245,125 245,255 200,300" fill="#1f4e79"/>
+<rect x="70" y="170" width="130" height="130" fill="#2e75b6"/>
+<path d="M 273 150 L 273 310 A 62 20 0 0 0 397 310 L 397 150 Z" fill="#e67e22"/>
+<ellipse cx="335" cy="150" rx="62" ry="20" fill="#f5b97f"/>
+<polygon points="520,130 450,310 590,310" fill="#2f855a"/>
+<ellipse cx="520" cy="310" rx="70" ry="20" fill="#8fd0ae"/>
+<path d="M 95 130 A 55 55 0 0 1 185 105" fill="none" stroke="#7c3aed" stroke-width="7" stroke-linecap="round"/>
+<polygon points="185,88 205,112 172,118" fill="#7c3aed"/>
+<text x="140" y="365" font-family="Verdana, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2a44" text-anchor="middle">prisma</text>
+<text x="335" y="365" font-family="Verdana, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2a44" text-anchor="middle">cilindro</text>
+<text x="520" y="365" font-family="Verdana, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1f2a44" text-anchor="middle">cono</text>
+</svg>

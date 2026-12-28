@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 2: La lata perfecta — Geometría y volúmenes · Maths</title>
+<meta name="description" content="Maths S3 — Geometría y volúmenes: Proyecto 2: La lata perfecta">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S3</a><p class="course-name">Geometría y volúmenes</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-angulos-y-paralelas.html"><span>1. Ángulos, paralelas y triángulos</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: ángulos</span></a></li><li class="k-theory"><a href="03-transformaciones.html"><span>2. Traslaciones, simetrías, giros y homotecias</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: transformaciones y ángulos</span></a></li><li class="k-theory"><a href="05-superficie-y-volumen.html"><span>3. Superficie y volumen de sólidos</span></a></li><li class="k-project"><a href="06-proyecto-1-la-caja.html"><span class="badge">Proyecto</span><span>Proyecto 1: La caja a medida</span></a></li><li class="k-theory"><a href="07-despejar-y-optimizar.html"><span>4. Despejar longitudes y optimizar</span></a></li><li class="k-project"><a href="08-proyecto-2-la-lata.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 2: La lata perfecta</span></a></li><li class="k-project"><a href="10-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Mosaico y maqueta a escala</span></a></li><li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article>
+<h1>Proyecto 2: La lata perfecta</h1>
+<p class="crumb">S3 · Geometría y volúmenes</p>
+<p>Una fábrica quiere envasar 785 cm³ de zumo gastando el menor metal posible. Tu trabajo: probar varias latas cilíndricas con ese volumen y recomendar la mejor, con números que lo demuestren.</p>
+<figure class="diagram"><img src="images/prisma-cilindro.svg" alt="Cilindro de radio 5 y altura 10 centímetros junto a una caja"><figcaption>La lata de referencia: r = 5 cm, h = 10 cm, V = 785 cm³, S = 471 cm².</figcaption></figure>
+<h2>Pasos</h2>
+<ol><li>Elige un radio r para tu lata (prueba con 2,5 cm, 5 cm y 10 cm) y despeja la altura que da un volumen de 785 cm³: h = 785 ÷ (π r²), con π ≈ 3,14.</li>
+<li>Para cada radio, calcula la superficie total S = 2π r (r + h).</li>
+<li>Ordena tus resultados en una tabla: radio, altura, volumen (debe salir 785 cm³ en todas) y superficie.</li>
+<li>Identifica qué lata gasta menos metal y cuánto ahorra frente a la que gasta más, en cm² y en porcentaje.</li>
+<li>Prueba un radio más, cercano al ganador (por ejemplo 4 cm o 6 cm), y comprueba si mejora todavía el resultado.</li>
+<li>Escribe tu recomendación para la fábrica en tres o cuatro frases, mencionando también un inconveniente práctico de la lata ganadora (apilado, agarre, etiqueta…).</li></ol>
+<h2>Materiales</h2>
+<ul><li>Calculadora y cuaderno para la tabla.</li><li>Una lata real de la cocina para medir su radio y su altura y comparar con tu diseño.</li><li>Opcional: cartulina para construir el desarrollo de tu lata ganadora.</li></ul>
+<h2>Comprueba tu trabajo</h2>
+<p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> Una lata de radio 5 cm y altura 10 cm, ¿qué volumen contiene? (π ≈ 3,14)</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">471 cm³</button><button type="button" class="quiz-opt">157 cm³</button><button type="button" class="quiz-opt" data-correct="true">785 cm³</button><button type="button" class="quiz-opt">314 cm³</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> V = π r² h ≈ 3,14 × 25 × 10 = 785 cm³. El 471 es su superficie en cm², no su volumen.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Esa misma lata (r = 5 cm, h = 10 cm) tiene superficie 471 cm². Otra lata con el mismo volumen pero r = 10 cm y h = 2,5 cm tiene superficie 785 cm². ¿Qué conclusión es correcta?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">La lata ancha gasta menos metal</button><button type="button" class="quiz-opt">Ambas gastan lo mismo porque el volumen es el mismo</button><button type="button" class="quiz-opt" data-correct="true">La lata equilibrada gasta menos metal para el mismo volumen</button><button type="button" class="quiz-opt">La superficie no depende de la forma</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Mismo volumen (785 cm³) pero superficies distintas: 471 cm² frente a 785 cm². La forma equilibrada ahorra material.</div>
+</div>
+<div class="callout tip"><strong>Para entregar:</strong> la tabla completa de latas probadas, los cálculos de altura y superficie, y tu recomendación final razonada.</div>
+<div class="pager"><a class="prev" href="07-despejar-y-optimizar.html" rel="prev"><small>← Anterior</small>4. Despejar longitudes y optimizar</a><a class="next" href="10-proyecto-3.html" rel="next"><small>Siguiente →</small>Proyecto 3: Mosaico y maqueta a escala</a></div>
+</article></main></div>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
+</body>
+</html>

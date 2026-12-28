@@ -2,11 +2,13 @@
 
 Cursos de matemáticas en español para los años **S1 a S7**, con teoría paso a paso,
 ejemplos resueltos y ejercicios interactivos tipo test (4 opciones, con explicación
-al acertar) y dos proyectos por tema (tres en S1 y S2, con problemas difíciles
-de reto y más diagramas). Cada tema tiene 10 páginas (11 en S1 y S2) y diagramas SVG.
+al acertar) y dos proyectos por tema (tres en S1, S2 y los temas nuevos de S3, con
+problemas difíciles de reto y más diagramas). Cada tema tiene 10 páginas (11 en
+S1, S2 y los temas nuevos de S3) y diagramas SVG.
 En **S4 y S5** hay dos opciones, **4 periodos** (estándar) y **6 periodos** (avanzada),
 y en **S6 y S7** tres: **3 periodos**, **5 periodos** y **Matemáticas profundas**
-(Further Mathematics), con 6 temas cada una; en total, 78 temas. S7 está orientado
+(Further Mathematics), con 6 temas cada una; en total, 81 temas (S3 tiene 9,
+según el syllabus de Matemáticas S1–S3 de las Escuelas Europeas). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
@@ -31,9 +33,12 @@ en su página «Empieza aquí»; el número de unidad puede variar según la edi
 | S2 | [Triángulos y Pitágoras](s2/triangulos-pitagoras/) | 11 | teorema de Pitágoras y círculo |
 | S2 | [Porcentajes](s2/porcentajes/) | 11 | descuentos, IVA e interés simple |
 | S2 | [Probabilidad](s2/probabilidad/) | 11 | regla de Laplace y frecuencia relativa |
+| S3 | [Números y potencias](s3/numeros-potencias-raices/) | 11 | raíces, potencias de base negativa y notación científica |
+| S3 | [Álgebra e identidades](s3/algebra-identidades/) | 11 | despejar fórmulas, identidades notables y factorizar |
 | S3 | [Ecuaciones y sistemas](s3/ecuaciones-sistemas/) | 10 | sistemas 2×2 y problemas |
 | S3 | [Funciones lineales](s3/funciones-lineales/) | 10 | y = mx + n, pendiente y aplicaciones |
 | S3 | [Semejanza y Tales](s3/semejanza-tales/) | 10 | razón de semejanza y medidas indirectas |
+| S3 | [Geometría y volúmenes](s3/geometria-transformaciones/) | 11 | transformaciones, superficies y volúmenes |
 | S3 | [Trigonometría](s3/trigonometria/) | 10 | seno, coseno y tangente |
 | S3 | [Estadística](s3/estadistica/) | 10 | media, mediana, moda y diagramas |
 | S3 | [Probabilidad y combinatoria](s3/probabilidad-combinatoria/) | 10 | diagramas de árbol y conteo |
@@ -105,7 +110,7 @@ index.html      portada con tarjetas por año
 .nojekyll       sirve los archivos tal cual en GitHub Pages
 assets/         style.css, app.js (modo oscuro) y quiz.js (ejercicios tipo test)
 s1/ s2/         index de año + 6 temas (11 páginas cada uno) + images/ (iconos)
-s3/             index de año + 6 temas (10 páginas cada uno) + images/ (iconos)
+s3/             index de año + 9 temas (10 páginas; 11 en los 3 nuevos) + images/ (iconos)
 s4/ s5/         selector de opción (4 o 6 periodos) + 4-periodos/ y 6-periodos/
 s6/ s7/         selector de opción (3 o 5 periodos o Matemáticas profundas)
                 + 3-periodos/, 5-periodos/ y matematicas-profundas/
@@ -114,7 +119,8 @@ s6/ s7/         selector de opción (3 o 5 periodos o Matemáticas profundas)
 
 Cada tema vive en `s<n>/<tema>/` (en S4–S7, `s<n>/<opción>/<tema>/`) con
 `index.html` (Empieza aquí), teoría, ejercicios y más ejercicios (test interactivo
-de 4 opciones), dos proyectos (tres en S1 y S2), resumen e `images/` (hero y diagramas SVG).
+de 4 opciones), dos proyectos (tres en S1, S2 y los temas nuevos de S3), resumen
+e `images/` (hero y diagramas SVG).
 Los index muestran cada tema solo con imagen y nombre.
 
 ## Cómo verlo

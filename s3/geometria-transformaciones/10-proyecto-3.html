@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto 3: Mosaico y maqueta a escala — Geometría y volúmenes · Maths</title>
+<meta name="description" content="Maths S3 — Geometría y volúmenes: Proyecto 3: Mosaico y maqueta a escala">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><button id="menubtn" class="iconbtn" type="button" aria-label="Abrir menú">☰ Menú</button><a class="brand" href="../../index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar a modo oscuro">☾ Oscuro</button></header>
+<div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S3</a><p class="course-name">Geometría y volúmenes</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-angulos-y-paralelas.html"><span>1. Ángulos, paralelas y triángulos</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: ángulos</span></a></li><li class="k-theory"><a href="03-transformaciones.html"><span>2. Traslaciones, simetrías, giros y homotecias</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: transformaciones y ángulos</span></a></li><li class="k-theory"><a href="05-superficie-y-volumen.html"><span>3. Superficie y volumen de sólidos</span></a></li><li class="k-project"><a href="06-proyecto-1-la-caja.html"><span class="badge">Proyecto</span><span>Proyecto 1: La caja a medida</span></a></li><li class="k-theory"><a href="07-despejar-y-optimizar.html"><span>4. Despejar longitudes y optimizar</span></a></li><li class="k-project"><a href="08-proyecto-2-la-lata.html"><span class="badge">Proyecto</span><span>Proyecto 2: La lata perfecta</span></a></li><li class="k-project"><a href="10-proyecto-3.html" class="active" aria-current="page"><span class="badge">Proyecto</span><span>Proyecto 3: Mosaico y maqueta a escala</span></a></li><li class="k-summary"><a href="09-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article>
+<h1>Proyecto 3: Mosaico y maqueta a escala</h1>
+<p class="crumb">S3 · Geometría y volúmenes</p>
+<p>Los mosaicos de los suelos y azulejos se construyen repitiendo un motivo con traslaciones, simetrías y giros. En este proyecto diseñarás tu propio mosaico y después lo ampliarás a escala para hacer una maqueta, usando una homotecia.</p>
+<figure class="diagram"><img src="images/transformaciones.svg" alt="Un triángulo trasladado, reflejado en un eje de simetría y girado 90 grados"><figcaption>Las tres transformaciones de tu mosaico: traslación, simetría y giro conservan el motivo.</figcaption></figure>
+<h2>Pasos</h2>
+<ol><li>Dibuja en papel cuadriculado un motivo sencillo dentro de un cuadrado, por ejemplo un triángulo o una flecha que toque los bordes.</li>
+<li>Repite el motivo trasladándolo en horizontal y en vertical hasta cubrir una zona de al menos 4 × 4 cuadrados. Anota el vector de traslación que has usado.</li>
+<li>Crea una segunda versión del mosaico usando simetrías: refleja el motivo en los bordes de su cuadrado, como en un espejo, y repite.</li>
+<li>Crea una tercera versión con giros: gira el motivo 90° alrededor de una esquina, cuatro veces, hasta completar la vuelta de 360°.</li>
+<li>Elige tu versión favorita y amplíala con una homotecia de factor k = 4 sobre cartulina grande: cada longitud se multiplica por 4. Comprueba con la regla dos medidas antes y después.</li>
+<li>Calcula cuánto se ha multiplicado el área de un cuadrado del diseño (pista: no es por 4) y cuánta cartulina necesitas en total.</li>
+<li>Colorea la maqueta y escribe qué transformación has usado en cada parte y qué se ha conservado (tamaño del motivo, ángulos, orientación…).</li></ol>
+<h2>Materiales</h2>
+<ul><li>Papel cuadriculado, regla, lápiz y goma.</li><li>Cartulina grande y colores.</li><li>Tijeras si quieres recortar el motivo y usarlo como plantilla.</li></ul>
+<h2>Comprueba tu trabajo</h2>
+<p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>1.</strong> En tu mosaico, un motivo se repite girándolo 90° cada vez alrededor de un punto. ¿Cuántos motivos completan la vuelta entera?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">2</button><button type="button" class="quiz-opt">3</button><button type="button" class="quiz-opt" data-correct="true">4</button><button type="button" class="quiz-opt">6</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 360° ÷ 90° = 4 motivos para completar la vuelta.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>2.</strong> Amplías tu diseño con una homotecia de factor k = 4. Un cuadrado del diseño original tiene área 3 cm². ¿Qué área tendrá en la maqueta?</p>
+<div class="quiz-options"><button type="button" class="quiz-opt">12 cm²</button><button type="button" class="quiz-opt" data-correct="true">48 cm²</button><button type="button" class="quiz-opt">7 cm²</button><button type="button" class="quiz-opt">192 cm²</button></div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El área se multiplica por k² = 16: 3 × 16 = 48 cm². Multiplicar por 4 daría 12, que es el error típico.</div>
+</div>
+<div class="callout tip"><strong>Para entregar:</strong> las tres versiones del mosaico en papel cuadriculado, la maqueta ampliada con k = 4 y la explicación de las transformaciones usadas.</div>
+<div class="pager"><a class="prev" href="08-proyecto-2-la-lata.html" rel="prev"><small>← Anterior</small>Proyecto 2: La lata perfecta</a><a class="next" href="09-resumen.html" rel="next"><small>Siguiente →</small>Resumen</a></div>
+</article></main></div>
+<script src="../../assets/app.js"></script><script src="../../assets/quiz.js"></script>
+</body>
+</html>

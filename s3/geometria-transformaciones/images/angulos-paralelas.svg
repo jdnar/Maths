@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Dos paralelas y una transversal: ángulos correspondientes y alternos de 125 grados">
+<title>Dos rectas paralelas cortadas por una transversal con ángulos de 125 y 55 grados</title>
+<rect x="0" y="0" width="640" height="400" fill="#fbfcfe"/>
+<text x="320" y="52" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#1f2a44" text-anchor="middle">Paralelas cortadas por una transversal</text>
+<line x1="70" y1="150" x2="570" y2="150" stroke="#1f2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="70" y1="300" x2="570" y2="300" stroke="#1f2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="220" y1="90" x2="409" y2="360" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>
+<line x1="120" y1="138" x2="145" y2="162" stroke="#2e75b6" stroke-width="6" stroke-linecap="round"/>
+<line x1="120" y1="288" x2="145" y2="312" stroke="#2e75b6" stroke-width="6" stroke-linecap="round"/>
+<text x="500" y="140" font-family="Verdana, Arial, sans-serif" font-size="24" font-weight="bold" fill="#2e75b6" text-anchor="middle">paralelas</text>
+<text x="335" y="138" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#c0392b" text-anchor="middle">125°</text>
+<text x="440" y="288" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#c0392b" text-anchor="middle">125°</text>
+<text x="290" y="288" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#2f855a" text-anchor="middle">55°</text>
+<text x="215" y="205" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#7c3aed" text-anchor="middle">125°</text>
+<text x="320" y="392" font-family="Verdana, Arial, sans-serif" font-size="23" font-weight="bold" fill="#1f2a44" text-anchor="middle">correspondientes y alternos: iguales · adyacentes: suman 180°</text>
+</svg>
