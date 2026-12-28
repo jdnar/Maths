@@ -28,10 +28,10 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>2.</strong> ¿Cuál es el desarrollo correcto de (a + b)²?</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt">a² + b²</button>
+<button type="button" class="quiz-opt" data-correct="true">a² + 2ab + b²</button>
 <button type="button" class="quiz-opt">a² + ab + b²</button>
 <button type="button" class="quiz-opt">2a + 2b</button>
-<button type="button" class="quiz-opt" data-correct="true">a² + 2ab + b²</button>
+<button type="button" class="quiz-opt">a² + b²</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
 <div class="quiz-explain" hidden><strong>Explicación:</strong> El modelo de área tiene dos rectángulos ab: (a + b)² = a² + 2ab + b².</div>
@@ -61,10 +61,10 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>5.</strong> Calcula 103² usando (100 + 3)².</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt" data-correct="true">10 609</button>
+<button type="button" class="quiz-opt">11 209</button>
 <button type="button" class="quiz-opt">10 009</button>
 <button type="button" class="quiz-opt">10 690</button>
-<button type="button" class="quiz-opt">11 209</button>
+<button type="button" class="quiz-opt" data-correct="true">10 609</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
 <div class="quiz-explain" hidden><strong>Explicación:</strong> 100² + 2·100·3 + 3² = 10 000 + 600 + 9 = 10 609. Olvidar el término central da 10 009.</div>
@@ -106,8 +106,8 @@
 <p class="quiz-q"><strong>9.</strong> Factoriza x² − 25.</p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">(x − 5)²</button>
-<button type="button" class="quiz-opt" data-correct="true">(x + 5)(x − 5)</button>
 <button type="button" class="quiz-opt">(x + 25)(x − 1)</button>
+<button type="button" class="quiz-opt" data-correct="true">(x + 5)(x − 5)</button>
 <button type="button" class="quiz-opt">x(x − 25)</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
@@ -118,8 +118,8 @@
 <div class="quiz-options">
 <button type="button" class="quiz-opt">x + 2</button>
 <button type="button" class="quiz-opt">3x + 10</button>
-<button type="button" class="quiz-opt" data-correct="true">x + 10</button>
 <button type="button" class="quiz-opt">x + 6</button>
+<button type="button" class="quiz-opt" data-correct="true">x + 10</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
 <div class="quiz-explain" hidden><strong>Explicación:</strong> 2x + 6 − x + 4 = x + 10. Ojo: el menos delante del paréntesis cambia el signo del −4.</div>
@@ -140,8 +140,8 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>12.</strong> Un rectángulo tiene lados (x + 7) cm y (x − 7) cm, y su área es 51 cm². El lado mayor mide…</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt">10 cm</button>
 <button type="button" class="quiz-opt" data-correct="true">17 cm</button>
+<button type="button" class="quiz-opt">10 cm</button>
 <button type="button" class="quiz-opt">13 cm</button>
 <button type="button" class="quiz-opt">24 cm</button>
 </div>
@@ -151,10 +151,10 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>13.</strong> Un coche va de A a B (240 km) a 60 km/h y vuelve a 40 km/h. El coche es rojo y consume 6 litros cada 100 km. Su velocidad media en todo el viaje es…</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt">50 km/h</button>
+<button type="button" class="quiz-opt" data-correct="true">48 km/h</button>
 <button type="button" class="quiz-opt">100 km/h</button>
 <button type="button" class="quiz-opt">45 km/h</button>
-<button type="button" class="quiz-opt" data-correct="true">48 km/h</button>
+<button type="button" class="quiz-opt">50 km/h</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
 <div class="quiz-explain" hidden><strong>Explicación:</strong> El color y el consumo sobran. Ida: 240/60 = 4 h. Vuelta: 240/40 = 6 h. Total: 480 km en 10 h, media 48 km/h. La media de 60 y 40 (50) es la trampa: pasa más tiempo yendo despacio.</div>
@@ -163,8 +163,8 @@
 <p class="quiz-q"><strong>14.</strong> Un depósito se llena con un caudal de 8 litros por minuto en 30 minutos. El agua está a 15 °C. ¿Cuánto tardará con un caudal de 12 litros por minuto?</p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">45 minutos</button>
-<button type="button" class="quiz-opt">24 minutos</button>
 <button type="button" class="quiz-opt" data-correct="true">20 minutos</button>
+<button type="button" class="quiz-opt">24 minutos</button>
 <button type="button" class="quiz-opt">18 minutos</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
@@ -173,10 +173,10 @@
 <div class="quiz" data-quiz>
 <p class="quiz-q"><strong>15.</strong> Sin calculadora: ¿cuánto vale 2026² − 2025²?</p>
 <div class="quiz-options">
-<button type="button" class="quiz-opt" data-correct="true">4051</button>
+<button type="button" class="quiz-opt">8100</button>
 <button type="button" class="quiz-opt">1</button>
 <button type="button" class="quiz-opt">2025</button>
-<button type="button" class="quiz-opt">8100</button>
+<button type="button" class="quiz-opt" data-correct="true">4051</button>
 </div>
 <p class="quiz-feedback" aria-live="polite"></p>
 <div class="quiz-explain" hidden><strong>Explicación:</strong> Diferencia de cuadrados: (2026 + 2025)(2026 − 2025) = 4051 · 1 = 4051.</div>
