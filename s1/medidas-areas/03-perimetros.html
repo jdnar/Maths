@@ -27,8 +27,71 @@
 <div class="callout important"><strong>Ojo:</strong> el perímetro es una longitud: se escribe en cm o m, nunca en cm². Los cm² son para el área, que es otra cosa.</div>
 
 <figure class="diagram"><img src="images/perimetro-o-area.svg" alt="Comparación entre el borde de un rectángulo para el perímetro y su interior para el área"><figcaption>Perímetro es el borde; área es la superficie de dentro.</figcaption></figure>
+<!-- verificacion:perimetro-compuesta -->
+<h2>Refuerzo: el perímetro de una figura compuesta</h2>
+<p>El área de una figura en L se calcula por trozos, pero su <strong>perímetro</strong> no es la suma de los perímetros de los trozos (contarías dos veces los lados interiores). Hay que recorrer el borde completo, deduciendo los lados que no vienen dados.</p>
+<h3>Ejemplo resuelto: la L de 6 cm de ancho y 4 cm de alto</h3>
+<ol><li>La L se forma con un rectángulo inferior de 6 × 2 y otro superior izquierdo de 3 × 2 (área total 18 cm², ya conocida).</li><li>Recorre el borde: abajo 6, derecha 2, entrante horizontal 3 (= 6 − 3), subida 2, arriba 3, izquierda 4.</li><li>Perímetro: 6 + 2 + 3 + 2 + 3 + 4 = <strong>20 cm</strong>.</li><li>Sorpresa: es el mismo que el del rectángulo envolvente 6 × 4: 2 × (6 + 4) = 20 cm. El entrante «empuja» el borde pero no lo alarga.</li></ol>
+<figure class="diagram"><img src="images/verificacion-perimetro-l.svg" alt="Cajas con el perímetro de una figura en L deduciendo los lados que faltan"><figcaption>El perímetro compuesto se halla recorriendo el contorno y deduciendo lados por resta.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> El perímetro de la L del ejemplo es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">18 cm</button>
+<button type="button" class="quiz-opt" data-correct="true">20 cm</button>
+<button type="button" class="quiz-opt">24 cm</button>
+<button type="button" class="quiz-opt">10 cm</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 6 + 2 + 3 + 2 + 3 + 4 = 20 cm.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> ¿Por qué no se suman los perímetros de los dos rectángulos de la L?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Porque son distintos</button>
+<button type="button" class="quiz-opt" data-correct="true">Porque los lados interiores se contarían dos veces</button>
+<button type="button" class="quiz-opt">Porque el área es 18</button>
+<button type="button" class="quiz-opt">Sí se puede</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El lado compartido no forma parte del borde exterior.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> Una L dentro de un envolvente de 8 × 5 cm (entrante en una esquina) tiene perímetro…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">26 cm</button>
+<button type="button" class="quiz-opt">40 cm</button>
+<button type="button" class="quiz-opt">13 cm</button>
+<button type="button" class="quiz-opt">Depende del entrante</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Igual que el envolvente: 2 × (8 + 5) = 26 cm.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> En la L, el lado entrante horizontal mide 3 cm porque…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Es la mitad de 6</button>
+<button type="button" class="quiz-opt" data-correct="true">6 − 3 = 3, lo que falta del ancho</button>
+<button type="button" class="quiz-opt">Vale como el alto</button>
+<button type="button" class="quiz-opt">Se mide con transportador</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Los lados que faltan se deducen restando de la medida total.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> Área 18 cm² y perímetro 20 cm de la misma L: ¿qué unidad va con cada uno?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Área en cm, perímetro en cm²</button>
+<button type="button" class="quiz-opt" data-correct="true">Área en cm², perímetro en cm</button>
+<button type="button" class="quiz-opt">Ambos en cm</button>
+<button type="button" class="quiz-opt">Ambos en cm²</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El área cubre superficie (cm²); el perímetro es una longitud (cm).</div>
+</div>
+<!-- /verificacion:perimetro-compuesta -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios: unidades y conversiones</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios: perímetros</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

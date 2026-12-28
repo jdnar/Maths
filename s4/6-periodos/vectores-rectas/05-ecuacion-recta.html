@@ -49,10 +49,73 @@
 
 <div class="callout note"><strong>Pendiente y director:</strong> si el director es (d₁, d₂) con d₁ ≠ 0, la pendiente es m = d₂ ÷ d₁. Una recta vertical tiene director (0, 1) y ecuación x = constante: no tiene pendiente.</div>
 
+<!-- verificacion:s4-6p-cortes-colineales -->
+<h2>Refuerzo: cortes con rectas horizontales y verticales; puntos colineales</h2>
+<p>Además de los cortes con los ejes, una recta corta a cualquier <strong>recta horizontal</strong> y = c y a cualquier <strong>vertical</strong> x = c: se sustituye el valor conocido en la ecuación y se despeja el otro. En 2x + y = 6, el corte con y = 2 es x = 2, el punto (2, 2); el corte con x = 1 es y = 4, el punto (1, 4).</p><p>Y todos los puntos cuyas coordenadas cumplen ax + by + c = 0 son <strong>colineales</strong>: están sobre la misma recta. Arrastrando un punto con software dinámico se ve que solo «vale» cuando está sobre la recta; fuera de ella, la igualdad se rompe.</p>
+<figure class="diagram"><img src="images/verificacion-s4-6p-cortes-colineales.svg" alt="Tarjetas con la recta 2x más y igual a 6 y sus cortes con una recta horizontal y una vertical"><figcaption>Sustituir el valor conocido da el corte; cumplir la ecuación es estar en la recta.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Corte con y = 2: 2x + 2 = 6 → x = 2. Punto (2, 2), que cumple 4 + 2 = 6 ✓</li><li>Corte con x = 1: 2 + y = 6 → y = 4. Punto (1, 4).</li><li>Colinealidad: (0, 6), (1, 4), (2, 2) y (3, 0) cumplen la ecuación; están alineados. (2, 3) no: 4 + 3 = 7 ≠ 6.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V1.</strong> La recta x + y = 5 corta a y = 1 en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">(4, 1)</button>
+<button type="button" class="quiz-opt">(1, 4)</button>
+<button type="button" class="quiz-opt">(5, 1)</button>
+<button type="button" class="quiz-opt">(0, 5)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> x = 5 − 1 = 4.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V2.</strong> La recta x + y = 5 corta a x = 2 en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">(2, 3)</button>
+<button type="button" class="quiz-opt">(3, 2)</button>
+<button type="button" class="quiz-opt">(2, 5)</button>
+<button type="button" class="quiz-opt">(0, 3)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y = 5 − 2 = 3.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V3.</strong> ¿Qué punto está en la recta 2x + y = 6?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">(2, 3)</button>
+<button type="button" class="quiz-opt" data-correct="true">(3, 0)</button>
+<button type="button" class="quiz-opt">(1, 5)</button>
+<button type="button" class="quiz-opt">(0, 5)</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 2·3 + 0 = 6; los demás no cumplen la igualdad.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V4.</strong> Los puntos que cumplen ax + by + c = 0 son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">un círculo</button>
+<button type="button" class="quiz-opt" data-correct="true">colineales: forman la recta</button>
+<button type="button" class="quiz-opt">una parábola</button>
+<button type="button" class="quiz-opt">solo dos</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La ecuación describe exactamente los puntos de la recta.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V5.</strong> Una recta vertical x = 3 corta a y = 2x + 1 en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">(3, 7)</button>
+<button type="button" class="quiz-opt">(7, 3)</button>
+<button type="button" class="quiz-opt">(3, 1)</button>
+<button type="button" class="quiz-opt">no se cortan</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y = 2·3 + 1 = 7.</div>
+</div>
+<!-- /verificacion:s4-6p-cortes-colineales -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios</a><a class="next" href="06-proyecto-1-navegacion.html" rel="next"><small>Siguiente →</small>Proyecto 1: navegación con vectores</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

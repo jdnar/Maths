@@ -16,7 +16,9 @@ en la re-auditoría). Las partes opcionales de los syllabus están incluidas com
 secciones «Extra (opcional)» dentro de los temas afines (72 secciones: actividades
 sugeridas, ampliación e historia en S1–S5, y los temas opcionales de Matemáticas
 profundas S7 resumidos en los temas cercanos; cónicas y series ya son temas
-completos). S7 está orientado
+completos). Una verificación final independiente de los seis syllabus añadió
+50 secciones más (refuerzos y Extras) con los últimos huecos parciales y
+actividades sugeridas que faltaban. S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/

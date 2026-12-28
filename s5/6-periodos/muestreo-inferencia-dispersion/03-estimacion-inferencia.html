@@ -7,5 +7,68 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S5 · 6 periodos</a><p class="course-name">Muestreo, inferencia y dispersión</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-muestreo-sesgos.html"><span>1. Muestreo y sesgos</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span class="badge">Práctica</span><span>Ejercicios</span></a></li><li class="k-theory"><a href="03-estimacion-inferencia.html" class="active" aria-current="page"><span>2. Estimación e inferencia sencilla</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span class="badge">Práctica</span><span>Más ejercicios</span></a></li><li class="k-theory"><a href="05-varianza-desviacion-tipica.html"><span>3. Varianza y desviación típica</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: Diseñar una encuesta sin sesgos</span></a></li><li class="k-theory"><a href="07-dispersion-correlacion.html"><span>4. Comparar dispersiones y correlación</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: Dos clases, misma media</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Correlación en datos reales</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside>
 <main class="content"><article><p class="crumb">S5 · 6 periodos · Muestreo, inferencia y dispersión</p><h1>2. Estimación e inferencia sencilla</h1>
 <p><strong>Inferir</strong> es estimar un valor de la población desde la muestra, aceptando incertidumbre. La proporción muestral estima la poblacional con un <strong>margen de error</strong> aproximado de 1/√n (para proporciones cercanas al 50 %): con n = 400, unos ±5 puntos; con n = 100, ±10. Cuadruplicar la muestra solo divide el margen entre dos.</p><figure class="diagram"><img src="images/margen.svg" alt="Margen de error según el tamaño de la muestra"><figcaption>El margen baja como 1/√n: mejorar la precisión sale cada vez más caro.</figcaption></figure><h3>Ejemplo resuelto: encuesta electoral escolar</h3><ol><li>En una muestra aleatoria de 400 alumnos, el 55 % apoya una propuesta.</li><li>Margen ≈ 1/√400 = 0,05: el apoyo real está plausiblemente entre el 50 % y el 60 %.</li><li>Conclusión honesta: «hay mayoría probable, pero no segura», porque el intervalo toca el 50 %.</li></ol><h3>Ejemplo resuelto: estimar un total</h3><ol><li>De 200 piezas muestreadas, 30 son defectuosas: proporción estimada 15 %.</li><li>En una producción de 5000 piezas se estiman unas 0,15·5000 = 750 defectuosas.</li></ol><div class="callout tip"><strong>Lee las encuestas así:</strong> busca el tamaño de muestra y el margen. Un «52 % frente a 48 %» con n = 400 es, en realidad, un empate técnico.</div>
+<!-- verificacion:s5-6p-simular-muestreo -->
+<h2>Refuerzo: simular el muestreo y medir la variación muestral</h2>
+<p>La <strong>variación muestral</strong> se estudia simulando: con una población de proporción conocida p, se extraen muchas muestras aleatorias de tamaño n con una herramienta digital y se observa la dispersión de las proporciones muestrales. Se centran en p y su desviación típica es aproximadamente <strong>√(p(1−p)/n)</strong>: con p = 0,5 y n = 100 vale 0,05; con n = 400, la mitad, 0,025.</p><p>De ahí sale el margen de error de las encuestas y la regla de que cuadruplicar la muestra solo divide el margen entre dos. Simularlo una vez vale más que memorizar la fórmula: se ve la distribución de estimaciones posibles.</p>
+<figure class="diagram"><img src="images/verificacion-s5-6p-simular-muestreo.svg" alt="Tarjetas con la desviación típica de la proporción muestral para muestras de 100 y de 400 y la regla de cuadruplicar la muestra"><figcaption>La simulación muestra la distribución de estimaciones y por qué el margen baja como 1/√n.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>p = 0,5, n = 100: σ = √(0,25/100) = 0,05. Las proporciones muestrales caen típicamente entre 0,40 y 0,60.</li><li>n = 400: σ = √(0,25/400) = 0,025. Cuadruplicar n divide σ entre 2.</li><li>Por eso una encuesta de 400 tiene margen de unos 5 puntos (2σ) y una de 1600, de unos 2,5.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V1.</strong> Con p = 0,5 y n = 100, la desviación típica de la proporción muestral es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0,5</button>
+<button type="button" class="quiz-opt" data-correct="true">0,05</button>
+<button type="button" class="quiz-opt">0,005</button>
+<button type="button" class="quiz-opt">5</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> √(0,25/100) = 0,05.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V2.</strong> Para dividir el margen entre 2 hay que…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">duplicar la muestra</button>
+<button type="button" class="quiz-opt" data-correct="true">cuadruplicar la muestra</button>
+<button type="button" class="quiz-opt">sumar 100 a la muestra</button>
+<button type="button" class="quiz-opt">cambiar la población</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El margen baja como 1/√n.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V3.</strong> En la simulación, las proporciones muestrales se centran en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0</button>
+<button type="button" class="quiz-opt" data-correct="true">p, la proporción de la población</button>
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt">el máximo observado</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Sin sesgo, el centro es el valor verdadero.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V4.</strong> Una encuesta con n = 400 y margen de 5 puntos da 52 % frente a 48 %; la conclusión es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">gana el 52 % seguro</button>
+<button type="button" class="quiz-opt" data-correct="true">empate técnico: el intervalo cubre el 50 %</button>
+<button type="button" class="quiz-opt">gana el 48 %</button>
+<button type="button" class="quiz-opt">la encuesta es inútil</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 52 ± 5 llega hasta 47: no se puede asegurar la mayoría.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V5.</strong> Simular el muestreo antes de encuestar permite…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">conocer el resultado exacto</button>
+<button type="button" class="quiz-opt" data-correct="true">anticipar la variación y elegir n según la precisión buscada</button>
+<button type="button" class="quiz-opt">eliminar el sesgo</button>
+<button type="button" class="quiz-opt">sustituir a la población</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Se ve qué dispersión cabe esperar con cada tamaño.</div>
+</div>
+<!-- /verificacion:s5-6p-simular-muestreo -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

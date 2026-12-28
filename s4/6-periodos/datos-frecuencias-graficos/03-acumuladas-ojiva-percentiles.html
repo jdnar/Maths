@@ -49,10 +49,73 @@
 <li>El percentil 75 deja 15 datos por debajo: está en la clase 20-30.</li></ol></div>
 <p>La ojiva se dibuja con puntos en los extremos superiores de clase (10, 4), (20, 13), (30, 20), partiendo de (0, 0), y uniendo con segmentos: dentro de cada clase se supone que los datos se reparten uniformemente.</p>
 <div class="callout tip"><strong>Comprobación:</strong> la última acumulada es el total de datos y la ojiva nunca baja.</div>
+<!-- verificacion:s4-6p-tipos-frecuencia -->
+<h2>Refuerzo: tipos de frecuencia y comparación entre conjuntos</h2>
+<p>En una tabla de frecuencias conviven tres columnas: la <strong>absoluta</strong> (cuántas veces aparece cada valor), la <strong>relativa</strong> (su proporción o porcentaje del total) y la <strong>acumulada</strong> (la suma hasta ese valor, la que dibuja la ojiva). Las relativas suman 1; la última acumulada es el total de datos.</p><p>Para <strong>comparar conjuntos de distinto tamaño</strong> manda la relativa: 15 de 25 es el 60 % y 21 de 50 es el 42 %; en absoluto gana el segundo, en proporción el primero. Con hoja de cálculo se generan las tres columnas sin error de suma.</p>
+<figure class="diagram"><img src="images/verificacion-s4-6p-tipos-frecuencia.svg" alt="Tarjetas con las frecuencias absoluta, relativa y acumulada y la comparación de conjuntos de distinto tamaño en porcentaje"><figcaption>Absoluta cuenta, relativa compara y acumulada suma: tres columnas, tres trabajos.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Datos 2, 5, 5, 9, 9, 9, 12 (n = 7): absolutas 1, 2, 3, 1; relativas 1/7, 2/7, 3/7, 1/7; acumuladas 1, 3, 6, 7.</li><li>Comprobación: las relativas suman 7/7 = 1 y la última acumulada es 7, el total.</li><li>Comparar: 15/25 = 60 % frente a 21/50 = 42 %: proporcionalmente gana el grupo pequeño.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V1.</strong> La frecuencia acumulada hasta un valor es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">su proporción</button>
+<button type="button" class="quiz-opt" data-correct="true">la suma de absolutas hasta ahí</button>
+<button type="button" class="quiz-opt">el total siempre</button>
+<button type="button" class="quiz-opt">la mitad</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Acumula las absolutas; su gráfica es la ojiva.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V2.</strong> Si un valor aparece 3 veces en 12 datos, su relativa es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">3</button>
+<button type="button" class="quiz-opt" data-correct="true">25 %</button>
+<button type="button" class="quiz-opt">12</button>
+<button type="button" class="quiz-opt">4</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 3/12 = 0,25.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V3.</strong> La última frecuencia acumulada debe ser…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1</button>
+<button type="button" class="quiz-opt" data-correct="true">el total de datos</button>
+<button type="button" class="quiz-opt">100 siempre</button>
+<button type="button" class="quiz-opt">la moda</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Ha sumado todos los datos.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V4.</strong> 20 de 40 frente a 18 de 30: gana en proporción…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">20 de 40</button>
+<button type="button" class="quiz-opt" data-correct="true">18 de 30: 60 % frente a 50 %</button>
+<button type="button" class="quiz-opt">empatan</button>
+<button type="button" class="quiz-opt">no se puede</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 18/30 = 60 % > 20/40 = 50 %.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V5.</strong> Las frecuencias relativas suman…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">n</button>
+<button type="button" class="quiz-opt" data-correct="true">1 (o 100 %)</button>
+<button type="button" class="quiz-opt">la acumulada</button>
+<button type="button" class="quiz-opt">depende</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Son partes del todo.</div>
+</div>
+<!-- /verificacion:s4-6p-tipos-frecuencia -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

@@ -9,5 +9,68 @@
 <p>La <strong>población</strong> es el conjunto completo sobre el que queremos saber algo (todo el alumnado del instituto, todos los votantes). Como preguntar a todos suele ser imposible o caro, se estudia una <strong>muestra</strong>: una parte elegida para representar al todo. <strong>Inferir</strong> es pasar de lo observado en la muestra a una estimación sobre la población, aceptando una incertidumbre.</p>
    <ul><li><strong>Parámetro:</strong> el valor real en la población (desconocido, es lo que buscamos).</li>
    <li><strong>Estadístico:</strong> el valor calculado en la muestra (conocido, es nuestra estimación).</li></ul><figure class="diagram"><img src="images/poblacion-muestra.svg" alt="Muestra dentro de la población, parámetro y estadístico"><figcaption>El estadístico de la muestra estima el parámetro de la población, con un margen de error.</figcaption></figure><h3>Ejemplo resuelto: encuesta en un instituto de 1200 estudiantes</h3><ol><li>Población: los 1200 estudiantes. Muestra: 150 elegidos al azar.</li><li>Si 90 de los 150 van en bici, el estadístico es 90/150 = 60 %.</li><li>Estimación: alrededor del 60 % del instituto va en bici, es decir, unos 720 estudiantes, con un margen de error.</li></ol><h3>Ejemplo resuelto: por qué no hace falta preguntar a todos</h3><ol><li>Para saber si la sopa está salada no te comes toda la olla: pruebas una cucharada bien removida.</li><li>La clave es «bien removida»: la muestra debe representar a la población. Ahí entra el azar.</li></ol><div class="callout important"><strong>Idea clave:</strong> una muestra grande pero mal elegida es peor que una pequeña bien elegida al azar. El tamaño reduce el azar; la selección decide si hay sesgo.</div>
+<!-- verificacion:s5-4p-simular-muestreo -->
+<h2>Refuerzo: simular el muestreo: las muestras varían</h2>
+<p>Si repites el muestreo, cada muestra da un resultado distinto: eso es la <strong>variación muestral</strong>. Se experimenta <strong>simulando</strong> con una herramienta digital: fija una población conocida (por ejemplo, 40 % de bolas rojas), extrae muchas muestras aleatorias del mismo tamaño y mira cómo se reparten las proporciones muestrales alrededor del 40 % verdadero.</p><p>Dos lecciones: las proporciones se centran en el valor de la población (sin sesgo, el azar no empuja en una dirección) y la dispersión se reduce al aumentar el tamaño de la muestra. Por eso una sola muestra nunca da el valor exacto: da una estimación con margen.</p>
+<figure class="diagram"><img src="images/verificacion-s5-4p-simular-muestreo.svg" alt="Tarjetas con una población del 40 por ciento, proporciones muestrales que varían entre muestras y la menor dispersión con muestras mayores"><figcaption>Repetir el muestreo en una simulación muestra la variación que una sola muestra esconde.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Muestras de 20 de una población al 40 %: 6/20 = 30 %, 9/20 = 45 %, 8/20 = 40 %… varían alrededor del 40 %.</li><li>Con muestras de 200, las proporciones se agrupan mucho más cerca del 40 %: típicamente entre el 33 % y el 47 %.</li><li>Simular antes de encuestar dice qué margen esperar con cada tamaño de muestra.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V1.</strong> La variación muestral significa que…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">la población cambia</button>
+<button type="button" class="quiz-opt" data-correct="true">muestras distintas dan resultados distintos</button>
+<button type="button" class="quiz-opt">hay sesgo seguro</button>
+<button type="button" class="quiz-opt">la muestra es inútil</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El azar de la selección hace variar cada muestra.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V2.</strong> Al aumentar el tamaño de la muestra, las proporciones simuladas…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">se dispersan más</button>
+<button type="button" class="quiz-opt" data-correct="true">se agrupan más cerca del valor verdadero</button>
+<button type="button" class="quiz-opt">se sesgan</button>
+<button type="button" class="quiz-opt">no cambian</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Más datos, menos variación: margen menor.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V3.</strong> En una simulación sin sesgo, las proporciones se centran en…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">0 %</button>
+<button type="button" class="quiz-opt" data-correct="true">el valor de la población</button>
+<button type="button" class="quiz-opt">50 % siempre</button>
+<button type="button" class="quiz-opt">el máximo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> El azar no empuja sistemáticamente en una dirección.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V4.</strong> Una muestra de 20 da 30 % y otra de 20 da 45 %; la población podría ser…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">exactamente 30 %</button>
+<button type="button" class="quiz-opt" data-correct="true">un valor intermedio, como 40 %</button>
+<button type="button" class="quiz-opt">exactamente 45 %</button>
+<button type="button" class="quiz-opt">imposible de estimar</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Ambas son compatibles con una población en torno al 40 %.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V5.</strong> Simular el muestreo sirve para…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">sustituir a la encuesta real siempre</button>
+<button type="button" class="quiz-opt" data-correct="true">anticipar el margen y entender la incertidumbre</button>
+<button type="button" class="quiz-opt">eliminar el sesgo de pregunta</button>
+<button type="button" class="quiz-opt">hacer la población más grande</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Muestra qué variación cabe esperar con cada n.</div>
+</div>
+<!-- /verificacion:s5-4p-simular-muestreo -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div></article></main></div>
-<script src="../../../assets/app.js"></script></body></html>
+<script src="../../../assets/app.js"></script><script src="../../../assets/quiz.js"></script>
+</body></html>

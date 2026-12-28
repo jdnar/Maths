@@ -24,8 +24,74 @@
 
 <h3>Ejemplo resuelto: ¿existe un triángulo de lados 3, 4 y 8?</h3>
 <ol><li>Los lados cortos suman 3 + 4 = 7.</li><li>7 es menos que 8: los arcos no llegan a cruzarse.</li><li>No existe: en todo triángulo, dos lados suman más que el tercero.</li></ol>
+<!-- verificacion:construir-sas-asa -->
+<h2>Refuerzo: construir triángulos SAS y ASA paso a paso</h2>
+<p>Ya construiste el caso SSS con arcos. Faltan los pasos de los otros dos casos seguros. En <strong>SAS</strong> conoces dos lados y el ángulo <em>comprendido</em> entre ellos: dibuja un lado, construye el ángulo en uno de sus extremos con el transportador, marca el segundo lado sobre el nuevo rayo y une los extremos. En <strong>ASA</strong> conoces dos ángulos y el lado <em>entre</em> ellos: dibuja ese lado, construye un ángulo en cada extremo (hacia el mismo lado) y prolonga los rayos hasta que se crucen: ahí está el tercer vértice.</p>
+<h3>Ejemplo resuelto: SAS con lados 6 cm y 4 cm y ángulo comprendido de 50°</h3>
+<ol><li>Dibuja un segmento de 6 cm.</li><li>En un extremo, construye un ángulo de 50° con el transportador.</li><li>Sobre el rayo nuevo marca 4 cm desde el vértice.</li><li>Une ese punto con el otro extremo del segmento de 6 cm. Triángulo único.</li></ol>
+<h3>Ejemplo resuelto: ASA con lado 7 cm y ángulos de 50° y 60°</h3>
+<ol><li>El tercer ángulo medirá 180° − 50° − 60° = 70° (comprobación previa).</li><li>Dibuja el lado de 7 cm y construye 50° en un extremo y 60° en el otro, hacia arriba.</li><li>Los dos rayos se cruzan en el tercer vértice. Si los ángulos sumaran 180° o más, los rayos no se cruzarían: no habría triángulo.</li></ol>
+<p>Con pajitas o tiras de cartón se ve lo mismo: tres longitudes solo forman triángulo si las dos cortas suman más que la larga (5 + 6 &gt; 7 sí; 3 + 4 &lt; 8 no).</p>
+<figure class="diagram"><img src="images/verificacion-sas-asa.svg" alt="Cajas con los casos SSS, SAS, ASA y SSA de construcción de triángulos"><figcaption>SSS, SAS y ASA determinan un único triángulo; SSA puede dar dos, uno o ninguno.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> En el caso SAS, el ángulo conocido debe estar…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Frente al lado mayor</button>
+<button type="button" class="quiz-opt" data-correct="true">Entre los dos lados conocidos</button>
+<button type="button" class="quiz-opt">En cualquier vértice</button>
+<button type="button" class="quiz-opt">Fuera del triángulo</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> SAS = lado-ángulo-lado: el ángulo está comprendido entre los dos lados.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> Para construir ASA con lado 7 cm y ángulos 50° y 60°, el tercer ángulo medirá…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">70°</button>
+<button type="button" class="quiz-opt">110°</button>
+<button type="button" class="quiz-opt">60°</button>
+<button type="button" class="quiz-opt">No se puede saber</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 180° − 50° − 60° = 70°.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> ¿Qué datos NO garantizan un único triángulo?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">SSS</button>
+<button type="button" class="quiz-opt">SAS</button>
+<button type="button" class="quiz-opt">ASA</button>
+<button type="button" class="quiz-opt" data-correct="true">SSA</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> En SSA el arco puede cortar la base en dos puntos: dos triángulos posibles.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> Con pajitas de 4, 5 y 10 cm…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Sale un triángulo fino</button>
+<button type="button" class="quiz-opt" data-correct="true">No se puede: 4 + 5 &lt; 10</button>
+<button type="button" class="quiz-opt">Sale un triángulo rectángulo</button>
+<button type="button" class="quiz-opt">Sale un cuadrado</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Las dos cortas deben sumar más que la larga: 9 &lt; 10, imposible.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> En una construcción ASA los rayos no se cruzan si los dos ángulos suman…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Menos de 90°</button>
+<button type="button" class="quiz-opt">Exactamente 90°</button>
+<button type="button" class="quiz-opt" data-correct="true">180° o más</button>
+<button type="button" class="quiz-opt">Más de 45°</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Si suman 180° o más no queda ángulo positivo para el tercer vértice.</div>
+</div>
+<!-- /verificacion:construir-sas-asa -->
 <div class="pager"><a class="prev" href="04-mas-ejercicios.html" rel="prev"><small>← Anterior</small>Más ejercicios: mediatrices y triángulos</a><a class="next" href="06-proyecto-1-tesoro-con-rumbos.html" rel="next"><small>Siguiente →</small>Proyecto 1: El tesoro con rumbos</a></div>
 </article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

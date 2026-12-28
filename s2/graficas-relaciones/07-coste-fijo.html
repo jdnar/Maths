@@ -12,7 +12,72 @@
 <div class="layout"><aside class="sidebar" aria-label="Navegación del tema"><a class="back" href="../index.html">← Temas de S2</a><p class="course-name">Gráficas, tablas y relaciones</p><ol><li class="k-theory"><a href="index.html"><span>Empieza aquí</span></a></li><li class="k-theory"><a href="01-tabla-a-grafica.html"><span>1. De la tabla a la gráfica</span></a></li><li class="k-exercises"><a href="02-ejercicios.html"><span>Ejercicios: leer y dibujar gráficas</span></a></li><li class="k-theory"><a href="03-distancia-tiempo.html"><span>2. Gráficas distancia-tiempo</span></a></li><li class="k-exercises"><a href="04-mas-ejercicios.html"><span>Más ejercicios: distancia, tiempo y velocidad</span></a></li><li class="k-theory"><a href="05-lineales-cuadraticas.html"><span>3. Relaciones lineales y cuadráticas</span></a></li><li class="k-project"><a href="06-proyecto-1.html"><span class="badge">Proyecto</span><span>Proyecto 1: El viaje en bici de la clase</span></a></li><li class="k-theory"><a href="07-coste-fijo.html" class="active" aria-current="page"><span>4. Coste fijo y coste por unidad</span></a></li><li class="k-project"><a href="08-proyecto-2.html"><span class="badge">Proyecto</span><span>Proyecto 2: ¿Qué tarifa conviene?</span></a></li><li class="k-project"><a href="09-proyecto-3.html"><span class="badge">Proyecto</span><span>Proyecto 3: Llenar el depósito</span></a></li><li class="k-summary"><a href="10-resumen.html"><span class="badge">Resumen</span><span>Resumen</span></a></li></ol></aside><main class="content"><article><h1>4. Coste fijo y coste por unidad</h1>
 <p class="crumb">S2 · Gráficas, tablas y relaciones</p>
 <p>Muchos precios tienen dos partes: un <strong>coste fijo</strong> que pagas siempre y un <strong>coste por unidad</strong> que depende de cuánto uses. Un taxi cobra 3 € por subir y 2 € por cada kilómetro: coste = 3 + 2 × km.</p><figure class="diagram"><img src="images/tarifa-taxi.svg" alt="Recta del coste del taxi que empieza en 3 euros y sube 2 euros por kilómetro"><figcaption>El intercepto (3 €) es el coste fijo; la pendiente (2 €/km), el coste por unidad.</figcaption></figure><p>En la gráfica, el coste fijo es el <strong>intercepto</strong>: donde la recta corta el eje vertical, el coste con 0 km. El coste por unidad es la <strong>pendiente</strong>: cuánto sube la recta por cada kilómetro. Una recta más inclinada cobra más por unidad.</p><h3>Ejemplo resuelto: Coste de un trayecto</h3><ol><li>Taxi de 10 km: coste = 3 + 2 × 10.</li><li>2 × 10 = 20; 3 + 20 = 23 €.</li><li>Olvidar el fijo daría 20 €, que es el error típico.</li></ol><h3>Ejemplo resuelto: Deshacer la tarifa</h3><ol><li>Has pagado 19 €. ¿Cuántos km hiciste?</li><li>Quita el fijo: 19 − 3 = 16 € de recorrido.</li><li>Divide entre 2 €/km: 16 ÷ 2 = 8 km.</li></ol><div class="callout note"><strong>Idea clave: </strong>Intercepto = coste fijo (valor con x = 0). Pendiente = coste por unidad (lo que sube por cada paso).</div>
+<!-- verificacion:conversion-moneda -->
+<h2>Extra (opcional): Conversión de moneda: proporcionalidad y = kx</h2>
+<div class="callout note"><strong>Extra opcional:</strong> esta sección amplía el tema con actividades sugeridas del syllabus. No forma parte del contenido obligatorio: hazla si te sobra tiempo o te pica la curiosidad.</div>
+<p>El coste fijo rompe la proporcionalidad; la <strong>conversión de moneda</strong> es el ejemplo contrario: proporcionalidad directa pura. Con un cambio de ejemplo de 1 € = 1,08 $, la fórmula es y = 1,08x: 50 € son 54 $, 100 € son 108 $ y 0 € son 0 $. Su gráfica es una recta que pasa por el origen, y la tabla de razones es constante: dólares ÷ euros siempre da 1,08.</p>
+<h3>Ejemplo resuelto: ¿cuántos euros son 54 $?</h3>
+<ol><li>Despeja: x = y ÷ 1,08 = 54 ÷ 1,08 = 50.</li><li>Son 50 €. Comprobación: 50 × 1,08 = 54 ✓</li></ol>
+<p>Lo mismo vale para convertir unidades (kilómetros a millas, litros a galones) y para precios por unidad: todo es y = kx con una constante k que hay que identificar.</p>
+<figure class="diagram"><img src="images/verificacion-moneda.svg" alt="Cajas con conversión de euros a dólares como proporcionalidad directa"><figcaption>La conversión de moneda es y = kx: recta por el origen, sin coste fijo.</figcaption></figure>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> Con 1 € = 1,08 $, 50 € son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">46,30 $</button>
+<button type="button" class="quiz-opt" data-correct="true">54 $</button>
+<button type="button" class="quiz-opt">58 $</button>
+<button type="button" class="quiz-opt">50,08 $</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 50 × 1,08 = 54 $.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> 25 € con ese cambio son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt" data-correct="true">27 $</button>
+<button type="button" class="quiz-opt">23 $</button>
+<button type="button" class="quiz-opt">25,08 $</button>
+<button type="button" class="quiz-opt">270 $</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 25 × 1,08 = 27 $.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> La gráfica de una conversión de moneda…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">No pasa por el origen</button>
+<button type="button" class="quiz-opt" data-correct="true">Es una recta por el origen</button>
+<button type="button" class="quiz-opt">Es una curva</button>
+<button type="button" class="quiz-opt">Es horizontal</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> y = kx: proporcionalidad directa, recta por (0, 0).</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> 54 $ en euros (1 € = 1,08 $) son…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">58,32 €</button>
+<button type="button" class="quiz-opt" data-correct="true">50 €</button>
+<button type="button" class="quiz-opt">45 €</button>
+<button type="button" class="quiz-opt">54 €</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 54 ÷ 1,08 = 50 €.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> ¿Cuál situación NO es y = kx?</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">Convertir km a millas</button>
+<button type="button" class="quiz-opt">Precio por kilo sin gastos</button>
+<button type="button" class="quiz-opt" data-correct="true">Tarifa con cuota fija mensual</button>
+<button type="button" class="quiz-opt">Cambiar euros a dólares</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> La cuota fija añade un término constante: y = kx + b.</div>
+</div>
+<!-- /verificacion:conversion-moneda -->
 <div class="pager"><a class="prev" href="06-proyecto-1.html" rel="prev"><small>← Anterior</small>Proyecto 1: El viaje en bici de la clase</a><a class="next" href="08-proyecto-2.html" rel="next"><small>Siguiente →</small>Proyecto 2: ¿Qué tarifa conviene?</a></div></article></main></div>
 <script src="../../assets/app.js"></script>
+<script src="../../assets/quiz.js"></script>
 </body>
 </html>

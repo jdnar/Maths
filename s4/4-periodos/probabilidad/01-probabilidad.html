@@ -49,10 +49,74 @@
 
 <div class="callout note"><strong>A la larga:</strong> probabilidad 0,5 no garantiza que en 10 lanzamientos salgan 5 caras; describe la proporción en muchísimas repeticiones.</div>
 
+<!-- verificacion:s4-4p-suma-dos-dados -->
+<h2>Extra (opcional): listado sistemático: la suma de dos dados</h2>
+<div class="callout note"><strong>Extra opcional:</strong> ampliación sugerida por el syllabus (columna de actividades / extensión a criterio del profesor). No es contenido obligatorio: hazlo si te apetece profundizar.</div>
+<p>Para no olvidar ningún resultado se usa un <strong>listado sistemático</strong>: una tabla con el primer dado en filas y el segundo en columnas. Hay 6 · 6 = 36 casillas equiprobables, y en cada una se escribe la suma. Contando casillas: la suma 7 aparece 6 veces (1+6, 2+5, …, 6+1), la más frecuente; el 2 y el 12, una sola vez cada uno.</p><p>Así P(suma 7) = 6/36 = 1/6, mientras que P(suma 2) = 1/36. Las sumas no son equiprobables aunque los dados sí lo sean: es el error clásico que la tabla desmonta.</p>
+<figure class="diagram"><img src="images/verificacion-s4-4p-suma-dos-dados.svg" alt="Tarjetas con la tabla de 36 resultados de dos dados, la suma 7 apareciendo 6 veces y su probabilidad de un sexto"><figcaption>La tabla sistemática garantiza que no falta ningún resultado del espacio muestral.</figcaption></figure>
+<h3>Ejemplo resuelto paso a paso</h3>
+<ol><li>Suma 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 casillas de 36, P = 1/6 ≈ 0,167.</li><li>Suma mayor o igual que 10: 10 aparece 3 veces, 11 dos y 12 una: 6 casillas, también P = 1/6.</li><li>Suma par: la mitad de la tabla, 18 casillas, P = 1/2.</li></ol>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V1.</strong> El espacio muestral de dos dados tiene…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">12 resultados</button>
+<button type="button" class="quiz-opt" data-correct="true">36 resultados equiprobables</button>
+<button type="button" class="quiz-opt">11 sumas equiprobables</button>
+<button type="button" class="quiz-opt">6 resultados</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 6 · 6 = 36 parejas; las 11 sumas no son equiprobables.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V2.</strong> P(suma 12) es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1/6</button>
+<button type="button" class="quiz-opt" data-correct="true">1/36</button>
+<button type="button" class="quiz-opt">1/11</button>
+<button type="button" class="quiz-opt">1/12</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Solo (6,6): una casilla de 36.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V3.</strong> La suma más probable es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">6</button>
+<button type="button" class="quiz-opt" data-correct="true">7</button>
+<button type="button" class="quiz-opt">8</button>
+<button type="button" class="quiz-opt">todas igual</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Aparece en 6 casillas, más que ninguna otra.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V4.</strong> P(suma par) es…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">1/3</button>
+<button type="button" class="quiz-opt" data-correct="true">1/2</button>
+<button type="button" class="quiz-opt">2/3</button>
+<button type="button" class="quiz-opt">18</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> 18 de las 36 casillas.</div>
+</div>
+<div class="quiz" data-quiz>
+<p class="quiz-q"><strong>V5.</strong> El listado sistemático sirve para…</p>
+<div class="quiz-options">
+<button type="button" class="quiz-opt">hacer la tabla bonita</button>
+<button type="button" class="quiz-opt" data-correct="true">no olvidar ni repetir resultados</button>
+<button type="button" class="quiz-opt">evitar fracciones</button>
+<button type="button" class="quiz-opt">que salga el 7</button>
+</div>
+<p class="quiz-feedback" aria-live="polite"></p>
+<div class="quiz-explain" hidden><strong>Explicación:</strong> Filas y columnas agotan el espacio muestral.</div>
+</div>
+<!-- /verificacion:s4-4p-suma-dos-dados -->
 <div class="pager"><a class="prev" href="index.html" rel="prev"><small>← Anterior</small>Empieza aquí</a><a class="next" href="02-ejercicios.html" rel="next"><small>Siguiente →</small>Ejercicios</a></div>
 </article>
 </main>
 </div>
 <script src="../../../assets/app.js"></script>
+<script src="../../../assets/quiz.js"></script>
 </body>
 </html>

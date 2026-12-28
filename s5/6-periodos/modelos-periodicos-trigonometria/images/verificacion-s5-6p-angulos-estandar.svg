@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+<title>Ángulos estándar</title>
+<rect x="0" y="0" width="800" height="500" fill="#fbfcfe"/>
+<text x="400" y="58" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold" fill="#1f2a44" text-anchor="middle">Ángulos estándar</text>
+<rect x="40" y="130" width="230" height="240" rx="14" fill="#dbe9fb" stroke="#2e75b6" stroke-width="4"/>
+<text x="155" y="205" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="bold" fill="#2e75b6" text-anchor="middle">π/6=30°, π/4=45°</text>
+<text x="155" y="315" font-family="Verdana, Arial, sans-serif" font-size="23" fill="#1f2a44" text-anchor="middle">π/3=60°, π/2=90°</text>
+<path d="M 278 250 L 292 250" stroke="#5b6676" stroke-width="5" marker-end="url(#arr)"/>
+<rect x="295" y="130" width="230" height="240" rx="14" fill="#e6f4ea" stroke="#2e8b57" stroke-width="4"/>
+<text x="410" y="205" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="bold" fill="#2e8b57" text-anchor="middle">sen: 1/2, √2/2, √3/2</text>
+<text x="410" y="315" font-family="Verdana, Arial, sans-serif" font-size="23" fill="#1f2a44" text-anchor="middle">cos: al revés</text>
+<path d="M 533 250 L 547 250" stroke="#5b6676" stroke-width="5" marker-end="url(#arr)"/>
+<rect x="550" y="130" width="230" height="240" rx="14" fill="#fdf0d5" stroke="#e08a00" stroke-width="4"/>
+<text x="665" y="205" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="bold" fill="#e08a00" text-anchor="middle">dos triángulos</text>
+<text x="665" y="315" font-family="Verdana, Arial, sans-serif" font-size="23" fill="#1f2a44" text-anchor="middle">isósceles y medio equilátero</text>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#5b6676"/></marker></defs>
+<text x="400" y="445" font-family="Verdana, Arial, sans-serif" font-size="24" fill="#5b6676" text-anchor="middle">π/3=60°, π/2=90° → cos: al revés → isósceles y medio equilátero</text>
+</svg>
