@@ -23,9 +23,10 @@ también a la preparación del Bachillerato Europeo.
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
 
-En S1 y S2 cada tema indica su equivalente orientativo en los libros de Anaya
-(Matemáticas de 6.º de Primaria y de 1.º de ESO respectivamente) dentro del tema,
-en su página «Empieza aquí»; el número de unidad puede variar según la edición.
+En S1, S2 y S3 cada tema indica su equivalente orientativo en los libros de Anaya
+(Matemáticas de 6.º de Primaria, de 1.º de ESO y de 2.º de ESO respectivamente)
+dentro del tema, en su página «Empieza aquí», nunca en los index de año;
+el número de unidad puede variar según la serie o edición.
 
 ## Temas
 
