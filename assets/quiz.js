@@ -46,3 +46,46 @@
     init();
   }
 })();
+
+/* progreso:inicio — guardar ejercicios acertados (make_progreso_examen.py) */
+(function () {
+  function init() {
+    if (!window.MathsProgreso) return;
+    var ruta = window.MathsProgreso.rutaActual();
+    if (!ruta) return;
+    Array.prototype.slice.call(document.querySelectorAll('[data-quiz]'))
+      .forEach(function (quiz, i) {
+        var clave = ruta + '#' + i;
+        function marcarHecho() {
+          quiz.classList.add('hecho');
+          if (quiz.querySelector('.quiz-hecho')) return;
+          var badge = document.createElement('span');
+          badge.className = 'quiz-hecho';
+          badge.textContent = 'Hecho \u2713';
+          var q = quiz.querySelector('.quiz-q');
+          if (q) {
+            q.appendChild(document.createTextNode(' '));
+            q.appendChild(badge);
+          } else {
+            quiz.insertBefore(badge, quiz.firstChild);
+          }
+        }
+        if (window.MathsProgreso.hecho(clave)) marcarHecho();
+        Array.prototype.slice.call(quiz.querySelectorAll('.quiz-opt'))
+          .forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              if (btn.getAttribute('data-correct') === 'true') {
+                window.MathsProgreso.marcar(clave);
+                marcarHecho();
+              }
+            });
+          });
+      });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+/* progreso:fin */

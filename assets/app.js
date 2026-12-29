@@ -146,3 +146,177 @@
   }
 })();
 /* mejoras:fin */
+
+/* progreso:inicio — progreso guardado en localStorage (make_progreso_examen.py) */
+(function () {
+  var TOTALES = {"s1/numeros-operaciones":51,"s1/fracciones-decimales":41,"s1/geometria-basica":51,"s1/medidas-areas":51,"s1/proporcionalidad":31,"s1/datos-graficos":31,"s1/enteros-coordenadas":32,"s1/sucesiones-algebra":37,"s1/cuerpos-3d":37,"s1/construcciones-orientacion":27,"s1/conjuntos-venn":27,"s2/enteros-racionales":47,"s2/potencias-raices":46,"s2/algebra-ecuaciones":51,"s2/triangulos-pitagoras":41,"s2/porcentajes":41,"s2/probabilidad":36,"s2/graficas-relaciones":37,"s2/razones-escalas":37,"s2/construcciones-simetria":52,"s2/areas-volumenes":32,"s2/estadistica-datos":32,"s3/numeros-potencias-raices":45,"s3/algebra-identidades":50,"s3/ecuaciones-sistemas":28,"s3/funciones-lineales":33,"s3/semejanza-tales":38,"s3/geometria-transformaciones":58,"s3/trigonometria":23,"s3/estadistica":28,"s3/probabilidad-combinatoria":33,"s4/4-periodos/funciones":35,"s4/4-periodos/trigonometria-basica":34,"s4/4-periodos/rectas":24,"s4/4-periodos/estadistica":39,"s4/4-periodos/probabilidad":39,"s4/4-periodos/sucesiones":24,"s4/4-periodos/numeros-raices-proporcionalidad":43,"s4/4-periodos/polinomios-sistemas":33,"s4/4-periodos/semejanza-ampliaciones":33,"s4/4-periodos/datos-frecuencias-graficos":38,"s4/6-periodos/funciones-polinomicas":25,"s4/6-periodos/exponenciales-logaritmos":24,"s4/6-periodos/trigonometria":29,"s4/6-periodos/vectores-rectas":49,"s4/6-periodos/estadistica-descriptiva":30,"s4/6-periodos/probabilidad-condicionada":35,"s4/6-periodos/numeros-reales-radicales":48,"s4/6-periodos/modelos-lineales-sistemas":28,"s4/6-periodos/polinomios-funcion-potencia":33,"s4/6-periodos/circulo-semejanza-transformaciones":48,"s4/6-periodos/datos-frecuencias-graficos":33,"s5/4-periodos/funciones":20,"s5/4-periodos/derivadas":20,"s5/4-periodos/aplicaciones-derivada":20,"s5/4-periodos/sucesiones-finanzas":20,"s5/4-periodos/trigonometria-aplicada":20,"s5/4-periodos/distribuciones":20,"s5/4-periodos/potencias-modelos-exponenciales":48,"s5/4-periodos/modelos-cuadraticos":33,"s5/4-periodos/modelos-periodicos-radianes":38,"s5/4-periodos/geometria-espacio-solidos":33,"s5/4-periodos/probabilidad-condicionada-independencia":28,"s5/4-periodos/encuestas-muestreo-inferencia":43,"s5/4-periodos/programacion-algoritmos":23,"s5/6-periodos/funciones":20,"s5/6-periodos/limites-continuidad":20,"s5/6-periodos/derivadas":20,"s5/6-periodos/sucesiones-series":20,"s5/6-periodos/trigonometria-vectores":40,"s5/6-periodos/distribuciones":20,"s5/6-periodos/potencias-exponenciales-logaritmos":33,"s5/6-periodos/modelos-cuadraticos":38,"s5/6-periodos/modelos-periodicos-trigonometria":38,"s5/6-periodos/geometria-espacio":28,"s5/6-periodos/probabilidad-condicionada-independencia":38,"s5/6-periodos/muestreo-inferencia-dispersion":38,"s5/6-periodos/programacion-algoritmos":23,"s6/3-periodos/funciones":31,"s6/3-periodos/derivadas":41,"s6/3-periodos/sucesiones-finanzas":20,"s6/3-periodos/probabilidad-distribuciones":36,"s6/3-periodos/estadistica":30,"s6/3-periodos/trigonometria-aplicada":20,"s6/3-periodos/combinatoria-probabilidad":37,"s6/3-periodos/modelos-periodicos":27,"s6/5-periodos/limites-continuidad":25,"s6/5-periodos/derivadas":40,"s6/5-periodos/integrales":20,"s6/5-periodos/complejos":25,"s6/5-periodos/vectores-espacio":20,"s6/5-periodos/distribuciones":41,"s6/5-periodos/sucesiones":32,"s6/5-periodos/funciones-exponenciales-logaritmos":37,"s6/5-periodos/geometria-vectorial-plano":32,"s6/5-periodos/combinatoria-probabilidad":47,"s6/matematicas-profundas/matrices":56,"s6/matematicas-profundas/induccion":25,"s6/matematicas-profundas/complejos-polar":35,"s6/matematicas-profundas/series":20,"s6/matematicas-profundas/conicas":20,"s6/matematicas-profundas/ecuaciones-diferenciales":20,"s6/matematicas-profundas/fundamentos-logica-demostracion":42,"s6/matematicas-profundas/aritmetica-congruencias":62,"s6/matematicas-profundas/espacios-vectoriales":37,"s6/matematicas-profundas/teoremas-analisis":42,"s7/3-periodos/exponenciales-logaritmos":30,"s7/3-periodos/derivadas-optimizacion":20,"s7/3-periodos/integrales-areas":35,"s7/3-periodos/probabilidad-normal":25,"s7/3-periodos/estadistica-inferencia":31,"s7/3-periodos/modelizacion":20,"s7/3-periodos/estadistica-bidimensional":22,"s7/5-periodos/integrales":40,"s7/5-periodos/ecuaciones-diferenciales":20,"s7/5-periodos/complejos":36,"s7/5-periodos/rectas-planos":41,"s7/5-periodos/probabilidad-continua":46,"s7/5-periodos/sucesiones-series":25,"s7/5-periodos/estadistica-bidimensional":32,"s7/5-periodos/estudio-funciones-limites":27,"s7/matematicas-profundas/matrices-determinantes":51,"s7/matematicas-profundas/espacios-vectoriales":30,"s7/matematicas-profundas/series-convergencia":31,"s7/matematicas-profundas/ecuaciones-diferenciales":46,"s7/matematicas-profundas/conicas":46,"s7/matematicas-profundas/combinatoria-probabilidad":40,"s7/matematicas-profundas/aplicaciones-lineales":42,"s7/matematicas-profundas/taylor-maclaurin":37,"s7/matematicas-profundas/integracion-avanzada":42};
+  var TOTAL_GENERAL = 4405;
+  var CLAVE = 'maths-progreso';
+
+  function leer() {
+    try {
+      var d = JSON.parse(localStorage.getItem(CLAVE) || '{}');
+      return (d && typeof d === 'object' && !Array.isArray(d)) ? d : {};
+    } catch (e) { return {}; }
+  }
+  function guardar(d) {
+    try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) {}
+  }
+  /* Ruta de la página relativa a la raíz del sitio, derivada del enlace de
+     la marca: la misma clave sirve en local y bajo /Maths/ en GitHub Pages. */
+  var marca = document.querySelector('.topbar .brand');
+  var raizDir = null;
+  if (marca) {
+    try {
+      var raiz = new URL(marca.getAttribute('href'), window.location.href);
+      raizDir = raiz.pathname.slice(0, raiz.pathname.lastIndexOf('/') + 1);
+    } catch (e) {}
+  }
+  function rutaDe(pathname) {
+    if (!raizDir || pathname.indexOf(raizDir) !== 0) return null;
+    return pathname.slice(raizDir.length);
+  }
+  var ruta = rutaDe(window.location.pathname);
+
+  function contarPrefijo(prefijo) {
+    var d = leer(), n = 0, k;
+    for (k in d) {
+      if (Object.prototype.hasOwnProperty.call(d, k) && k.indexOf(prefijo) === 0) n++;
+    }
+    return n;
+  }
+  function totalHechos() { return contarPrefijo('s'); }
+
+  function pintarBarra(barra, x, y) {
+    barra.setAttribute('aria-valuenow', String(x));
+    barra.setAttribute('aria-valuemax', String(y));
+    var relleno = barra.querySelector('.progreso-relleno');
+    if (relleno) relleno.style.width = (y ? Math.round(100 * x / y) : 0) + '%';
+  }
+  function crearBarra(etiqueta) {
+    var barra = document.createElement('span');
+    barra.className = 'progreso-barra';
+    barra.setAttribute('role', 'progressbar');
+    barra.setAttribute('aria-label', etiqueta);
+    barra.setAttribute('aria-valuemin', '0');
+    var relleno = document.createElement('span');
+    relleno.className = 'progreso-relleno';
+    barra.appendChild(relleno);
+    return barra;
+  }
+
+  function actualizar() {
+    var ind = document.getElementById('progreso-tema');
+    if (ind) {
+      var tema = ind.getAttribute('data-tema');
+      var y = TOTALES[tema] || 0;
+      var x = contarPrefijo(tema + '/');
+      var texto = ind.querySelector('.progreso-texto');
+      if (texto) texto.textContent = 'Progreso: ' + x + '/' + y + ' ejercicios';
+      var barra = ind.querySelector('.progreso-barra');
+      if (barra) pintarBarra(barra, x, y);
+    }
+    Array.prototype.slice.call(document.querySelectorAll('.progreso-card'))
+      .forEach(function (card) {
+        var t = card.getAttribute('data-tema');
+        var total = TOTALES[t] || 0;
+        var hechos = contarPrefijo(t + '/');
+        card.hidden = hechos === 0;
+        var texto = card.querySelector('.progreso-texto');
+        if (texto) texto.textContent = hechos + '/' + total + ' ejercicios';
+        var barra = card.querySelector('.progreso-barra');
+        if (barra) pintarBarra(barra, hechos, total);
+      });
+    var resumen = document.getElementById('progreso-resumen');
+    if (resumen) {
+      var n = totalHechos();
+      if (n === 0) {
+        resumen.hidden = true;
+        resumen.innerHTML = '';
+      } else {
+        if (!resumen.querySelector('.progreso-texto')) {
+          resumen.innerHTML = '';
+          var span = document.createElement('span');
+          span.className = 'progreso-texto';
+          resumen.appendChild(span);
+          resumen.appendChild(document.createTextNode(' '));
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'progreso-reiniciar';
+          btn.textContent = 'Reiniciar progreso';
+          btn.addEventListener('click', function () {
+            if (window.confirm('¿Reiniciar tu progreso? Se borrarán los '
+                + 'ejercicios marcados como hechos en este navegador.')) {
+              window.MathsProgreso.reiniciar();
+            }
+          });
+          resumen.appendChild(btn);
+        }
+        resumen.querySelector('.progreso-texto').textContent =
+          'Progreso: ' + n + ' de ' + TOTAL_GENERAL + ' ejercicios hechos.';
+        resumen.hidden = false;
+      }
+    }
+  }
+
+  window.MathsProgreso = {
+    rutaActual: function () { return ruta; },
+    hecho: function (clave) { return !!leer()[clave]; },
+    marcar: function (clave) {
+      if (!clave) return;
+      var d = leer();
+      if (!d[clave]) { d[clave] = 1; guardar(d); }
+      actualizar();
+    },
+    reiniciar: function () {
+      try { localStorage.removeItem(CLAVE); } catch (e) {}
+      actualizar();
+    },
+    totalHechos: totalHechos,
+    actualizar: actualizar
+  };
+
+  /* Indicador discreto en la sidebar de cada tema */
+  var curso = document.querySelector('.sidebar .course-name');
+  if (ruta && curso && !document.getElementById('progreso-tema')) {
+    var temaDir = ruta.split('/').slice(0, -1).join('/');
+    if (TOTALES[temaDir]) {
+      var ind = document.createElement('div');
+      ind.id = 'progreso-tema';
+      ind.className = 'progreso-tema';
+      ind.setAttribute('data-tema', temaDir);
+      var texto = document.createElement('span');
+      texto.className = 'progreso-texto';
+      ind.appendChild(texto);
+      ind.appendChild(crearBarra('Ejercicios hechos en este tema'));
+      if (curso.nextSibling) curso.parentNode.insertBefore(ind, curso.nextSibling);
+      else curso.parentNode.appendChild(ind);
+    }
+  }
+
+  /* Contador discreto en las tarjetas del index de año/opción (solo se
+     muestra si ya hay ejercicios hechos de ese tema) */
+  Array.prototype.slice.call(document.querySelectorAll('.subject-card'))
+    .forEach(function (card) {
+      if (card.querySelector('.progreso-card')) return;
+      var href = card.getAttribute('href');
+      if (!href) return;
+      var destino = null;
+      try { destino = rutaDe(new URL(href, window.location.href).pathname); }
+      catch (e) {}
+      if (!destino) return;
+      var t = destino.replace(/\/index\.html$/, '');
+      if (!TOTALES[t]) return;
+      var small = document.createElement('small');
+      small.className = 'progreso-card';
+      small.setAttribute('data-tema', t);
+      var texto = document.createElement('span');
+      texto.className = 'progreso-texto';
+      small.appendChild(texto);
+      small.appendChild(crearBarra('Ejercicios hechos en este tema'));
+      card.appendChild(small);
+    });
+
+  actualizar();
+})();
+/* progreso:fin */

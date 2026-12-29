@@ -223,3 +223,67 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 .continuar { max-width: 560px; margin: 14px auto 0; padding: 0 24px; text-align: center; }
 .continuar a { font-weight: 600; }
 /* mejoras:fin */
+
+/* progreso-examen:inicio — progreso guardado y modo examen (make_progreso_examen.py) */
+.quiz-hecho { display: inline-block; font-size: .8rem; font-weight: 700;
+  color: #1a7f37; border: 1px solid #1a7f37; border-radius: 999px;
+  padding: 0 8px; vertical-align: middle; white-space: nowrap; }
+.progreso-tema { margin: 0 0 12px; font-size: .85rem; color: var(--muted); }
+.progreso-barra { display: block; height: 6px; margin-top: 4px;
+  border-radius: 999px; background: var(--border); overflow: hidden; }
+.progreso-relleno { display: block; height: 100%; width: 0;
+  background: #1a7f37; border-radius: 999px; }
+.subject-card .progreso-card { display: block; width: 100%; }
+.subject-card .progreso-card[hidden] { display: none; }
+.examen-enlace { max-width: 560px; margin: 14px auto 0; padding: 0 24px;
+  text-align: center; }
+.examen-enlace a { font-weight: 600; }
+.progreso-resumen { max-width: 560px; margin: 8px auto 0; padding: 0 24px;
+  text-align: center; color: var(--muted); font-size: .95rem; }
+.progreso-resumen[hidden] { display: none; }
+.progreso-reiniciar { font: inherit; font-size: .9rem; color: var(--muted);
+  background: none; border: none; padding: 2px 4px; cursor: pointer;
+  text-decoration: underline; }
+.progreso-reiniciar:hover { color: var(--text); }
+.progreso-reiniciar:focus-visible, .btn:focus-visible,
+.examen-config select:focus-visible, .examen-config input:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 2px; }
+.examen-wrap { max-width: 830px; margin: 0 auto; padding: 28px 24px 60px; }
+.examen-wrap h1 { border: none; margin-bottom: 8px; }
+.examen-config fieldset { border: 1px solid var(--border); border-radius: 10px;
+  background: var(--bg-soft); padding: 14px 18px; margin: 0 0 14px; }
+.examen-config legend { font-weight: 700; color: var(--accent-strong);
+  padding: 0 6px; }
+.examen-campo { margin: 0 0 12px; }
+.examen-campo[hidden] { display: none; }
+.examen-campo label, .examen-opciones-radio label { display: block;
+  font-weight: 600; margin-bottom: 4px; }
+.examen-config select { font: inherit; color: var(--text);
+  background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
+  padding: 8px 10px; max-width: 100%; }
+.examen-opciones-radio { display: flex; gap: 18px; flex-wrap: wrap; }
+.examen-opciones-radio label { font-weight: 500; margin: 0; }
+.examen-temporizador { display: flex; gap: 14px; align-items: center;
+  flex-wrap: wrap; }
+.examen-temporizador label { font-weight: 500; margin: 0; }
+.btn { font: inherit; font-weight: 700; border-radius: 8px; cursor: pointer;
+  padding: 10px 20px; border: 2px solid var(--accent);
+  background: var(--accent); color: #fff; }
+.btn:hover { filter: brightness(1.1); }
+.btn-secundario { background: var(--bg-soft); color: var(--text);
+  border-color: var(--border); font-weight: 600; }
+.examen-acciones { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+.examen-estado { color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+.examen-tiempo { font-weight: 700; font-variant-numeric: tabular-nums; }
+.examen-tiempo[hidden] { display: none; }
+.examen-seccion[hidden] { display: none; }
+.examen-nota { font-size: 1.6rem; font-weight: 800;
+  color: var(--accent-strong); margin: 0 0 6px; }
+.revision-item { border: 1px solid var(--border); border-radius: 10px;
+  background: var(--bg-soft); padding: 14px 18px; margin: 0 0 14px; }
+.revision-item h3 { margin-top: 0; }
+.revision-item .quiz-explain { margin-top: 8px; }
+.respuesta-bien { color: #1a7f37; font-weight: 700; }
+.respuesta-mal { color: #cf222e; font-weight: 700; }
+@media print { .examen-acciones, .examen-config { display: none !important; } }
+/* progreso-examen:fin */

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modo examen — Maths</title>
+<meta name="description" content="Maths — modo examen: preguntas aleatorias de los temas de S1 a S7, con nota y revisión.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar modo oscuro">☾ Oscuro</button></header>
+<main class="examen-wrap">
+<h1>Modo examen</h1>
+<p class="lead">Preguntas al azar de los ejercicios de tus temas. Una sola oportunidad por pregunta; al final verás tu nota y la revisión con explicaciones. Los aciertos cuentan para tu progreso, que se guarda solo en este navegador.</p>
+<noscript><p>El modo examen necesita JavaScript activado.</p></noscript>
+
+<section id="examen-config" class="examen-seccion examen-config" aria-labelledby="config-titulo">
+<h2 id="config-titulo" tabindex="-1">Elige tu examen</h2>
+<fieldset>
+<legend>Ámbito</legend>
+<div class="examen-campo">
+<label for="sel-anio">Año</label>
+<select id="sel-anio">
+<option value="s1">S1</option>
+<option value="s2">S2</option>
+<option value="s3">S3</option>
+<option value="s4">S4</option>
+<option value="s5">S5</option>
+<option value="s6">S6</option>
+<option value="s7">S7</option>
+</select>
+</div>
+<div class="examen-campo" id="campo-opcion" hidden>
+<label for="sel-opcion">Opción</label>
+<select id="sel-opcion"></select>
+</div>
+<div class="examen-campo">
+<label for="sel-tema">Tema</label>
+<select id="sel-tema"></select>
+</div>
+<p id="examen-disponibles" aria-live="polite"></p>
+</fieldset>
+<fieldset>
+<legend>Número de preguntas</legend>
+<div class="examen-opciones-radio" role="radiogroup" aria-label="Número de preguntas">
+<label><input type="radio" name="num-preguntas" value="5"> 5</label>
+<label><input type="radio" name="num-preguntas" value="10" checked> 10</label>
+<label><input type="radio" name="num-preguntas" value="20"> 20</label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Temporizador (opcional)</legend>
+<div class="examen-temporizador">
+<label><input type="checkbox" id="chk-temporizador"> Activar temporizador</label>
+<label for="sel-minutos">Duración
+<select id="sel-minutos" disabled>
+<option value="5">5 minutos</option>
+<option value="10" selected>10 minutos</option>
+<option value="15">15 minutos</option>
+<option value="20">20 minutos</option>
+<option value="30">30 minutos</option>
+</select></label>
+</div>
+<p>Si se acaba el tiempo podrás seguir respondiendo: el temporizador solo avisa.</p>
+</fieldset>
+<div class="examen-acciones">
+<button type="button" class="btn" id="btn-empezar">Empezar examen</button>
+<a class="btn btn-secundario" href="index.html">Volver a la portada</a>
+</div>
+</section>
+
+<section id="examen-juego" class="examen-seccion" aria-labelledby="examen-enunciado" hidden>
+<p class="examen-estado" id="examen-estado"></p>
+<span class="progreso-barra" id="examen-barra" role="progressbar" aria-label="Avance del examen" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><span class="progreso-relleno" id="examen-relleno"></span></span>
+<p class="examen-tiempo" id="examen-tiempo" role="timer" aria-label="Tiempo restante" hidden></p>
+<p class="sr-only" id="examen-tiempo-aviso" aria-live="polite"></p>
+<div class="quiz">
+<p class="quiz-q" id="examen-enunciado" tabindex="-1"></p>
+<div class="quiz-options" id="examen-opciones"></div>
+<p class="quiz-feedback" id="examen-feedback" aria-live="polite"></p>
+</div>
+<div class="examen-acciones">
+<button type="button" class="btn" id="btn-siguiente" hidden>Siguiente pregunta</button>
+<button type="button" class="btn btn-secundario" id="btn-abandonar">Abandonar examen</button>
+</div>
+</section>
+
+<section id="examen-resultado" class="examen-seccion" aria-labelledby="resultado-titulo" hidden>
+<h2 id="resultado-titulo" tabindex="-1">Resultado</h2>
+<p class="examen-nota" id="resultado-nota"></p>
+<p id="resultado-detalle"></p>
+<h2>Revisión</h2>
+<div id="revision"></div>
+<div class="examen-acciones">
+<button type="button" class="btn" id="btn-otro">Hacer otro examen</button>
+<a class="btn btn-secundario" href="index.html">Volver a la portada</a>
+</div>
+</section>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/examen-banco.js"></script>
+<script src="assets/examen.js"></script>
+</body>
+</html>
