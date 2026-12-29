@@ -18,10 +18,13 @@ sugeridas, ampliación e historia en S1–S5, y los temas opcionales de Matemát
 profundas S7 resumidos en los temas cercanos; cónicas y series ya son temas
 completos). Una verificación final independiente de los seis syllabus añadió
 50 secciones más (refuerzos y Extras) con los últimos huecos parciales y
-actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.405 ejercicios tipo test y 1.118 archivos SVG. Dos revisiones totales posteriores de los
+actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.410 ejercicios tipo test y 1.119 archivos SVG. Dos revisiones totales posteriores de los
 syllabus y del sitio añadieron 38 y 26 secciones más y corrigieron errores
-de contenido, web y equivalencias. En total, el sitio suma 4.405 ejercicios
-tipo test y 1.118 archivos SVG. El progreso se guarda en el navegador
+de contenido, web y equivalencias. Una tercera revisión contra los syllabus añadió el cálculo numérico del
+error de tipo II (S7 3 periodos), re-rotuló tres secciones cuyo objetivo
+tecnológico sí es del syllabus y marcó como adelanto u opcionales los temas
+que en su año/opción no son obligatorios. En total, el sitio suma 4.410 ejercicios
+tipo test y 1.119 archivos SVG. El progreso se guarda en el navegador
 (localStorage, sin cuentas): cada ejercicio acertado queda marcado
 «Hecho ✓», con indicador de ejercicios hechos por tema y resumen en la
 portada, y el modo examen (`examen.html`) genera exámenes aleatorios de
