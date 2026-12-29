@@ -51,6 +51,7 @@
 <!-- refuerzo:iqr-atipicos -->
 <h2>Refuerzo: cercas de Tukey, valores atípicos y qué hacer con ellos</h2>
 <p>El <strong>rango</strong> (máximo − mínimo) usa solo dos datos, y el <strong>rango intercuartílico</strong> RIC = Q3 − Q1 mide la mitad central. Para decidir con un criterio fijo si un dato es un <strong>valor atípico</strong> se usa la regla de Tukey, con las <strong>cercas</strong>:</p>
+<!-- imagenes-extra:extra-2 --><figure class="diagram"><img src="images/extra-2.svg" alt="Diagrama de caja: Q1 = 5, mediana = 7, Q3 = 14"><figcaption>Diagrama de caja: Q1 = 5, mediana = 7, Q3 = 14.</figcaption></figure>
 <p style="text-align:center"><strong>cerca inferior = Q1 − 1,5·RIC &nbsp;·&nbsp; cerca superior = Q3 + 1,5·RIC</strong></p>
 <p>Todo dato fuera de las cercas se marca como atípico. En el diagrama de caja no se alarga el bigote hasta él: el bigote llega al último dato dentro de las cercas y cada atípico se dibuja como un punto. El factor 1,5 es una convención (a veces se usa 3 para atípicos «extremos»); es una señal para investigar, no una sentencia.</p>
 <figure class="diagram"><img src="images/refuerzo-iqr-atipicos.svg" alt="Diagrama de caja con Q1 igual a 15, mediana 18, Q3 igual a 21, cercas en 6 y 30, bigote superior hasta 22 y el valor 45 como punto atípico"><figcaption>RIC = 6; las cercas son 6 y 30. El 45 queda fuera y se dibuja como punto; el bigote llega hasta 22.</figcaption></figure>
