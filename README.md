@@ -175,9 +175,12 @@ equivalente en ese curso lo indican.
 ## Estructura
 
 ```
-index.html      portada con tarjetas por año
+index.html      portada con botones por año, buscador de temas y enlace
+                «Continuar» a la última página visitada (localStorage)
 .nojekyll       sirve los archivos tal cual en GitHub Pages
-assets/         style.css, app.js (modo oscuro) y quiz.js (ejercicios tipo test)
+assets/         style.css, app.js (modo oscuro, tamaño de letra A−/A+ y
+                «continuar donde lo dejé»), quiz.js (ejercicios tipo test) y
+                buscador.js (buscador de temas de la portada, índice generado)
 s1/ s2/         index de año + 11 temas (11 páginas cada uno) + images/ (iconos)
 s3/             index de año + 9 temas (10 páginas; 11 en los 3 nuevos) + images/ (iconos)
 s4/ s5/         selector de opción (4 o 6 periodos) + 4-periodos/ y 6-periodos/
