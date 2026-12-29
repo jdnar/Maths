@@ -7,15 +7,15 @@ diagramas, en S1, S2, los temas nuevos de S3 y los temas añadidos tras la
 auditoría frente a los syllabus oficiales). Cada tema tiene 10 u 11 páginas
 y diagramas SVG.
 En **S4 y S5** hay dos opciones, **4 periodos** (estándar) y **6 periodos** (avanzada),
-y en **S6 y S7** tres: **3 periodos**, **5 periodos** y **Matemáticas profundas**
+y en **S6 y S7** tres: **3 periodos**, **5 periodos** y **Matemáticas avanzadas**
 (Further Mathematics). En total, 130 temas, alineados con los syllabus oficiales
-de Matemáticas de las Escuelas Europeas (S1–S3, S4–S5 4p/6p y S6–S7 3p/5p/profundas),
+de Matemáticas de las Escuelas Europeas (S1–S3, S4–S5 4p/6p y S6–S7 3p/5p/avanzadas),
 incluidas secciones de refuerzo dentro de temas existentes tras dos auditorías
 bloque a bloque frente a los syllabus (25 temas reforzados y 76 secciones más
 en la re-auditoría). Las partes opcionales de los syllabus están incluidas como
 secciones «Extra (opcional)» dentro de los temas afines (72 secciones: actividades
 sugeridas, ampliación e historia en S1–S5, y los temas opcionales de Matemáticas
-profundas S7 resumidos en los temas cercanos; cónicas y series ya son temas
+avanzadas S7 resumidos en los temas cercanos; cónicas y series ya son temas
 completos). Una verificación final independiente de los seis syllabus añadió
 50 secciones más (refuerzos y Extras) con los últimos huecos parciales y
 actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.410 ejercicios tipo test y 1.119 archivos SVG. Dos revisiones totales posteriores de los
@@ -42,7 +42,7 @@ de la lista oficial de la EEB3 (sección española, serie Operación Mundo:
 6.º de Primaria, 1.º, 2.º y 3.º de ESO, 4.º de ESO Académicas y
 1.º y 2.º de Bachillerato; las opciones sin libro en la lista —S4/S5 de
 4 periodos y S6/S7 de 3 periodos— remiten orientativamente al libro del
-curso equivalente; Matemáticas profundas de S6 y S7 tampoco tienen libro
+curso equivalente; Matemáticas avanzadas de S6 y S7 tampoco tienen libro
 en la lista y remiten orientativamente al del curso equivalente) dentro
 del tema, en su página «Empieza aquí», nunca en
 los index de año; la correspondencia es aproximada y los temas sin
@@ -148,16 +148,16 @@ equivalente en ese curso lo indican.
 | S6 · 5 periodos | [Funciones exponenciales y logarítmicas](s6/5-periodos/funciones-exponenciales-logaritmos/) | 11 | paridad, composición, inversa y transformaciones |
 | S6 · 5 periodos | [Geometría vectorial del plano](s6/5-periodos/geometria-vectorial-plano/) | 11 | rectas, circunferencias y distancia punto-recta |
 | S6 · 5 periodos | [Combinatoria y probabilidad](s6/5-periodos/combinatoria-probabilidad/) | 11 | Pascal, binomio de Newton, sigma y Bayes |
-| S6 · Matemáticas profundas | [Matrices y sistemas](s6/matematicas-profundas/matrices/) | 10 | operaciones, inversa y sistemas |
-| S6 · Matemáticas profundas | [Inducción matemática](s6/matematicas-profundas/induccion/) | 10 | principio de inducción y demostraciones |
-| S6 · Matemáticas profundas | [Complejos en forma polar](s6/matematicas-profundas/complejos-polar/) | 10 | módulo, argumento y De Moivre |
-| S6 · Matemáticas profundas | [Series y convergencia](s6/matematicas-profundas/series/) | 10 | series geométricas y criterios idea |
-| S6 · Matemáticas profundas | [Cónicas](s6/matematicas-profundas/conicas/) | 10 | elipse, parábola e hipérbola |
-| S6 · Matemáticas profundas | [Ecuaciones diferenciales](s6/matematicas-profundas/ecuaciones-diferenciales/) | 10 | primer orden y variables separables |
-| S6 · Matemáticas profundas | [Fundamentos: lógica y demostración](s6/matematicas-profundas/fundamentos-logica-demostracion/) | 11 | De Morgan, cuantificadores, contraposición y palomar |
-| S6 · Matemáticas profundas | [Aritmética y congruencias](s6/matematicas-profundas/aritmetica-congruencias/) | 11 | Euclides, Bézout, Fermat y RSA como contexto |
-| S6 · Matemáticas profundas | [Espacios vectoriales](s6/matematicas-profundas/espacios-vectoriales/) | 11 | subespacios, base, dimensión y rango |
-| S6 · Matemáticas profundas | [Teoremas del análisis](s6/matematicas-profundas/teoremas-analisis/) | 11 | valor intermedio, Rolle, valor medio y punto fijo |
+| S6 · Matemáticas avanzadas | [Matrices y sistemas](s6/matematicas-profundas/matrices/) | 10 | operaciones, inversa y sistemas |
+| S6 · Matemáticas avanzadas | [Inducción matemática](s6/matematicas-profundas/induccion/) | 10 | principio de inducción y demostraciones |
+| S6 · Matemáticas avanzadas | [Complejos en forma polar](s6/matematicas-profundas/complejos-polar/) | 10 | módulo, argumento y De Moivre |
+| S6 · Matemáticas avanzadas | [Series y convergencia](s6/matematicas-profundas/series/) | 10 | series geométricas y criterios idea |
+| S6 · Matemáticas avanzadas | [Cónicas](s6/matematicas-profundas/conicas/) | 10 | elipse, parábola e hipérbola |
+| S6 · Matemáticas avanzadas | [Ecuaciones diferenciales](s6/matematicas-profundas/ecuaciones-diferenciales/) | 10 | primer orden y variables separables |
+| S6 · Matemáticas avanzadas | [Fundamentos: lógica y demostración](s6/matematicas-profundas/fundamentos-logica-demostracion/) | 11 | De Morgan, cuantificadores, contraposición y palomar |
+| S6 · Matemáticas avanzadas | [Aritmética y congruencias](s6/matematicas-profundas/aritmetica-congruencias/) | 11 | Euclides, Bézout, Fermat y RSA como contexto |
+| S6 · Matemáticas avanzadas | [Espacios vectoriales](s6/matematicas-profundas/espacios-vectoriales/) | 11 | subespacios, base, dimensión y rango |
+| S6 · Matemáticas avanzadas | [Teoremas del análisis](s6/matematicas-profundas/teoremas-analisis/) | 11 | valor intermedio, Rolle, valor medio y punto fijo |
 | S7 · 3 periodos | [Exponenciales y logaritmos](s7/3-periodos/exponenciales-logaritmos/) | 10 | ecuaciones y crecimiento |
 | S7 · 3 periodos | [Derivadas y optimización](s7/3-periodos/derivadas-optimizacion/) | 10 | máximos, mínimos y problemas |
 | S7 · 3 periodos | [Integrales y áreas](s7/3-periodos/integrales-areas/) | 10 | primitivas y área bajo la curva |
@@ -173,15 +173,15 @@ equivalente en ese curso lo indican.
 | S7 · 5 periodos | [Sucesiones, series y límites](s7/5-periodos/sucesiones-series/) | 10 | convergencia y series geométricas |
 | S7 · 5 periodos | [Estadística bidimensional](s7/5-periodos/estadistica-bidimensional/) | 11 | Pearson, mínimos cuadrados, otros modelos y atípicos |
 | S7 · 5 periodos | [Estudio de funciones y límites](s7/5-periodos/estudio-funciones-limites/) | 11 | indeterminaciones y asíntotas oblicuas |
-| S7 · Matemáticas profundas | [Matrices y determinantes](s7/matematicas-profundas/matrices-determinantes/) | 10 | determinantes, inversa y sistemas |
-| S7 · Matemáticas profundas | [Espacios vectoriales](s7/matematicas-profundas/espacios-vectoriales/) | 10 | independencia, base y dimensión |
-| S7 · Matemáticas profundas | [Series: criterios de convergencia](s7/matematicas-profundas/series-convergencia/) | 10 | comparación, cociente y alternadas |
-| S7 · Matemáticas profundas | [Ecuaciones diferenciales avanzadas](s7/matematicas-profundas/ecuaciones-diferenciales/) | 10 | segundo orden y oscilaciones |
-| S7 · Matemáticas profundas | [Geometría: cónicas y lugares](s7/matematicas-profundas/conicas/) | 10 | focos y lugares geométricos |
-| S7 · Matemáticas profundas | [Combinatoria y probabilidad avanzada](s7/matematicas-profundas/combinatoria-probabilidad/) | 10 | binomio de Newton y Bayes |
-| S7 · Matemáticas profundas | [Aplicaciones lineales](s7/matematicas-profundas/aplicaciones-lineales/) | 11 | núcleo, imagen, matriz en bases y cambio de base |
-| S7 · Matemáticas profundas | [Taylor y Maclaurin](s7/matematicas-profundas/taylor-maclaurin/) | 11 | resto de Lagrange y de Peano |
-| S7 · Matemáticas profundas | [Integración avanzada](s7/matematicas-profundas/integracion-avanzada/) | 11 | racionales P/Q, fórmulas recursivas y trigonométricas inversas |
+| S7 · Matemáticas avanzadas | [Matrices y determinantes](s7/matematicas-profundas/matrices-determinantes/) | 10 | determinantes, inversa y sistemas |
+| S7 · Matemáticas avanzadas | [Espacios vectoriales](s7/matematicas-profundas/espacios-vectoriales/) | 10 | independencia, base y dimensión |
+| S7 · Matemáticas avanzadas | [Series: criterios de convergencia](s7/matematicas-profundas/series-convergencia/) | 10 | comparación, cociente y alternadas |
+| S7 · Matemáticas avanzadas | [Ecuaciones diferenciales avanzadas](s7/matematicas-profundas/ecuaciones-diferenciales/) | 10 | segundo orden y oscilaciones |
+| S7 · Matemáticas avanzadas | [Geometría: cónicas y lugares](s7/matematicas-profundas/conicas/) | 10 | focos y lugares geométricos |
+| S7 · Matemáticas avanzadas | [Combinatoria y probabilidad avanzada](s7/matematicas-profundas/combinatoria-probabilidad/) | 10 | binomio de Newton y Bayes |
+| S7 · Matemáticas avanzadas | [Aplicaciones lineales](s7/matematicas-profundas/aplicaciones-lineales/) | 11 | núcleo, imagen, matriz en bases y cambio de base |
+| S7 · Matemáticas avanzadas | [Taylor y Maclaurin](s7/matematicas-profundas/taylor-maclaurin/) | 11 | resto de Lagrange y de Peano |
+| S7 · Matemáticas avanzadas | [Integración avanzada](s7/matematicas-profundas/integracion-avanzada/) | 11 | racionales P/Q, fórmulas recursivas y trigonométricas inversas |
 
 ## Estructura
 
@@ -206,7 +206,7 @@ assets/         style.css, app.js (modo oscuro, tamaño de letra A−/A+,
 s1/ s2/         index de año + 11 temas (11 páginas cada uno) + images/ (iconos)
 s3/             index de año + 9 temas (10 páginas; 11 en los 3 nuevos) + images/ (iconos)
 s4/ s5/         selector de opción (4 o 6 periodos) + 4-periodos/ y 6-periodos/
-s6/ s7/         selector de opción (3 o 5 periodos o Matemáticas profundas)
+s6/ s7/         selector de opción (3 o 5 periodos o Matemáticas avanzadas)
                 + 3-periodos/, 5-periodos/ y matematicas-profundas/
                 con sus temas por opción + images/ (iconos)
 ```

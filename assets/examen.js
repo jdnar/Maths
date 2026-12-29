@@ -10,9 +10,9 @@
     s4: [['4-periodos', '4 periodos'], ['6-periodos', '6 periodos']],
     s5: [['4-periodos', '4 periodos'], ['6-periodos', '6 periodos']],
     s6: [['3-periodos', '3 periodos'], ['5-periodos', '5 periodos'],
-         ['matematicas-profundas', 'Matemáticas profundas']],
+         ['matematicas-profundas', 'Matemáticas avanzadas']],
     s7: [['3-periodos', '3 periodos'], ['5-periodos', '5 periodos'],
-         ['matematicas-profundas', 'Matemáticas profundas']]
+         ['matematicas-profundas', 'Matemáticas avanzadas']]
   };
 
   function ambitoDe(anio, opcion) { return opcion ? anio + '/' + opcion : anio; }
