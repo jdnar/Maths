@@ -28,7 +28,11 @@ tipo test y 1.119 archivos SVG. El progreso se guarda en el navegador
 (localStorage, sin cuentas): cada ejercicio acertado queda marcado
 «Hecho ✓», con indicador de ejercicios hechos por tema y resumen en la
 portada, y el modo examen (`examen.html`) genera exámenes aleatorios de
-5, 10 o 20 preguntas por año/opción o tema, con nota y revisión. S7 está orientado
+5, 10 o 20 preguntas por año/opción o tema, con nota y revisión. Los
+ejercicios fallados en los temas o en el examen se guardan también en el
+navegador y se pueden repasar de 10 en 10 en `repaso.html` («Repaso de
+fallos (N)» en la portada, primero los más repetidos; al acertar uno sale
+de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
@@ -183,17 +187,22 @@ equivalente en ese curso lo indican.
 
 ```
 index.html      portada con botones por año, buscador de temas, enlace
-                «Continuar» a la última página visitada, enlace discreto al
-                modo examen y resumen/reinicio del progreso (localStorage)
+                «Continuar» a la última página visitada, enlaces discretos
+                al modo examen y al repaso de fallos (solo si hay fallos) y
+                resumen/reinicio del progreso (localStorage)
 examen.html     modo examen: preguntas aleatorias por año/opción o tema,
                 nota y revisión con explicaciones
+repaso.html     repaso de fallos: sesiones de hasta 10 ejercicios fallados
+                (primero los más repetidos), con explicación y enlace al
+                tema; vaciar la lista con confirmación
 .nojekyll       sirve los archivos tal cual en GitHub Pages
 assets/         style.css, app.js (modo oscuro, tamaño de letra A−/A+,
-                «continuar donde lo dejé» y progreso guardado), quiz.js
-                (ejercicios tipo test y marca «Hecho ✓»), buscador.js
-                (buscador de temas de la portada, índice generado),
-                examen.js (modo examen) y examen-banco.js (banco de
-                preguntas generado desde los ejercicios reales)
+                «continuar donde lo dejé», progreso guardado y fallos
+                guardados), quiz.js (ejercicios tipo test, marca
+                «Hecho ✓» y registro de fallos), buscador.js (buscador de
+                temas de la portada, índice generado), examen.js (modo
+                examen), repaso.js (repaso de fallos) y examen-banco.js
+                (banco de preguntas generado desde los ejercicios reales)
 s1/ s2/         index de año + 11 temas (11 páginas cada uno) + images/ (iconos)
 s3/             index de año + 9 temas (10 páginas; 11 en los 3 nuevos) + images/ (iconos)
 s4/ s5/         selector de opción (4 o 6 periodos) + 4-periodos/ y 6-periodos/

@@ -187,6 +187,14 @@
     var item = examen.preguntas[examen.actual];
     if (item.elegida !== null) return;
     item.elegida = j;
+    /* repaso:examen-inicio */
+    if (window.MathsFallos) {
+      var claveRepaso = EXAMEN_TEMAS[item.pregunta[0]][0] + '/'
+        + item.pregunta[1] + '#' + item.pregunta[2];
+      if (item.opciones[j].correcta) window.MathsFallos.retirar(claveRepaso);
+      else window.MathsFallos.registrar(claveRepaso);
+    }
+    /* repaso:examen-fin */
     var botones = Array.prototype.slice.call(
       opcionesEl.querySelectorAll('.quiz-opt'));
     botones.forEach(function (btn, k) {

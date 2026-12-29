@@ -287,3 +287,16 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 .respuesta-mal { color: #cf222e; font-weight: 700; }
 @media print { .examen-acciones, .examen-config { display: none !important; } }
 /* progreso-examen:fin */
+
+/* repaso:inicio — repaso de fallos (make_repaso_fallos.py) */
+.repaso-enlace { max-width: 560px; margin: 14px auto 0; padding: 0 24px;
+  text-align: center; }
+.repaso-enlace a { font-weight: 600; }
+.repaso-enlace[hidden], .repaso-seccion[hidden],
+.repaso-explicacion[hidden], .repaso-acciones [hidden] { display: none; }
+.repaso-estado { color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+.repaso-tema-enlace { margin-top: 12px; }
+.repaso-tema-enlace a { font-weight: 600; }
+.repaso-resumen { color: var(--muted); }
+@media print { .repaso-acciones { display: none !important; } }
+/* repaso:fin */

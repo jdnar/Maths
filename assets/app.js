@@ -320,3 +320,105 @@
   actualizar();
 })();
 /* progreso:fin */
+
+/* repaso:inicio — repaso de fallos en localStorage (make_repaso_fallos.py) */
+(function () {
+  var CLAVE = 'maths-fallos';
+  var CLAVE_RE = /^s[1-7]\/[A-Za-z0-9._\/-]+\.html#\d+$/;
+
+  function valida(clave) {
+    return typeof clave === 'string' && CLAVE_RE.test(clave)
+      && clave.indexOf('..') === -1;
+  }
+  function leer() {
+    try {
+      var d = JSON.parse(localStorage.getItem(CLAVE) || '{}');
+      return (d && typeof d === 'object' && !Array.isArray(d)) ? d : {};
+    } catch (e) { return {}; }
+  }
+  function guardar(d) {
+    try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) {}
+  }
+  function normalizar(valor) {
+    var v = (valor && typeof valor === 'object') ? valor : {};
+    var fallos = parseInt(v.fallos, 10);
+    return {
+      fecha: typeof v.fecha === 'string' ? v.fecha : '',
+      ultimo: typeof v.ultimo === 'string' ? v.ultimo : (v.fecha || ''),
+      fallos: (fallos >= 1) ? fallos : 1
+    };
+  }
+  /* Primero los más repetidos; a igual número, los más antiguos
+     (fecha del primer fallo) y, en último término, por clave. */
+  function lista() {
+    var d = leer(), salida = [], k;
+    for (k in d) {
+      if (Object.prototype.hasOwnProperty.call(d, k) && valida(k)) {
+        var v = normalizar(d[k]);
+        salida.push({ clave: k, fecha: v.fecha, ultimo: v.ultimo,
+                      fallos: v.fallos });
+      }
+    }
+    salida.sort(function (a, b) {
+      if (b.fallos !== a.fallos) return b.fallos - a.fallos;
+      if (a.fecha !== b.fecha) return a.fecha < b.fecha ? -1 : 1;
+      return a.clave < b.clave ? -1 : (a.clave > b.clave ? 1 : 0);
+    });
+    return salida;
+  }
+  function actualizar() {
+    var enlace = document.getElementById('repaso-enlace');
+    if (!enlace) return;
+    var n = lista().length;
+    if (n === 0) {
+      enlace.hidden = true;
+      return;
+    }
+    var a = enlace.querySelector('a');
+    if (a) a.textContent = 'Repaso de fallos (' + n + ')';
+    enlace.hidden = false;
+  }
+
+  window.MathsFallos = {
+    registrar: function (clave, cuando) {
+      if (!valida(clave)) return;
+      var ahora = cuando ? new Date(cuando).toISOString()
+                         : new Date().toISOString();
+      var d = leer();
+      if (d[clave]) {
+        var v = normalizar(d[clave]);
+        v.fallos += 1;
+        v.ultimo = ahora;
+        if (!v.fecha) v.fecha = ahora;
+        d[clave] = v;
+      } else {
+        d[clave] = { fecha: ahora, ultimo: ahora, fallos: 1 };
+      }
+      guardar(d);
+      actualizar();
+    },
+    retirar: function (clave) {
+      if (!valida(clave)) return;
+      var d = leer();
+      if (Object.prototype.hasOwnProperty.call(d, clave)) {
+        delete d[clave];
+        guardar(d);
+      }
+      actualizar();
+    },
+    contiene: function (clave) {
+      return valida(clave)
+        && Object.prototype.hasOwnProperty.call(leer(), clave);
+    },
+    total: function () { return lista().length; },
+    lista: lista,
+    vaciar: function () {
+      try { localStorage.removeItem(CLAVE); } catch (e) {}
+      actualizar();
+    },
+    actualizar: actualizar
+  };
+
+  actualizar();
+})();
+/* repaso:fin */

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repaso de fallos — Maths</title>
+<meta name="description" content="Maths — repaso de fallos: vuelve a intentar los ejercicios que fallaste, de 10 en 10.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Maths</a><span class="spacer"></span><button id="themebtn" class="iconbtn" type="button" aria-label="Cambiar modo oscuro">☾ Oscuro</button></header>
+<main class="examen-wrap">
+<h1>Repaso de fallos</h1>
+<p class="lead">Los ejercicios que falles en los temas o en el modo examen se guardan solo en este navegador. Aquí puedes volver a intentarlos, de 10 en 10 y primero los que más veces has fallado: al acertar uno sale de la lista y cuenta para tu progreso.</p>
+<noscript><p>El repaso de fallos necesita JavaScript activado.</p></noscript>
+
+<section id="repaso-intro" class="repaso-seccion" aria-labelledby="repaso-intro-titulo">
+<h2 id="repaso-intro-titulo" tabindex="-1">Tus fallos guardados</h2>
+<p id="repaso-resumen" class="repaso-resumen" aria-live="polite"></p>
+<div class="examen-acciones repaso-acciones">
+<button type="button" class="btn" id="btn-empezar-repaso" hidden>Empezar repaso</button>
+<button type="button" class="btn btn-secundario" id="btn-vaciar-repaso" hidden>Vaciar lista de fallos</button>
+<a class="btn btn-secundario" href="index.html">Volver a la portada</a>
+</div>
+</section>
+
+<section id="repaso-juego" class="repaso-seccion" aria-labelledby="repaso-enunciado" hidden>
+<p class="repaso-estado" id="repaso-estado"></p>
+<span class="progreso-barra" id="repaso-barra" role="progressbar" aria-label="Avance del repaso" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><span class="progreso-relleno" id="repaso-relleno"></span></span>
+<div class="quiz">
+<p class="quiz-q" id="repaso-enunciado" tabindex="-1"></p>
+<div class="quiz-options" id="repaso-opciones"></div>
+<p class="quiz-feedback" id="repaso-feedback" aria-live="polite" tabindex="-1"></p>
+<div class="quiz-explain repaso-explicacion" id="repaso-explicacion" hidden></div>
+<p class="repaso-tema-enlace"><a id="repaso-tema-enlace" href="index.html">Ir al tema →</a></p>
+</div>
+<div class="examen-acciones repaso-acciones">
+<button type="button" class="btn" id="btn-siguiente-repaso" hidden>Siguiente pregunta</button>
+<button type="button" class="btn btn-secundario" id="btn-saltar-repaso">Saltar esta pregunta</button>
+<a class="btn btn-secundario" href="index.html">Volver a la portada</a>
+</div>
+</section>
+
+<section id="repaso-final" class="repaso-seccion" aria-labelledby="repaso-final-titulo" hidden>
+<h2 id="repaso-final-titulo" tabindex="-1">Fin de la sesión</h2>
+<p id="repaso-final-detalle" aria-live="polite"></p>
+<div class="examen-acciones repaso-acciones">
+<button type="button" class="btn" id="btn-seguir-repaso" hidden>Seguir repasando</button>
+<button type="button" class="btn btn-secundario" id="btn-vaciar-repaso-final" hidden>Vaciar lista de fallos</button>
+<a class="btn btn-secundario" href="index.html">Volver a la portada</a>
+</div>
+</section>
+</main>
+<script src="assets/app.js"></script>
+<script src="assets/examen-banco.js"></script>
+<script src="assets/examen.js"></script>
+<script src="assets/repaso.js"></script>
+</body>
+</html>

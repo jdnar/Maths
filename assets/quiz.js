@@ -89,3 +89,37 @@
   }
 })();
 /* progreso:fin */
+
+/* repaso:inicio — guardar fallos y retirarlos al acertar (make_repaso_fallos.py) */
+(function () {
+  function init() {
+    if (!window.MathsFallos || !window.MathsProgreso) return;
+    var ruta = window.MathsProgreso.rutaActual();
+    if (!ruta) return;
+    Array.prototype.slice.call(document.querySelectorAll('[data-quiz]'))
+      .forEach(function (quiz, i) {
+        var clave = ruta + '#' + i;
+        var contado = false, resuelto = false, pulsados = [];
+        Array.prototype.slice.call(quiz.querySelectorAll('.quiz-opt'))
+          .forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              if (resuelto || pulsados.indexOf(btn) !== -1) return;
+              pulsados.push(btn);
+              if (btn.getAttribute('data-correct') === 'true') {
+                resuelto = true;
+                window.MathsFallos.retirar(clave);
+              } else if (!contado) {
+                contado = true;
+                window.MathsFallos.registrar(clave);
+              }
+            });
+          });
+      });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+/* repaso:fin */
