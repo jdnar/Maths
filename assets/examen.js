@@ -131,6 +131,87 @@
   });
   rellenarOpciones();
   rellenarTemas();
+  /* prebac:inicio — Repaso Pre-Bac S7 (make_prebac.py): con ?prebac=1
+     preselecciona el ámbito S7 (opción pedida o todas), 20 preguntas y
+     el temporizador de 30 minutos; sin el parámetro no cambia nada. */
+  (function () {
+    var params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch (e) { return; }
+    if (params.get('prebac') !== '1') return;
+    var opcion = params.get('opcion') || 'todas';
+    var nombres = {
+      '3-periodos': '3 periodos',
+      '5-periodos': '5 periodos',
+      'matematicas-profundas': 'Matemáticas avanzadas',
+      'todas': 'todas las opciones'
+    };
+    if (!nombres[opcion]) opcion = 'todas';
+    selAnio.value = 's7';
+    rellenarOpciones();
+    if (opcion === 'todas') {
+      /* Valor vacío: ambitoActual() queda «s7» y el pool es todo S7. */
+      var todas = document.createElement('option');
+      todas.value = '';
+      todas.textContent = 'Todas las opciones S7';
+      selOpcion.appendChild(todas);
+      selOpcion.value = '';
+    } else {
+      selOpcion.value = opcion;
+    }
+    rellenarTemas();
+    if (opcion === 'todas') {
+      /* Con las tres opciones juntas, etiqueta cada tema con su opción
+         para distinguir los nombres repetidos entre opciones. */
+      var etiquetas = {};
+      EXAMEN_TEMAS.forEach(function (t) { etiquetas[t[0]] = t[1]; });
+      Array.prototype.forEach.call(selTema.options, function (o) {
+        if (etiquetas[o.value]) {
+          o.textContent = etiquetas[o.value].replace(/^S7 · /, '');
+        }
+      });
+    }
+    var radios = document.querySelectorAll('input[name="num-preguntas"]');
+    Array.prototype.forEach.call(radios, function (r) {
+      r.checked = r.value === '20';
+    });
+    chkTemporizador.checked = true;
+    selMinutos.disabled = false;
+    selMinutos.value = '30';
+    var titulo = document.querySelector('.examen-wrap h1');
+    var estadoPrebac = document.getElementById('prebac-estado');
+    function etiquetar() {
+      var enS7 = selAnio.value === 's7';
+      if (titulo) {
+        titulo.textContent = enS7 ? 'Repaso Pre-Bac S7' : 'Modo examen';
+      }
+      document.title = enS7 ? 'Repaso Pre-Bac S7 — Maths'
+        : 'Modo examen — Maths';
+      if (estadoPrebac) {
+        estadoPrebac.textContent = enS7
+          ? 'Ámbito preseleccionado: S7 · '
+            + (nombres[selOpcion.value || 'todas'] || selOpcion.value)
+            + '. Solo preguntas S7 ya publicadas; temporizador activado '
+            + '(30 minutos, editable). Pulsa «Empezar examen».'
+          : 'Has cambiado el ámbito fuera de S7: esto ya es el modo '
+            + 'examen normal.';
+      }
+      var enlaces = document.querySelectorAll('[data-prebac-opcion]');
+      Array.prototype.forEach.call(enlaces, function (a) {
+        var activa = enS7
+          && a.getAttribute('data-prebac-opcion')
+            === (selOpcion.value || 'todas');
+        a.classList.toggle('prebac-activa', activa);
+        if (activa) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    }
+    selAnio.addEventListener('change', etiquetar);
+    selOpcion.addEventListener('change', etiquetar);
+    etiquetar();
+  })();
+  /* prebac:fin */
 
   var examen = null;
 

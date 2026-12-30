@@ -35,6 +35,10 @@ fallos (N)» en la portada, primero los más repetidos; al acertar uno sale
 de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
+<!-- prebac:inicio -->
+El **Repaso Pre-Bac S7** (`examen.html?prebac=1`, enlazado desde la portada, el índice de S7 y la página de examen) es práctica cronometrada en el modo examen solo con las 820 preguntas S7 ya publicadas (3 periodos: 188, 5 periodos: 267, Matemáticas avanzadas: 365; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
+<!-- prebac:fin -->
+
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
 
 En S1–S7 cada tema indica su equivalente orientativo en los libros de Anaya
