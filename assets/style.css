@@ -316,3 +316,45 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 .prebac-estado:empty { display: none; }
 @media print { .prebac-seccion { display: none !important; } }
 /* prebac:fin */
+
+/* tablet:inicio */
+/* Anchos de tableta (iPad): solo layout y zonas táctiles, diseño
+   intacto. Vertical 768-834px usa la barra lateral desplegable
+   (regla <=900px); horizontal 1024-1180px la mantiene, estrechada
+   abajo. */
+p, li, td, th, .quiz-opt { overflow-wrap: break-word; }
+code { overflow-wrap: anywhere; }
+img, svg, video, iframe { max-width: 100%; }
+pre.codeblock { overflow-x: auto; padding: 14px 16px; }
+@media (hover: none) and (pointer: coarse) {
+  /* Sin hover al tacto: botón de copiar código visible y tocable. */
+  .codeblock .copy { opacity: 1; min-height: 36px; padding: 8px 12px; }
+}
+@media (max-width: 1180px) {
+  html { scroll-padding-top: 81px; }
+  .iconbtn { min-width: 44px; min-height: 44px; padding: 10px 14px; }
+  .topbar .brand { display: inline-flex; align-items: center; min-height: 44px; }
+  .sidebar { top: 65px; height: calc(100vh - 65px); }
+  .sidebar li a { min-height: 44px; align-items: center; padding-top: 8px; padding-bottom: 8px; }
+  .sidebar li.group details > summary { padding-top: 11px; padding-bottom: 11px; }
+  .sidebar .back, .hero .back-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .onpage a { display: inline-flex; align-items: center; min-height: 44px; }
+  .resultados a { min-height: 44px; align-items: center; }
+  .continuar a, .examen-enlace a, .repaso-enlace a, .prebac-enlace a {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; }
+  .progreso-reiniciar { min-height: 44px; padding: 8px 14px; }
+  .examen-opciones-radio label, .examen-temporizador label {
+    display: inline-flex; align-items: center; min-height: 44px; gap: 8px; padding: 0 6px; }
+  .examen-config select { min-height: 44px; }
+  .examen-opciones-radio input, .examen-temporizador input[type="checkbox"] {
+    width: 20px; height: 20px; flex: 0 0 auto; }
+  .quiz-opt, .pager a { min-height: 44px; }
+  details.solucion summary { padding-top: 10px; padding-bottom: 10px; }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  /* Tableta horizontal: barra lateral más estrecha y relleno menor
+     para que el artículo (y las 4 opciones del test) quepan. */
+  :root { --side-w: 240px; }
+  .content { padding: 28px 24px 60px; }
+}
+/* tablet:fin */
