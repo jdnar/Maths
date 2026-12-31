@@ -36,7 +36,7 @@ de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 <!-- prebac:inicio -->
-El **Repaso Pre-Bac S7** (`examen.html?prebac=1`, enlazado desde la portada, el índice de S7 y la página de examen) es práctica cronometrada en el modo examen solo con las 829 preguntas S7 ya publicadas (3 periodos: 191, 5 periodos: 273, Matemáticas avanzadas: 365; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
+El **Repaso Pre-Bac S7** (`examen.html?prebac=1`, con botón «Pre-Bac» junto a S7 en la portada y enlazado también desde el índice de S7 y la página de examen) es práctica cronometrada en el modo examen solo con las 829 preguntas S7 ya publicadas (3 periodos: 191, 5 periodos: 273, Matemáticas avanzadas: 365; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
 <!-- prebac:fin -->
 
 <!-- bacmath:readme -->
@@ -193,10 +193,11 @@ equivalente en ese curso lo indican.
 ## Estructura
 
 ```
-index.html      portada con botones por año, buscador de temas, enlace
-                «Continuar» a la última página visitada, enlaces discretos
-                al modo examen y al repaso de fallos (solo si hay fallos) y
-                resumen/reinicio del progreso (localStorage)
+index.html      portada con botones por año y botón «Pre-Bac» junto a S7,
+                buscador de temas, enlace «Continuar» a la última página
+                visitada, enlaces discretos al modo examen y al repaso de
+                fallos (solo si hay fallos) y resumen/reinicio del progreso
+                (localStorage)
 examen.html     modo examen: preguntas aleatorias por año/opción o tema,
                 nota y revisión con explicaciones
 repaso.html     repaso de fallos: sesiones de hasta 10 ejercicios fallados
