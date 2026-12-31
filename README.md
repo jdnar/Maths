@@ -40,7 +40,7 @@ El **Repaso Pre-Bac S7** (`examen.html?prebac=1`) y el **BAC S7 — Examen final
 <!-- prebac:fin -->
 
 <!-- bacmath:readme -->
-Los ejercicios de S4 a S7 llevan etiqueta **Part A** (sin calculadora) o **Part B** (con calculadora), filtrable en el modo examen, con comandos de GeoGebra y TI-Nspire en las explicaciones Part B de S6/S7 donde es natural. Cada ejercicio tiene botón «Pista» y, tras acertar, enlace «Otra parecida». El progreso por tema se resume en estados de dominio (Sin empezar, Intentado, Familiar, Competente, Dominado) con un «Siguiente paso» en la portada, y el examen ofrece una serie corta de 5 preguntas de un tema. Se añadieron 48 preguntas originales de formatos tipo examen (completar parámetros, cadenas de modelización, probabilidad con fracciones y comandos de calculadora).
+Los ejercicios de S4 a S7 llevan etiqueta **Part A** (sin calculadora) o **Part B** (con calculadora), filtrable en el modo examen, con comandos de TI-83/84 en las explicaciones Part B de S6/S7 donde es natural. Cada ejercicio tiene botón «Pista» y, tras acertar, enlace «Otra parecida». El progreso por tema se resume en estados de dominio (Sin empezar, Intentado, Familiar, Competente, Dominado) con un «Siguiente paso» en la portada, y el examen ofrece una serie corta de 5 preguntas de un tema. Se añadieron 48 preguntas originales de formatos tipo examen (completar parámetros, cadenas de modelización, probabilidad con fracciones y comandos de calculadora).
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
 
