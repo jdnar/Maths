@@ -301,14 +301,25 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 @media print { .repaso-acciones { display: none !important; } }
 /* repaso:fin */
 
-/* prebac:inicio — Repaso Pre-Bac S7 (make_prebac.py) */
-.prebac-enlace { max-width: 560px; margin: 14px auto 0; padding: 0 24px;
-  text-align: center; }
-.prebac-enlace a { font-weight: 600; }
-/* Botón «Pre-Bac» de portada: mismo estilo que .year-btn, con la letra
-   algo menor para que el texto quepa en la tarjeta sin partirse. */
-.prebac-btn { font-size: 2rem; letter-spacing: 0; white-space: nowrap; }
-@media (max-width: 560px) { .prebac-btn { font-size: 1.55rem; } }
+/* prebac:inicio — Pre-Bac y BAC S7 (make_prebac.py) */
+/* Dos botones grandes dentro de S7, estilo de botón de año. */
+.s7-examen-grid { max-width: 980px; margin: 10px auto 30px; padding: 0 24px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px; }
+.s7-examen-btn { display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 6px; min-height: 140px; padding: 18px;
+  border: 1px solid var(--border); border-radius: 16px;
+  background: var(--bg-soft); color: var(--text); text-decoration: none;
+  font-size: 2.6rem; font-weight: 800; letter-spacing: .02em; }
+.s7-examen-btn small { font-size: 1rem; font-weight: 600;
+  color: var(--muted); letter-spacing: 0; }
+.s7-examen-btn:hover, .s7-examen-btn:focus-visible {
+  border-color: var(--accent); }
+.bac-btn-s7 { border: 2px solid var(--accent); }
+@media (max-width: 560px) {
+  .s7-examen-grid { gap: 14px; padding: 0 16px; }
+  .s7-examen-btn { min-height: 110px; font-size: 2rem; }
+}
 .prebac-seccion { border: 1px solid var(--border); border-radius: 10px;
   background: var(--bg-soft); padding: 14px 18px; margin: 0 0 18px; }
 .prebac-seccion h2 { margin-top: 0; }

@@ -163,7 +163,7 @@
     });
   }
 /* bacmath:examen-fin */
-  /* prebac:inicio — Repaso Pre-Bac S7 (make_prebac.py): con ?prebac=1
+  /* prebac:inicio — Pre-Bac/BAC S7 (make_prebac.py): con ?prebac=1 o ?bac=1
      preselecciona el ámbito S7 (opción pedida o todas), 20 preguntas y
      el temporizador de 30 minutos; sin el parámetro no cambia nada. */
   (function () {
@@ -171,7 +171,9 @@
     try {
       params = new URLSearchParams(window.location.search);
     } catch (e) { return; }
-    if (params.get('prebac') !== '1') return;
+    var modo = params.get('bac') === '1' ? 'bac'
+      : (params.get('prebac') === '1' ? 'prebac' : null);
+    if (!modo) return;
     var opcion = params.get('opcion') || 'todas';
     var nombres = {
       '3-periodos': '3 periodos',
@@ -212,13 +214,15 @@
     selMinutos.disabled = false;
     selMinutos.value = '30';
     var titulo = document.querySelector('.examen-wrap h1');
-    var estadoPrebac = document.getElementById('prebac-estado');
+    var estadoPrebac = document.getElementById(modo + '-estado');
+    var nombreModo = modo === 'bac' ? 'BAC S7 — Examen final'
+      : 'Repaso Pre-Bac S7';
     function etiquetar() {
       var enS7 = selAnio.value === 's7';
       if (titulo) {
-        titulo.textContent = enS7 ? 'Repaso Pre-Bac S7' : 'Modo examen';
+        titulo.textContent = enS7 ? nombreModo : 'Modo examen';
       }
-      document.title = enS7 ? 'Repaso Pre-Bac S7 — Maths'
+      document.title = enS7 ? nombreModo + ' — Maths'
         : 'Modo examen — Maths';
       if (estadoPrebac) {
         estadoPrebac.textContent = enS7
@@ -229,10 +233,11 @@
           : 'Has cambiado el ámbito fuera de S7: esto ya es el modo '
             + 'examen normal.';
       }
-      var enlaces = document.querySelectorAll('[data-prebac-opcion]');
+      var enlaces = document.querySelectorAll(
+        '[data-' + modo + '-opcion]');
       Array.prototype.forEach.call(enlaces, function (a) {
         var activa = enS7
-          && a.getAttribute('data-prebac-opcion')
+          && a.getAttribute('data-' + modo + '-opcion')
             === (selOpcion.value || 'todas');
         a.classList.toggle('prebac-activa', activa);
         if (activa) a.setAttribute('aria-current', 'true');
