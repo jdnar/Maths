@@ -22,9 +22,21 @@
     });
   }
   function poolPara(ambito, temaId) {
+    /* bacmath: filtro Part A/B (S4-S7) */
+    var parte = '';
+    var radiosParte = document.querySelectorAll(
+      'input[name="parte-examen"]');
+    Array.prototype.forEach.call(radiosParte, function (r) {
+      if (r.checked) parte = r.value;
+    });
+    var anioAmbito = ambito.split('/')[0];
+    if (anioAmbito === 's1' || anioAmbito === 's2'
+        || anioAmbito === 's3') parte = '';
     return EXAMEN_PREGUNTAS.filter(function (p) {
       var id = EXAMEN_TEMAS[p[0]][0];
-      return temaId ? id === temaId : id.indexOf(ambito + '/') === 0;
+      var enAmbito = temaId ? id === temaId
+        : id.indexOf(ambito + '/') === 0;
+      return enAmbito && (!parte || p[7] === parte);
     });
   }
   function barajar(lista, rng) {
@@ -131,6 +143,26 @@
   });
   rellenarOpciones();
   rellenarTemas();
+/* bacmath:examen-inicio — filtro Part A/B y serie corta de 5 */
+  Array.prototype.forEach.call(
+    document.querySelectorAll('input[name="parte-examen"]'),
+    function (r) { r.addEventListener('change', actualizarDisponibles); });
+  var btnSerie5 = document.getElementById('btn-serie5');
+  if (btnSerie5) {
+    btnSerie5.addEventListener('click', function () {
+      if (!selTema.value) {
+        disponibles.textContent = 'Elige primero un tema para la serie '
+          + 'corta de 5 preguntas.';
+        selTema.focus();
+        return;
+      }
+      Array.prototype.forEach.call(
+        document.querySelectorAll('input[name="num-preguntas"]'),
+        function (r) { r.checked = r.value === '5'; });
+      empezar();
+    });
+  }
+/* bacmath:examen-fin */
   /* prebac:inicio — Repaso Pre-Bac S7 (make_prebac.py): con ?prebac=1
      preselecciona el ámbito S7 (opción pedida o todas), 20 preguntas y
      el temporizador de 30 minutos; sin el parámetro no cambia nada. */
@@ -243,7 +275,12 @@
     var item = examen.preguntas[examen.actual];
     var tema = EXAMEN_TEMAS[item.pregunta[0]];
     estado.textContent = 'Pregunta ' + (examen.actual + 1) + ' de '
-      + examen.preguntas.length + ' \u00B7 ' + tema[1];
+      + examen.preguntas.length + ' \u00B7 ' + tema[1]
+      + (item.pregunta[7]
+        ? ' \u00B7 Part ' + item.pregunta[7]
+          + (item.pregunta[7] === 'A' ? ' (sin calculadora)'
+             : ' (con calculadora)')
+        : '');
     barra.setAttribute('aria-valuemax', String(examen.preguntas.length));
     barra.setAttribute('aria-valuenow', String(examen.actual));
     relleno.style.width = Math.round(100 * examen.actual
@@ -396,6 +433,12 @@
       a.href = tema[2];
       a.textContent = 'Ir al tema: ' + tema[1] + ' \u2192';
       enlaceP.appendChild(a);
+      enlaceP.appendChild(document.createTextNode(' '));
+      var otra = document.createElement('a');
+      otra.className = 'otra-parecida';
+      otra.href = tema[0] + '/' + item.pregunta[1];
+      otra.textContent = 'Otra parecida \u2192';
+      enlaceP.appendChild(otra);
       div.appendChild(enlaceP);
       revision.appendChild(div);
     });

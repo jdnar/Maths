@@ -58,7 +58,7 @@
 <h3>Ejemplo resuelto paso a paso</h3>
 <ol><li>Clase A: 12 de 20 aprueban → 12/20 = 0,60 = 60 %. Clase B: 18 de 40 → 18/40 = 0,45 = 45 %. Aprueba proporcionalmente más la A.</li><li>9 de 15 = 60 % frente a 14 de 25 = 56 %: otra vez gana el absoluto menor.</li><li>En una tabla completa, las relativas suman 1 (o 100 %): si no suman, hay un error de cuenta.</li></ol>
 <div class="quiz" data-quiz>
-<p class="quiz-q"><strong>V1.</strong> 15 de 30 frente a 20 de 50: la proporción mayor es…</p>
+<p class="quiz-q"><strong>V1.</strong> 15 de 30 frente a 20 de 50: la proporción mayor es… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">20 de 50</button>
 <button type="button" class="quiz-opt" data-correct="true">15 de 30: 50 % frente a 40 %</button>
@@ -69,7 +69,7 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> 15/30 = 50 % y 20/50 = 40 %.</div>
 </div>
 <div class="quiz" data-quiz>
-<p class="quiz-q"><strong>V2.</strong> La frecuencia relativa de 7 en un total de 28 es…</p>
+<p class="quiz-q"><strong>V2.</strong> La frecuencia relativa de 7 en un total de 28 es… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">7</button>
 <button type="button" class="quiz-opt">28</button>
@@ -80,7 +80,7 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> 7/28 = 1/4 = 25 %.</div>
 </div>
 <div class="quiz" data-quiz>
-<p class="quiz-q"><strong>V3.</strong> Comparar solo absolutos entre grupos de distinto tamaño…</p>
+<p class="quiz-q"><strong>V3.</strong> Comparar solo absolutos entre grupos de distinto tamaño… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt" data-correct="true">puede invertir la conclusión</button>
 <button type="button" class="quiz-opt">es lo correcto</button>
@@ -91,7 +91,7 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> El grupo grande gana en absoluto aunque pierda en proporción.</div>
 </div>
 <div class="quiz" data-quiz>
-<p class="quiz-q"><strong>V4.</strong> Las frecuencias relativas de una tabla completa suman…</p>
+<p class="quiz-q"><strong>V4.</strong> Las frecuencias relativas de una tabla completa suman… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">el total de datos</button>
 <button type="button" class="quiz-opt">siempre 50 %</button>
@@ -102,7 +102,7 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> Son proporciones del todo.</div>
 </div>
 <div class="quiz" data-quiz>
-<p class="quiz-q"><strong>V5.</strong> 8 de 16 y 12 de 24 tienen…</p>
+<p class="quiz-q"><strong>V5.</strong> 8 de 16 y 12 de 24 tienen… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">distinta proporción</button>
 <button type="button" class="quiz-opt" data-correct="true">la misma: 50 %</button>
@@ -118,7 +118,22 @@
 <div class="callout note"><strong>Contenido del syllabus:</strong> el syllabus S4-S5 4 periodos (2019-01-D-48) pide organizar los datos en tablas de frecuencias y presentar el polígono de frecuencias acumuladas (ojiva) también con hoja de cálculo; esta sección es la práctica guiada de ese objetivo.</div>
 <p>La hoja de cálculo hace en segundos la tabla de frecuencias: <strong>CONTAR.SI</strong> (COUNTIF) cuenta cuántos datos cumplen una condición, la frecuencia acumulada es una suma corrida (cada celda suma la anterior más la frecuencia del intervalo) y la relativa es acumulada entre total. Con la columna acumulada se dibuja la <strong>ojiva</strong> y se leen mediana y cuartiles interpolando. El trabajo matemático no desaparece: hay que elegir bien los intervalos, decidir si el extremo entra o no (≤ frente a &lt;) y comprobar que la última acumulada coincide con el total de datos. Una fórmula copiada con una referencia mal fijada produce una ojiva preciosa y falsa.</p>
 <h3>Ejemplo resuelto</h3><ol><li>Datos en A2:A41. Frecuencia de [10, 20): =CONTAR.SI(A2:A41,"&gt;=10") − CONTAR.SI(A2:A41,"&gt;=20").</li><li>Acumulada: primera celda = frecuencia; siguientes = acumulada anterior + frecuencia.</li><li>Control: la última acumulada debe ser 40, el número de datos.</li></ol>
-<h3>Ejercicios de la sección</h3><div class="quiz" data-quiz><p class="quiz-q"><strong>E1.</strong> CONTAR.SI sirve para…</p><div class="quiz-options"><button type="button" class="quiz-opt">sumar datos</button><button type="button" class="quiz-opt" data-correct="true">contar datos que cumplen una condición</button><button type="button" class="quiz-opt">ordenar</button><button type="button" class="quiz-opt">dibujar</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Cuenta celdas según un criterio, ideal para frecuencias.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E2.</strong> La frecuencia acumulada de un intervalo es…</p><div class="quiz-options"><button type="button" class="quiz-opt">solo su frecuencia</button><button type="button" class="quiz-opt">el total menos su frecuencia</button><button type="button" class="quiz-opt" data-correct="true">la suma de frecuencias hasta ese intervalo</button><button type="button" class="quiz-opt">su frecuencia entre el total</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Acumular es ir sumando en orden.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E3.</strong> La última frecuencia acumulada debe coincidir con…</p><div class="quiz-options"><button type="button" class="quiz-opt">la mediana</button><button type="button" class="quiz-opt">cero</button><button type="button" class="quiz-opt">el máximo</button><button type="button" class="quiz-opt" data-correct="true">el número total de datos</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Es el control básico de la tabla.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E4.</strong> En la ojiva, la mediana se lee donde la acumulada llega a…</p><div class="quiz-options"><button type="button" class="quiz-opt">el total</button><button type="button" class="quiz-opt">cero</button><button type="button" class="quiz-opt">un cuarto del total</button><button type="button" class="quiz-opt" data-correct="true">la mitad del total</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> La mitad de los datos queda por debajo de la mediana.</div></div><div class="quiz" data-quiz><p class="quiz-q"><strong>E5.</strong> El error típico al copiar fórmulas de frecuencias es…</p><div class="quiz-options"><button type="button" class="quiz-opt">el color</button><button type="button" class="quiz-opt">ordenar los datos</button><button type="button" class="quiz-opt">usar decimales</button><button type="button" class="quiz-opt" data-correct="true">referencias que se desplazan mal</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Hay que fijar con $ el rango de datos al copiar.</div></div>
+<h3>Ejercicios de la sección</h3><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E1.</strong> CONTAR.SI sirve para… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
+<div class="quiz-options"><button type="button" class="quiz-opt">sumar datos</button><button type="button" class="quiz-opt" data-correct="true">contar datos que cumplen una condición</button><button type="button" class="quiz-opt">ordenar</button><button type="button" class="quiz-opt">dibujar</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Cuenta celdas según un criterio, ideal para frecuencias.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E2.</strong> La frecuencia acumulada de un intervalo es… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
+<div class="quiz-options"><button type="button" class="quiz-opt">solo su frecuencia</button><button type="button" class="quiz-opt">el total menos su frecuencia</button><button type="button" class="quiz-opt" data-correct="true">la suma de frecuencias hasta ese intervalo</button><button type="button" class="quiz-opt">su frecuencia entre el total</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Acumular es ir sumando en orden.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E3.</strong> La última frecuencia acumulada debe coincidir con… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
+<div class="quiz-options"><button type="button" class="quiz-opt">la mediana</button><button type="button" class="quiz-opt">cero</button><button type="button" class="quiz-opt">el máximo</button><button type="button" class="quiz-opt" data-correct="true">el número total de datos</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Es el control básico de la tabla.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E4.</strong> En la ojiva, la mediana se lee donde la acumulada llega a… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
+<div class="quiz-options"><button type="button" class="quiz-opt">el total</button><button type="button" class="quiz-opt">cero</button><button type="button" class="quiz-opt">un cuarto del total</button><button type="button" class="quiz-opt" data-correct="true">la mitad del total</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> La mitad de los datos queda por debajo de la mediana.</div>
+</div><div class="quiz" data-quiz>
+<p class="quiz-q"><strong>E5.</strong> El error típico al copiar fórmulas de frecuencias es… <span class="parte-badge parte-b">Part B · con calculadora</span></p>
+<div class="quiz-options"><button type="button" class="quiz-opt">el color</button><button type="button" class="quiz-opt">ordenar los datos</button><button type="button" class="quiz-opt">usar decimales</button><button type="button" class="quiz-opt" data-correct="true">referencias que se desplazan mal</button></div><p class="quiz-feedback" aria-live="polite"></p><div class="quiz-explain" hidden><strong>Explicación:</strong> Hay que fijar con $ el rango de datos al copiar.</div>
+</div>
 <!-- /revision:rev-s4-4p-hoja-frecuencias -->
 <div class="pager"><a class="prev" href="02-ejercicios.html" rel="prev"><small>← Anterior</small>Ejercicios</a><a class="next" href="04-mas-ejercicios.html" rel="next"><small>Siguiente →</small>Más ejercicios</a></div>
 </article>

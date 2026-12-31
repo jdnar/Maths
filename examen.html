@@ -17,12 +17,12 @@
 <!-- prebac:examen-inicio -->
 <section id="prebac-seccion" class="examen-seccion prebac-seccion" aria-labelledby="prebac-titulo">
 <h2 id="prebac-titulo">Repaso Pre-Bac S7</h2>
-<p>Práctica cronometrada solo con preguntas S7 ya publicadas de tus temas (820 en total). Elige tu opción: se preselecciona el ámbito S7, 20 preguntas y el temporizador de 30 minutos, y puedes cambiarlos antes de empezar.</p>
+<p>Práctica cronometrada solo con preguntas S7 ya publicadas de tus temas (829 en total). Elige tu opción: se preselecciona el ámbito S7, 20 preguntas y el temporizador de 30 minutos, y puedes cambiarlos antes de empezar.</p>
 <p class="prebac-opciones">
-<a class="btn btn-secundario" data-prebac-opcion="3-periodos" href="examen.html?prebac=1&amp;opcion=3-periodos">S7 · 3 periodos (188 preguntas)</a>
-<a class="btn btn-secundario" data-prebac-opcion="5-periodos" href="examen.html?prebac=1&amp;opcion=5-periodos">S7 · 5 periodos (267 preguntas)</a>
+<a class="btn btn-secundario" data-prebac-opcion="3-periodos" href="examen.html?prebac=1&amp;opcion=3-periodos">S7 · 3 periodos (191 preguntas)</a>
+<a class="btn btn-secundario" data-prebac-opcion="5-periodos" href="examen.html?prebac=1&amp;opcion=5-periodos">S7 · 5 periodos (273 preguntas)</a>
 <a class="btn btn-secundario" data-prebac-opcion="matematicas-profundas" href="examen.html?prebac=1&amp;opcion=matematicas-profundas">S7 · Matemáticas avanzadas (365 preguntas)</a>
-<a class="btn btn-secundario" data-prebac-opcion="todas" href="examen.html?prebac=1&amp;opcion=todas">S7 · Todas las opciones (820 preguntas)</a>
+<a class="btn btn-secundario" data-prebac-opcion="todas" href="examen.html?prebac=1&amp;opcion=todas">S7 · Todas las opciones (829 preguntas)</a>
 </p>
 <p id="prebac-estado" class="prebac-estado" aria-live="polite"></p>
 </section>
@@ -53,6 +53,17 @@
 </div>
 <p id="examen-disponibles" aria-live="polite"></p>
 </fieldset>
+<!-- bacmath:parte-inicio -->
+<fieldset>
+<legend>Parte (S4–S7)</legend>
+<div class="examen-opciones-radio" role="radiogroup" aria-label="Parte del examen">
+<label><input type="radio" name="parte-examen" value="" checked> Todas</label>
+<label><input type="radio" name="parte-examen" value="A"> Part A · sin calculadora</label>
+<label><input type="radio" name="parte-examen" value="B"> Part B · con calculadora</label>
+</div>
+<p>En S1–S3 no hay Part A/B: se usan todas las preguntas.</p>
+</fieldset>
+<!-- bacmath:parte-fin -->
 <fieldset>
 <legend>Número de preguntas</legend>
 <div class="examen-opciones-radio" role="radiogroup" aria-label="Número de preguntas">
@@ -78,6 +89,7 @@
 </fieldset>
 <div class="examen-acciones">
 <button type="button" class="btn" id="btn-empezar">Empezar examen</button>
+<button type="button" class="btn btn-secundario" id="btn-serie5">Serie corta: 5 de un tema</button>
 <a class="btn btn-secundario" href="index.html">Volver a la portada</a>
 </div>
 </section>

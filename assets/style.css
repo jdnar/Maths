@@ -317,6 +317,25 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 @media print { .prebac-seccion { display: none !important; } }
 /* prebac:fin */
 
+/* bacmath:inicio — Part A/B, pista, dominio y siguiente paso */
+.parte-badge { display: inline-block; font-size: .78rem; font-weight: 700;
+  border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px;
+  vertical-align: middle; white-space: nowrap; }
+.parte-a { color: var(--accent); }
+.parte-b { color: #b25e09; }
+.quiz-pista-btn { font: inherit; min-height: 44px; padding: 8px 14px;
+  margin-top: 10px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--bg); color: var(--text); cursor: pointer; }
+.quiz-pista { margin: 8px 0 0; border-left: 5px solid var(--tip-bar);
+  background: var(--tip-bg); padding: 8px 12px; border-radius: 0 8px 8px 0; }
+.otra-parecida { display: inline-flex; align-items: center; min-height: 44px;
+  margin-top: 6px; padding: 0 6px; font-weight: 600; }
+.comando-calc { display: block; margin-top: 6px; }
+.dominio-estado { font-weight: 700; }
+.siguiente-paso { text-align: center; margin: .4rem 0; }
+.siguiente-paso a { display: inline-flex; align-items: center;
+  min-height: 44px; padding: 0 6px; font-weight: 600; }
+/* bacmath:fin */
 /* tablet:inicio */
 /* Anchos de tableta (iPad): solo layout y zonas táctiles, diseño
    intacto. Vertical 768-834px usa la barra lateral desplegable

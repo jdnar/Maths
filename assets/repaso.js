@@ -107,7 +107,13 @@
     var item = sesion.items[sesion.actual];
     var tema = EXAMEN_TEMAS[item.pregunta[0]];
     estado.textContent = 'Pregunta ' + (sesion.actual + 1) + ' de '
-      + sesion.items.length + ' \u00B7 ' + tema[1] + ' \u00B7 fallado '
+      + sesion.items.length + ' \u00B7 ' + tema[1]
+      + (item.pregunta[7]
+        ? ' \u00B7 Part ' + item.pregunta[7]
+          + (item.pregunta[7] === 'A' ? ' (sin calculadora)'
+             : ' (con calculadora)')
+        : '')
+      + ' \u00B7 fallado '
       + item.fallos + (item.fallos === 1 ? ' vez' : ' veces');
     barra.setAttribute('aria-valuemax', String(sesion.items.length));
     barra.setAttribute('aria-valuenow', String(sesion.actual));
@@ -118,6 +124,8 @@
     feedbackEl.textContent = '';
     explicacionEl.innerHTML = '';
     explicacionEl.hidden = true;
+    var otraOculta = document.getElementById('repaso-otra-parecida');
+    if (otraOculta) otraOculta.hidden = true;
     temaEnlace.href = tema[2];
     temaEnlace.textContent = 'Ir al tema: ' + tema[1] + ' \u2192';
     opcionesEl.innerHTML = '';
@@ -153,6 +161,12 @@
       explicacionEl.innerHTML = '<strong>Explicación:</strong> '
         + item.pregunta[6];
       explicacionEl.hidden = false;
+      var otraParecida = document.getElementById('repaso-otra-parecida');
+      if (otraParecida) {
+        otraParecida.href = EXAMEN_TEMAS[item.pregunta[0]][0] + '/'
+          + item.pregunta[1];
+        otraParecida.hidden = false;
+      }
       window.MathsFallos.retirar(item.clave);
       if (window.MathsProgreso) window.MathsProgreso.marcar(item.clave);
       barra.setAttribute('aria-valuenow', String(sesion.actual + 1));

@@ -18,12 +18,12 @@ sugeridas, ampliación e historia en S1–S5, y los temas opcionales de Matemát
 avanzadas S7 resumidos en los temas cercanos; cónicas y series ya son temas
 completos). Una verificación final independiente de los seis syllabus añadió
 50 secciones más (refuerzos y Extras) con los últimos huecos parciales y
-actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.410 ejercicios tipo test y 1.639 archivos SVG. Dos revisiones totales posteriores de los
+actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.458 ejercicios tipo test y 1.639 archivos SVG. Dos revisiones totales posteriores de los
 syllabus y del sitio añadieron 38 y 26 secciones más y corrigieron errores
 de contenido, web y equivalencias. Una tercera revisión contra los syllabus añadió el cálculo numérico del
 error de tipo II (S7 3 periodos), re-rotuló tres secciones cuyo objetivo
 tecnológico sí es del syllabus y marcó como adelanto u opcionales los temas
-que en su año/opción no son obligatorios. En total, el sitio suma 4.410 ejercicios
+que en su año/opción no son obligatorios. En total, el sitio suma 4.458 ejercicios
 tipo test y 1.119 archivos SVG. El progreso se guarda en el navegador
 (localStorage, sin cuentas): cada ejercicio acertado queda marcado
 «Hecho ✓», con indicador de ejercicios hechos por tema y resumen en la
@@ -36,8 +36,11 @@ de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 <!-- prebac:inicio -->
-El **Repaso Pre-Bac S7** (`examen.html?prebac=1`, enlazado desde la portada, el índice de S7 y la página de examen) es práctica cronometrada en el modo examen solo con las 820 preguntas S7 ya publicadas (3 periodos: 188, 5 periodos: 267, Matemáticas avanzadas: 365; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
+El **Repaso Pre-Bac S7** (`examen.html?prebac=1`, enlazado desde la portada, el índice de S7 y la página de examen) es práctica cronometrada en el modo examen solo con las 829 preguntas S7 ya publicadas (3 periodos: 191, 5 periodos: 273, Matemáticas avanzadas: 365; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
 <!-- prebac:fin -->
+
+<!-- bacmath:readme -->
+Los ejercicios de S4 a S7 llevan etiqueta **Part A** (sin calculadora) o **Part B** (con calculadora), filtrable en el modo examen, con comandos de GeoGebra y TI-Nspire en las explicaciones Part B de S6/S7 donde es natural. Cada ejercicio tiene botón «Pista» y, tras acertar, enlace «Otra parecida». El progreso por tema se resume en estados de dominio (Sin empezar, Intentado, Familiar, Competente, Dominado) con un «Siguiente paso» en la portada, y el examen ofrece una serie corta de 5 preguntas de un tema. Se añadieron 48 preguntas originales de formatos tipo examen (completar parámetros, cadenas de modelización, probabilidad con fracciones y comandos de calculadora).
 
 Sitio publicado con GitHub Pages: https://jdnar.github.io/Maths/
 
