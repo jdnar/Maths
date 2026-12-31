@@ -351,6 +351,15 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 .siguiente-paso a { display: inline-flex; align-items: center;
   min-height: 44px; padding: 0 6px; font-weight: 600; }
 /* bacmath:fin */
+/* index-examen:inicio — modo examen dentro de cada tema (make_index_examen.py) */
+.examen-tema { margin: 14px 0 0; }
+.examen-tema a { display: flex; align-items: center; min-height: 44px;
+  padding: 8px 10px; font-weight: 600; border: 1px solid var(--border);
+  border-radius: 8px; }
+.examen-tema a:hover { border-color: var(--accent); }
+.examen-tema a:focus-visible { outline: 3px solid var(--accent);
+  outline-offset: 2px; }
+/* index-examen:fin */
 /* tablet:inicio */
 /* Anchos de tableta (iPad): solo layout y zonas táctiles, diseño
    intacto. Vertical 768-834px usa la barra lateral desplegable

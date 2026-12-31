@@ -193,13 +193,16 @@ equivalente en ese curso lo indican.
 ## Estructura
 
 ```
-index.html      portada con botones por año S1–S7,
-                buscador de temas, enlace «Continuar» a la última página
-                visitada, enlaces discretos al modo examen y al repaso de
-                fallos (solo si hay fallos) y resumen/reinicio del progreso
-                (localStorage)
+index.html      portada con botones por año S1–S7 y, debajo de ellos,
+                enlace «Continuar» a la última página visitada, buscador
+                de temas, resumen/reinicio del progreso (localStorage),
+                enlace discreto al repaso de fallos (solo si hay fallos)
+                y «Siguiente paso»; sin acceso al modo examen
 examen.html     modo examen: preguntas aleatorias por año/opción o tema,
-                nota y revisión con explicaciones
+                nota y revisión con explicaciones; se entra desde el
+                enlace «Modo examen» de la barra lateral de cada tema
+                (examen.html?tema=..., con el tema preseleccionado) y,
+                en S7, desde los botones Pre-Bac/BAC
 repaso.html     repaso de fallos: sesiones de hasta 10 ejercicios fallados
                 (primero los más repetidos), con explicación y enlace al
                 tema; vaciar la lista con confirmación

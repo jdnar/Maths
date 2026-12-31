@@ -250,6 +250,29 @@
   })();
   /* prebac:fin */
 
+  /* index-examen:inicio — preselección por tema (make_index_examen.py):
+     con ?tema=<id> (enlace «Modo examen» de la barra lateral de cada
+     tema) preselecciona año, opción y tema; sin el parámetro, o con
+     ?prebac=1 / ?bac=1, no cambia nada. */
+  (function () {
+    var params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch (e) { return; }
+    var temaId = params.get('tema');
+    if (!temaId || params.get('prebac') === '1'
+        || params.get('bac') === '1') return;
+    var existe = EXAMEN_TEMAS.some(function (t) { return t[0] === temaId; });
+    if (!existe) return;
+    var partes = temaId.split('/');
+    selAnio.value = partes[0];
+    rellenarOpciones();
+    if (partes.length === 3) selOpcion.value = partes[1];
+    rellenarTemas();
+    selTema.value = temaId;
+    actualizarDisponibles();
+  })();
+  /* index-examen:fin */
   var examen = null;
 
   function formatoTiempo(segundos) {
