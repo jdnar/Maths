@@ -164,8 +164,10 @@
   }
 /* bacmath:examen-fin */
   /* prebac:inicio — Pre-Bac/BAC S7 (make_prebac.py): con ?prebac=1 o ?bac=1
-     preselecciona el ámbito S7 (opción pedida o todas), 20 preguntas y
-     el temporizador de 30 minutos; sin el parámetro no cambia nada. */
+     el examen queda limitado a S7: sin selector de año ni de tema (nada
+     de S1–S6), solo opción S7 (3p/5p/avanzadas/todas), nº de preguntas,
+     Part A/B y temporizador de 30 minutos; se oculta la sección del
+     otro modo y la serie corta. Sin el parámetro no cambia nada. */
   (function () {
     var params;
     try {
@@ -184,28 +186,30 @@
     if (!nombres[opcion]) opcion = 'todas';
     selAnio.value = 's7';
     rellenarOpciones();
-    if (opcion === 'todas') {
-      /* Valor vacío: ambitoActual() queda «s7» y el pool es todo S7. */
-      var todas = document.createElement('option');
-      todas.value = '';
-      todas.textContent = 'Todas las opciones S7';
-      selOpcion.appendChild(todas);
-      selOpcion.value = '';
-    } else {
-      selOpcion.value = opcion;
-    }
+    /* «Todas» siempre disponible; valor vacío: ambitoActual() queda
+       «s7» y el pool es todo S7. */
+    var todas = document.createElement('option');
+    todas.value = '';
+    todas.textContent = 'Todas las opciones S7';
+    selOpcion.appendChild(todas);
+    selOpcion.value = opcion === 'todas' ? '' : opcion;
     rellenarTemas();
-    if (opcion === 'todas') {
-      /* Con las tres opciones juntas, etiqueta cada tema con su opción
-         para distinguir los nombres repetidos entre opciones. */
-      var etiquetas = {};
-      EXAMEN_TEMAS.forEach(function (t) { etiquetas[t[0]] = t[1]; });
-      Array.prototype.forEach.call(selTema.options, function (o) {
-        if (etiquetas[o.value]) {
-          o.textContent = etiquetas[o.value].replace(/^S7 · /, '');
-        }
-      });
-    }
+    selTema.value = '';
+    /* Solo S7: fuera selectores de año y de tema, la sección del otro
+       modo y la serie corta (necesita un tema). Quedan opción S7,
+       Part A/B, nº de preguntas y temporizador. */
+    [selAnio, selTema].forEach(function (sel) {
+      var campo = sel.closest ? sel.closest('.examen-campo') : null;
+      if (campo) campo.hidden = true;
+      sel.disabled = true;
+    });
+    var otraSeccion = document.getElementById(
+      (modo === 'bac' ? 'prebac' : 'bac') + '-seccion');
+    if (otraSeccion) otraSeccion.hidden = true;
+    var btnSerie = document.getElementById('btn-serie5');
+    if (btnSerie) btnSerie.hidden = true;
+    var leyenda = document.querySelector('#examen-config legend');
+    if (leyenda) leyenda.textContent = 'Ámbito S7';
     var radios = document.querySelectorAll('input[name="num-preguntas"]');
     Array.prototype.forEach.call(radios, function (r) {
       r.checked = r.value === '20';
@@ -218,41 +222,32 @@
     var nombreModo = modo === 'bac' ? 'BAC S7 — Examen final'
       : 'Repaso Pre-Bac S7';
     function etiquetar() {
-      var enS7 = selAnio.value === 's7';
-      if (titulo) {
-        titulo.textContent = enS7 ? nombreModo : 'Modo examen';
-      }
-      document.title = enS7 ? nombreModo + ' — Maths'
-        : 'Modo examen — Maths';
+      if (titulo) titulo.textContent = nombreModo;
+      document.title = nombreModo + ' — Maths';
       if (estadoPrebac) {
-        estadoPrebac.textContent = enS7
-          ? 'Ámbito preseleccionado: S7 · '
-            + (nombres[selOpcion.value || 'todas'] || selOpcion.value)
-            + '. Solo preguntas S7 ya publicadas; temporizador activado '
-            + '(30 minutos, editable). Pulsa «Empezar examen».'
-          : 'Has cambiado el ámbito fuera de S7: esto ya es el modo '
-            + 'examen normal.';
+        estadoPrebac.textContent = 'Ámbito: S7 · '
+          + (nombres[selOpcion.value || 'todas'] || selOpcion.value)
+          + '. Solo preguntas S7; temporizador activado '
+          + '(30 minutos, editable). Pulsa «Empezar examen».';
       }
       var enlaces = document.querySelectorAll(
         '[data-' + modo + '-opcion]');
       Array.prototype.forEach.call(enlaces, function (a) {
-        var activa = enS7
-          && a.getAttribute('data-' + modo + '-opcion')
+        var activa = a.getAttribute('data-' + modo + '-opcion')
             === (selOpcion.value || 'todas');
         a.classList.toggle('prebac-activa', activa);
         if (activa) a.setAttribute('aria-current', 'true');
         else a.removeAttribute('aria-current');
       });
     }
-    selAnio.addEventListener('change', etiquetar);
     selOpcion.addEventListener('change', etiquetar);
     etiquetar();
   })();
   /* prebac:fin */
 
   /* index-examen:inicio — preselección por tema (make_index_examen.py):
-     con ?tema=<id> (enlace «Modo examen» de la barra lateral de cada
-     tema) preselecciona año, opción y tema; sin el parámetro, o con
+     con ?tema=<id> (botón «Modo examen» al final de cada tema)
+     preselecciona año, opción y tema; sin el parámetro, o con
      ?prebac=1 / ?bac=1, no cambia nada. */
   (function () {
     var params;

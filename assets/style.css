@@ -353,13 +353,13 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
 .siguiente-paso a { display: inline-flex; align-items: center;
   min-height: 44px; padding: 0 6px; font-weight: 600; }
 /* bacmath:fin */
-/* index-examen:inicio — modo examen dentro de cada tema (make_index_examen.py) */
-.examen-tema { margin: 14px 0 0; }
-.examen-tema a { display: flex; align-items: center; min-height: 44px;
-  padding: 8px 10px; font-weight: 600; border: 1px solid var(--border);
-  border-radius: 8px; }
-.examen-tema a:hover { border-color: var(--accent); }
-.examen-tema a:focus-visible { outline: 3px solid var(--accent);
+/* index-examen:inicio — modo examen al final de cada tema (make_index_examen.py) */
+.examen-final { margin: 28px 0 8px; }
+.examen-final a { display: flex; align-items: center; justify-content: center;
+  min-height: 56px; padding: 14px 18px; font-size: 1.15rem; font-weight: 700;
+  text-align: center; border: 2px solid var(--accent); border-radius: 12px; }
+.examen-final a:hover { border-color: var(--accent-strong, var(--accent)); }
+.examen-final a:focus-visible { outline: 3px solid var(--accent);
   outline-offset: 2px; }
 /* index-examen:fin */
 /* tablet:inicio */

@@ -36,7 +36,7 @@ de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 <!-- prebac:inicio -->
-El **Repaso Pre-Bac S7** (`examen.html?prebac=1`) y el **BAC S7 — Examen final** (`examen.html?bac=1`), con dos botones grandes «Pre-Bac» y «BAC» dentro del índice de S7, cada uno con su página propia (`s7/pre-bac.html` y `s7/bac.html`) que separa el modo examen para practicar de los exámenes reales recientes, son práctica cronometrada en el modo examen solo con las 889 preguntas S7 ya publicadas (3 periodos: 215, 5 periodos: 297, Matemáticas avanzadas: 377; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
+El **Repaso Pre-Bac S7** (`examen.html?prebac=1`) y el **BAC S7 — Examen final** (`examen.html?bac=1`), con dos botones grandes «Pre-Bac» y «BAC» dentro del índice de S7, cada uno con su página propia (`s7/pre-bac.html` y `s7/bac.html`) que separa el modo examen para practicar de los exámenes reales recientes, son práctica cronometrada en el modo examen solo con las 889 preguntas S7 ya publicadas (3 periodos: 215, 5 periodos: 297, Matemáticas avanzadas: 377; o las tres opciones juntas), con el examen limitado a S7 (sin selectores de año ni de tema de S1–S6; solo opción S7), 20 preguntas y el temporizador de 30 minutos preseleccionados y editables.
 <!-- prebac:fin -->
 
 <!-- bacmath:readme -->
@@ -204,7 +204,7 @@ index.html      portada con botones por año S1–S7 y, debajo de ellos,
                 y «Siguiente paso»; sin acceso al modo examen
 examen.html     modo examen: preguntas aleatorias por año/opción o tema,
                 nota y revisión con explicaciones; se entra desde el
-                enlace «Modo examen» de la barra lateral de cada tema
+                botón «Modo examen» al final de cada tema
                 (examen.html?tema=..., con el tema preseleccionado) y,
                 en S7, desde los botones Pre-Bac/BAC
 repaso.html     repaso de fallos: sesiones de hasta 10 ejercicios fallados
