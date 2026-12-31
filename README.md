@@ -36,7 +36,7 @@ de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
 
 <!-- prebac:inicio -->
-El **Repaso Pre-Bac S7** (`examen.html?prebac=1`) y el **BAC S7 — Examen final** (`examen.html?bac=1`), con dos botones grandes «Pre-Bac» y «BAC» dentro del índice de S7 y secciones propias en la página de examen, son práctica cronometrada en el modo examen solo con las 889 preguntas S7 ya publicadas (3 periodos: 215, 5 periodos: 297, Matemáticas avanzadas: 377; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
+El **Repaso Pre-Bac S7** (`examen.html?prebac=1`) y el **BAC S7 — Examen final** (`examen.html?bac=1`), con dos botones grandes «Pre-Bac» y «BAC» dentro del índice de S7, cada uno con su página propia (`s7/pre-bac.html` y `s7/bac.html`) que separa el modo examen para practicar de los exámenes reales recientes, son práctica cronometrada en el modo examen solo con las 889 preguntas S7 ya publicadas (3 periodos: 215, 5 periodos: 297, Matemáticas avanzadas: 377; o las tres opciones juntas), con el ámbito S7, 20 preguntas y el temporizador de 30 minutos preseleccionados y editables antes de empezar.
 <!-- prebac:fin -->
 
 <!-- bacmath:readme -->
@@ -56,7 +56,7 @@ los index de año; la correspondencia es aproximada y los temas sin
 equivalente en ese curso lo indican.
 
 <!-- bac-reales:readme-inicio -->
-Las secciones Pre-Bac/BAC de `examen.html` enlazan a exámenes reales recientes en PDF (BAC junio 2023–2025 de 3p y 2024–2025 de 5p, Part A/B; Pre-Bac enero 2024 EEB1 y 2023 Estrasburgo de 3p, Part A/B) del archivo público barsamian.am/mathsexams, verificados el 2026-12-31; el BAC 2026 no constaba públicamente en esa fuente. Se añadieron además 60 preguntas originales estilo BAC/Pre-Bac reciente en temas S7 (total 4.518 ejercicios).
+Las páginas `s7/pre-bac-reales.html` y `s7/bac-reales.html` (desde `s7/pre-bac.html` y `s7/bac.html`, separadas del modo examen para practicar) enlazan a exámenes reales recientes en PDF (BAC junio 2023–2025 de 3p y 2024–2025 de 5p, Part A/B; Pre-Bac enero 2024 EEB1 y 2023 Estrasburgo de 3p, Part A/B) del archivo público barsamian.am/mathsexams, verificados el 2026-12-31; el BAC 2026 no constaba públicamente en esa fuente. Se añadieron además 60 preguntas originales estilo BAC/Pre-Bac reciente en temas S7 (total 4.518 ejercicios).
 <!-- bac-reales:readme-fin -->
 
 ## Temas

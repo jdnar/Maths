@@ -320,6 +320,8 @@ body { font-size: calc(17px * var(--font-scale, 1)); }
   .s7-examen-grid { gap: 14px; padding: 0 16px; }
   .s7-examen-btn { min-height: 110px; font-size: 2rem; }
 }
+.s7-pagina-btn { font-size: 1.7rem; text-align: center; }
+@media (max-width: 560px) { .s7-pagina-btn { font-size: 1.4rem; } }
 .prebac-seccion { border: 1px solid var(--border); border-radius: 10px;
   background: var(--bg-soft); padding: 14px 18px; margin: 0 0 18px; }
 .prebac-seccion h2 { margin-top: 0; }
@@ -402,6 +404,7 @@ pre.codeblock { overflow-x: auto; padding: 14px 16px; }
 }
 /* tablet:fin */
 /* bac-reales:inicio */
+.examen-wrap .back-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); }
 .bac-reales-lista { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .bac-reales-lista a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; }
 /* bac-reales:fin */
