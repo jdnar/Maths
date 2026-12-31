@@ -401,3 +401,7 @@ pre.codeblock { overflow-x: auto; padding: 14px 16px; }
   .content { padding: 28px 24px 60px; }
 }
 /* tablet:fin */
+/* bac-reales:inicio */
+.bac-reales-lista { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.bac-reales-lista a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; }
+/* bac-reales:fin */
