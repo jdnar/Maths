@@ -13,7 +13,7 @@
 <p class="crumb">S7 · Matemáticas avanzadas · Polinomios de Taylor, resto de Lagrange y de Peano, error</p>
 <p>Investiga cómo una calculadora podría calcular sen x con Taylor: reducción de argumento (usar periodicidad y simetrías para llevar x a [−π/4, π/4]) y polinomio de orden suficiente para 10 decimales. Simula el cálculo de sen(10) reduciendo primero.</p><h2>Pasos</h2><ol><li>Explica la reducción: sen(10) = sen(10 − 2π) y luego simetrías.</li><li>Reduce 10 radianes a un ángulo pequeño equivalente.</li><li>Elige el orden con la cota de Lagrange para error &lt; 10⁻¹⁰.</li><li>Calcula con el polinomio y compara con la calculadora.</li><li>Discute por qué sin reducción Taylor no sirve para x grande.</li></ol><h2>Ejemplo</h2><p>Ejemplo: sen(0,5) con orden 5 ya da error &lt; 2×10⁻⁶; cerca de 0, Taylor es rapidísimo.</p>
 <!-- imagenes-extra:extra-3 --><figure class="diagram"><img src="images/extra-3.svg" alt="Recta de ecuación y = 2x + 1 en el plano"><figcaption>Recta de ecuación y = 2x + 1 en el plano.</figcaption></figure><h2>Lista de comprobación</h2><ul class="checklist"><li>Reducción de argumento correcta con periodicidad.</li><li>Orden elegido despejando la cota.</li><li>Comparación con el valor de calculadora.</li><li>Limitación local de Taylor explicada.</li></ul><h2>Comprueba tu cálculo</h2><p>Antes de entregar el proyecto, responde a estas preguntas de comprobación.</p><div class="quiz" data-quiz>
-<p class="quiz-q"><strong>1.</strong> sen(10) = sen(10 − 2π) porque el periodo es…</p>
+<p class="quiz-q"><strong>1.</strong> sen(10) = sen(10 − 2π) porque el periodo es… <span class="parte-badge parte-a">Part A · sin calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt" data-correct="true">2π</button>
 <button type="button" class="quiz-opt">1</button>
@@ -24,7 +24,7 @@
 <div class="quiz-explain" hidden><strong>Explicación:</strong> sen tiene periodo 2π.</div>
 </div>
 <div class="quiz" data-quiz>
-<p class="quiz-q"><strong>2.</strong> Cerca de 0, el error de Taylor de orden n es del orden de…</p>
+<p class="quiz-q"><strong>2.</strong> Cerca de 0, el error de Taylor de orden n es del orden de… <span class="parte-badge parte-a">Part A · sin calculadora</span></p>
 <div class="quiz-options">
 <button type="button" class="quiz-opt">n!</button>
 <button type="button" class="quiz-opt">|x|</button>
