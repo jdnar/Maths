@@ -1,0 +1,898 @@
+{
+  "descripcion": "Lista de referencia estructural de temas del sitio Maths, por año/opción, para tools/check_syllabus.py. Derivada el 2026-12-31 del sitio actual (130 temas) y de la tabla de temas del README del repositorio.",
+  "generado": "2026-12-31",
+  "fuente_clasificacion": "La clasificación de cada tema es la que consta en el sitio: «adelanto», «opcional» o «repaso» cuando el index.html del tema lleva el aviso correspondiente (con su texto en «nota»); «obligatorio» cuando no lleva ningún aviso, porque el README indica que se marcaron como adelanto u opcionales los temas que en su año/opción no son obligatorios. Las partes opcionales dentro de un tema («Extra (opcional)») no cambian la clasificación del tema.",
+  "clasificaciones_validas": [
+    "obligatorio",
+    "opcional",
+    "ampliación",
+    "adelanto",
+    "repaso"
+  ],
+  "grupos": [
+    {
+      "id": "s1",
+      "nombre": "S1",
+      "prefijo": "s1",
+      "syllabus": "2019-01-D-47-en-2",
+      "temas": [
+        {
+          "nombre": "Números y operaciones",
+          "ruta": "s1/numeros-operaciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Fracciones y decimales",
+          "ruta": "s1/fracciones-decimales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Geometría básica",
+          "ruta": "s1/geometria-basica",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Medidas, perímetros y áreas",
+          "ruta": "s1/medidas-areas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Proporcionalidad",
+          "ruta": "s1/proporcionalidad",
+          "clasificacion": "adelanto",
+          "nota": "la proporcionalidad y los porcentajes son contenido de S2 en el syllabus de las Escuelas Europeas; en S1 este tema es una ampliación, no un objetivo obligatorio."
+        },
+        {
+          "nombre": "Datos y gráficos",
+          "ruta": "s1/datos-graficos",
+          "clasificacion": "adelanto",
+          "nota": "la estadística descriptiva (tablas, diagramas y medidas) es contenido de S2; en S1 este tema es una ampliación, no un objetivo obligatorio."
+        },
+        {
+          "nombre": "Números enteros y coordenadas",
+          "ruta": "s1/enteros-coordenadas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Sucesiones y primeras ecuaciones",
+          "ruta": "s1/sucesiones-algebra",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Cuerpos 3D: vistas y desarrollos",
+          "ruta": "s1/cuerpos-3d",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Construcciones geométricas y orientación",
+          "ruta": "s1/construcciones-orientacion",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Conjuntos y diagramas de Venn",
+          "ruta": "s1/conjuntos-venn",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "nombre": "S2",
+      "prefijo": "s2",
+      "syllabus": "2019-01-D-47-en-2",
+      "temas": [
+        {
+          "nombre": "Números enteros y racionales",
+          "ruta": "s2/enteros-racionales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Potencias y raíces",
+          "ruta": "s2/potencias-raices",
+          "clasificacion": "adelanto",
+          "nota": "en S2 las potencias son de base positiva y exponente natural; la raíz cuadrada y la notación científica son contenido de S3. Esas partes son una ampliación."
+        },
+        {
+          "nombre": "Álgebra y ecuaciones",
+          "ruta": "s2/algebra-ecuaciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Triángulos y Pitágoras",
+          "ruta": "s2/triangulos-pitagoras",
+          "clasificacion": "adelanto",
+          "nota": "el teorema de Pitágoras es contenido de S4 en el syllabus; en S2 es una ampliación (los ángulos, la clasificación y el círculo sí son de S2)."
+        },
+        {
+          "nombre": "Porcentajes",
+          "ruta": "s2/porcentajes",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad",
+          "ruta": "s2/probabilidad",
+          "clasificacion": "adelanto",
+          "nota": "en S2 el syllabus solo pide estadística descriptiva; la probabilidad como tal llega en S4 (en S3 se cuenta sin usarla para probabilidad). Este tema es una ampliación."
+        },
+        {
+          "nombre": "Gráficas, tablas y relaciones",
+          "ruta": "s2/graficas-relaciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Razones, escalas y proporciones",
+          "ruta": "s2/razones-escalas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Construcciones con regla y compás y simetría",
+          "ruta": "s2/construcciones-simetria",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Áreas de cuadriláteros y unidades",
+          "ruta": "s2/areas-volumenes",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Estadística: recoger y comparar datos",
+          "ruta": "s2/estadistica-datos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "nombre": "S3",
+      "prefijo": "s3",
+      "syllabus": "2019-01-D-47-en-2",
+      "temas": [
+        {
+          "nombre": "Números y potencias",
+          "ruta": "s3/numeros-potencias-raices",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Álgebra e identidades",
+          "ruta": "s3/algebra-identidades",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Ecuaciones y sistemas",
+          "ruta": "s3/ecuaciones-sistemas",
+          "clasificacion": "adelanto",
+          "nota": "en S3 el syllabus pide ecuaciones lineales con paréntesis y coeficientes racionales; los sistemas de dos ecuaciones son contenido de S4. Esa parte es una ampliación."
+        },
+        {
+          "nombre": "Funciones lineales",
+          "ruta": "s3/funciones-lineales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Semejanza y Tales",
+          "ruta": "s3/semejanza-tales",
+          "clasificacion": "adelanto",
+          "nota": "en S3 el syllabus pide homotecias de factor positivo y razones en triángulos rectángulos (pendiente y razón de planeo, sin trigonometría); el teorema de Tales y los criterios de semejanza se formalizan en S4."
+        },
+        {
+          "nombre": "Geometría y volúmenes",
+          "ruta": "s3/geometria-transformaciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Trigonometría",
+          "ruta": "s3/trigonometria",
+          "clasificacion": "adelanto",
+          "nota": "el syllabus de S3 pide comparar pendientes y razones en triángulos rectángulos y dice expresamente que no se introduzcan seno, coseno y tangente, que llegan en S4. Este tema adelanta ese contenido: la parte obligatoria de S3 está en «Semejanza y Tales»."
+        },
+        {
+          "nombre": "Estadística",
+          "ruta": "s3/estadistica",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad y combinatoria",
+          "ruta": "s3/probabilidad-combinatoria",
+          "clasificacion": "adelanto",
+          "nota": "en S3 el syllabus pide contar sistemáticamente (árboles y tablas de resultados) y dice expresamente que no se usen para probabilidad ni se usen factoriales o nCr/nPr. La probabilidad de este tema es una ampliación (llega en S4) y la notación factorial va como extra opcional."
+        }
+      ]
+    },
+    {
+      "id": "s4-4-periodos",
+      "nombre": "S4 · 4 periodos",
+      "prefijo": "s4/4-periodos",
+      "syllabus": "2019-01-D-48-en-4",
+      "temas": [
+        {
+          "nombre": "Funciones lineales y cuadráticas",
+          "ruta": "s4/4-periodos/funciones",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (4 periodos) el syllabus trabaja los modelos lineales; las funciones cuadráticas son contenido de S5. Esa parte es una ampliación."
+        },
+        {
+          "nombre": "Trigonometría básica",
+          "ruta": "s4/4-periodos/trigonometria-basica",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Rectas y geometría analítica",
+          "ruta": "s4/4-periodos/rectas",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (4 periodos) el syllabus pide la ecuación de la recta y sus cortes con los ejes; la perpendicularidad con pendientes y la distancia entre puntos son una ampliación."
+        },
+        {
+          "nombre": "Estadística descriptiva",
+          "ruta": "s4/4-periodos/estadistica",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad",
+          "ruta": "s4/4-periodos/probabilidad",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (4 periodos) el syllabus pide espacio muestral, Venn, árboles y sucesos complementarios, independientes, excluyentes y exhaustivos; la probabilidad condicionada con fórmula es contenido de S5."
+        },
+        {
+          "nombre": "Sucesiones y crecimiento",
+          "ruta": "s4/4-periodos/sucesiones",
+          "clasificacion": "adelanto",
+          "nota": "las sucesiones aritméticas y geométricas no figuran como bloque en S4 (4 periodos); este tema es una ampliación que prepara los modelos exponenciales de S5."
+        },
+        {
+          "nombre": "Números, raíces y proporcionalidad",
+          "ruta": "s4/4-periodos/numeros-raices-proporcionalidad",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Polinomios y sistemas",
+          "ruta": "s4/4-periodos/polinomios-sistemas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Semejanza y ampliaciones",
+          "ruta": "s4/4-periodos/semejanza-ampliaciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Datos, frecuencias y gráficos",
+          "ruta": "s4/4-periodos/datos-frecuencias-graficos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s4-6-periodos",
+      "nombre": "S4 · 6 periodos",
+      "prefijo": "s4/6-periodos",
+      "syllabus": "2019-01-D-49-en-4",
+      "temas": [
+        {
+          "nombre": "Funciones cuadráticas y polinómicas",
+          "ruta": "s4/6-periodos/funciones-polinomicas",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (6 periodos) el syllabus pide ecuaciones cuadráticas sencillas (ax² = b, ax² + bx = 0 y resolución gráfica); la fórmula general y el discriminante son contenido de S5."
+        },
+        {
+          "nombre": "Exponenciales y logaritmos",
+          "ruta": "s4/6-periodos/exponenciales-logaritmos",
+          "clasificacion": "adelanto",
+          "nota": "los modelos exponenciales y los logaritmos son contenido de S5 (6 periodos); en S4 este tema es una ampliación."
+        },
+        {
+          "nombre": "Trigonometría",
+          "ruta": "s4/6-periodos/trigonometria",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (6 periodos) el syllabus pide las razones trigonométricas en el triángulo rectángulo; el círculo unitario, los radianes y los teoremas del seno y del coseno son contenido de S5."
+        },
+        {
+          "nombre": "Vectores y rectas",
+          "ruta": "s4/6-periodos/vectores-rectas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Estadística descriptiva",
+          "ruta": "s4/6-periodos/estadistica-descriptiva",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (6 periodos) el syllabus llega hasta cuartiles, rango y rango intercuartílico; la varianza y la desviación típica son contenido de S5."
+        },
+        {
+          "nombre": "Probabilidad condicionada",
+          "ruta": "s4/6-periodos/probabilidad-condicionada",
+          "clasificacion": "adelanto",
+          "nota": "en S4 (6 periodos) el syllabus pide espacio muestral, Venn, árboles y sucesos complementarios, independientes, excluyentes y exhaustivos; la condicionada y Bayes son contenido de S5 y S6."
+        },
+        {
+          "nombre": "Números reales y radicales",
+          "ruta": "s4/6-periodos/numeros-reales-radicales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Modelos lineales y sistemas",
+          "ruta": "s4/6-periodos/modelos-lineales-sistemas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Polinomios y función potencia",
+          "ruta": "s4/6-periodos/polinomios-funcion-potencia",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Círculo, semejanza y transformaciones",
+          "ruta": "s4/6-periodos/circulo-semejanza-transformaciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Datos, frecuencias y gráficos",
+          "ruta": "s4/6-periodos/datos-frecuencias-graficos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s5-4-periodos",
+      "nombre": "S5 · 4 periodos",
+      "prefijo": "s5/4-periodos",
+      "syllabus": "2019-01-D-48-en-4",
+      "temas": [
+        {
+          "nombre": "Funciones y gráficas",
+          "ruta": "s5/4-periodos/funciones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Derivadas básicas",
+          "ruta": "s5/4-periodos/derivadas",
+          "clasificacion": "adelanto",
+          "nota": "la derivada no figura en el syllabus de S5 (4 periodos); es contenido de S6. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Aplicaciones de la derivada",
+          "ruta": "s5/4-periodos/aplicaciones-derivada",
+          "clasificacion": "adelanto",
+          "nota": "las aplicaciones de la derivada no figuran en el syllabus de S5 (4 periodos); son contenido de S6. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Sucesiones y finanzas",
+          "ruta": "s5/4-periodos/sucesiones-finanzas",
+          "clasificacion": "adelanto",
+          "nota": "las progresiones y las finanzas no figuran como bloque en S5 (4 periodos); este tema es una ampliación sobre los modelos exponenciales del curso."
+        },
+        {
+          "nombre": "Trigonometría aplicada",
+          "ruta": "s5/4-periodos/trigonometria-aplicada",
+          "clasificacion": "adelanto",
+          "nota": "en S5 (4 periodos) el syllabus pide el círculo unitario, los radianes y las gráficas de seno, coseno y tangente; los teoremas del seno y del coseno son una ampliación (en 6 periodos sí son del programa)."
+        },
+        {
+          "nombre": "Probabilidad y distribuciones",
+          "ruta": "s5/4-periodos/distribuciones",
+          "clasificacion": "adelanto",
+          "nota": "las distribuciones binomial y normal no figuran en el syllabus de S5 (4 periodos); la binomial es de S6 y la normal de S7. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Potencias y modelos exponenciales",
+          "ruta": "s5/4-periodos/potencias-modelos-exponenciales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Modelos cuadráticos",
+          "ruta": "s5/4-periodos/modelos-cuadraticos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Modelos periódicos y radianes",
+          "ruta": "s5/4-periodos/modelos-periodicos-radianes",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Geometría del espacio y sólidos",
+          "ruta": "s5/4-periodos/geometria-espacio-solidos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad condicionada e independencia",
+          "ruta": "s5/4-periodos/probabilidad-condicionada-independencia",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Encuestas, muestreo e inferencia",
+          "ruta": "s5/4-periodos/encuestas-muestreo-inferencia",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Programación y algoritmos",
+          "ruta": "s5/4-periodos/programacion-algoritmos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s5-6-periodos",
+      "nombre": "S5 · 6 periodos",
+      "prefijo": "s5/6-periodos",
+      "syllabus": "2019-01-D-49-en-4",
+      "temas": [
+        {
+          "nombre": "Funciones",
+          "ruta": "s5/6-periodos/funciones",
+          "clasificacion": "adelanto",
+          "nota": "en S5 (6 periodos) el syllabus trabaja modelos cuadráticos, exponenciales y periódicos; el dominio e imagen, la composición y la función inversa se formalizan en S6 (5 periodos)."
+        },
+        {
+          "nombre": "Límites y continuidad",
+          "ruta": "s5/6-periodos/limites-continuidad",
+          "clasificacion": "adelanto",
+          "nota": "los límites y la continuidad no figuran en el syllabus de S5 (6 periodos); son contenido de S6. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Derivadas y optimización",
+          "ruta": "s5/6-periodos/derivadas",
+          "clasificacion": "adelanto",
+          "nota": "la derivada no figura en el syllabus de S5 (6 periodos); es contenido de S6. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Sucesiones y series",
+          "ruta": "s5/6-periodos/sucesiones-series",
+          "clasificacion": "adelanto",
+          "nota": "las progresiones y las series no figuran como bloque en S5 (6 periodos); las sucesiones son contenido de S6 y las sumas de progresiones, de S7. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Trigonometría y vectores",
+          "ruta": "s5/6-periodos/trigonometria-vectores",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Distribuciones",
+          "ruta": "s5/6-periodos/distribuciones",
+          "clasificacion": "adelanto",
+          "nota": "las variables aleatorias y las distribuciones binomial y normal no figuran en el syllabus de S5 (6 periodos); son contenido de S6 y S7. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Potencias, exponenciales y logaritmos",
+          "ruta": "s5/6-periodos/potencias-exponenciales-logaritmos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Modelos cuadráticos",
+          "ruta": "s5/6-periodos/modelos-cuadraticos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Modelos periódicos y trigonometría",
+          "ruta": "s5/6-periodos/modelos-periodicos-trigonometria",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Geometría del espacio",
+          "ruta": "s5/6-periodos/geometria-espacio",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad condicionada e independencia",
+          "ruta": "s5/6-periodos/probabilidad-condicionada-independencia",
+          "clasificacion": "adelanto",
+          "nota": "en S5 (6 periodos) el syllabus pide las leyes de la probabilidad, la condicionada y la independencia; la probabilidad total y el teorema de Bayes son contenido de S6."
+        },
+        {
+          "nombre": "Muestreo, inferencia y dispersión",
+          "ruta": "s5/6-periodos/muestreo-inferencia-dispersion",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Programación y algoritmos",
+          "ruta": "s5/6-periodos/programacion-algoritmos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s6-3-periodos",
+      "nombre": "S6 · 3 periodos",
+      "prefijo": "s6/3-periodos",
+      "syllabus": "2021-01-D-52-en-3",
+      "temas": [
+        {
+          "nombre": "Funciones y gráficas",
+          "ruta": "s6/3-periodos/funciones",
+          "clasificacion": "adelanto",
+          "nota": "en S6 (3 periodos) el syllabus pide dominio, imagen, crecimiento y signo desde la gráfica; la exponencial, el logaritmo, la composición y la inversa son contenido de S7 (o de 5 periodos)."
+        },
+        {
+          "nombre": "Derivadas y aplicaciones",
+          "ruta": "s6/3-periodos/derivadas",
+          "clasificacion": "adelanto",
+          "nota": "en S6 (3 periodos) el syllabus pide derivar solo la constante, xⁿ, a·xⁿ y polinomios, con sus aplicaciones (tangente, extremos y ritmo de cambio); las reglas del producto y de la cadena de este tema son una ampliación (en 5 periodos sí son del programa)."
+        },
+        {
+          "nombre": "Sucesiones y finanzas",
+          "ruta": "s6/3-periodos/sucesiones-finanzas",
+          "clasificacion": "adelanto",
+          "nota": "las sucesiones y las finanzas no figuran como bloque en S6 (3 periodos); este tema es una ampliación."
+        },
+        {
+          "nombre": "Probabilidad: binomial y normal",
+          "ruta": "s6/3-periodos/probabilidad-distribuciones",
+          "clasificacion": "adelanto",
+          "nota": "en S6 (3 periodos) el syllabus llega hasta la distribución binomial; la distribución normal es contenido de S7. Esa parte es una ampliación."
+        },
+        {
+          "nombre": "Estadística y datos",
+          "ruta": "s6/3-periodos/estadistica",
+          "clasificacion": "adelanto",
+          "nota": "en S6 (3 periodos) el syllabus pide combinatoria, probabilidad y el panorama de modelos; la correlación y la regresión son contenido de S7. Esa parte es una ampliación."
+        },
+        {
+          "nombre": "Trigonometría aplicada",
+          "ruta": "s6/3-periodos/trigonometria-aplicada",
+          "clasificacion": "adelanto",
+          "nota": "la trigonometría aplicada no figura como bloque en S6 (3 periodos) —el curso pide modelos periódicos—; este tema repasa y amplía lo de S4-S5."
+        },
+        {
+          "nombre": "Combinatoria y probabilidad",
+          "ruta": "s6/3-periodos/combinatoria-probabilidad",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Modelos periódicos",
+          "ruta": "s6/3-periodos/modelos-periodicos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s6-5-periodos",
+      "nombre": "S6 · 5 periodos",
+      "prefijo": "s6/5-periodos",
+      "syllabus": "2021-01-D-53-en-3",
+      "temas": [
+        {
+          "nombre": "Límites y continuidad",
+          "ruta": "s6/5-periodos/limites-continuidad",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Derivadas",
+          "ruta": "s6/5-periodos/derivadas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Integrales: área y primitiva",
+          "ruta": "s6/5-periodos/integrales",
+          "clasificacion": "adelanto",
+          "nota": "la integración es contenido de S7 (5 periodos); en S6 este tema es una ampliación."
+        },
+        {
+          "nombre": "Números complejos",
+          "ruta": "s6/5-periodos/complejos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Vectores en el espacio",
+          "ruta": "s6/5-periodos/vectores-espacio",
+          "clasificacion": "adelanto",
+          "nota": "los vectores en el espacio son contenido de S7 (5 periodos); en S6 el syllabus pide la geometría vectorial del plano. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Probabilidad y distribuciones",
+          "ruta": "s6/5-periodos/distribuciones",
+          "clasificacion": "adelanto",
+          "nota": "en S6 (5 periodos) el syllabus pide variables discretas y la binomial; la distribución normal es contenido de S7. Esa parte es una ampliación."
+        },
+        {
+          "nombre": "Sucesiones",
+          "ruta": "s6/5-periodos/sucesiones",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Funciones exponenciales y logarítmicas",
+          "ruta": "s6/5-periodos/funciones-exponenciales-logaritmos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Geometría vectorial del plano",
+          "ruta": "s6/5-periodos/geometria-vectorial-plano",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Combinatoria y probabilidad",
+          "ruta": "s6/5-periodos/combinatoria-probabilidad",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s6-matematicas-profundas",
+      "nombre": "S6 · Matemáticas avanzadas",
+      "prefijo": "s6/matematicas-profundas",
+      "syllabus": "2021-01-D-54-en-3",
+      "temas": [
+        {
+          "nombre": "Matrices y sistemas",
+          "ruta": "s6/matematicas-profundas/matrices",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Inducción matemática",
+          "ruta": "s6/matematicas-profundas/induccion",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Complejos en forma polar",
+          "ruta": "s6/matematicas-profundas/complejos-polar",
+          "clasificacion": "adelanto",
+          "nota": "la forma polar de los complejos es contenido de S7 (5 periodos); en Matemáticas avanzadas S6 este tema es una ampliación."
+        },
+        {
+          "nombre": "Series y convergencia",
+          "ruta": "s6/matematicas-profundas/series",
+          "clasificacion": "opcional",
+          "nota": "las series son el tema opcional n.º 21 de Matemáticas avanzadas S7; no forman parte del programa obligatorio de S6. En clase se eligen dos temas opcionales de la lista de 28."
+        },
+        {
+          "nombre": "Cónicas",
+          "ruta": "s6/matematicas-profundas/conicas",
+          "clasificacion": "opcional",
+          "nota": "las cónicas son el tema opcional n.º 8 de Matemáticas avanzadas S7; no forman parte del programa obligatorio de S6. En clase se eligen dos temas opcionales de la lista de 28."
+        },
+        {
+          "nombre": "Ecuaciones diferenciales",
+          "ruta": "s6/matematicas-profundas/ecuaciones-diferenciales",
+          "clasificacion": "adelanto",
+          "nota": "las ecuaciones diferenciales lineales de primer y segundo orden son contenido obligatorio de Matemáticas avanzadas S7; en S6 este tema es una ampliación."
+        },
+        {
+          "nombre": "Fundamentos: lógica y demostración",
+          "ruta": "s6/matematicas-profundas/fundamentos-logica-demostracion",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Aritmética y congruencias",
+          "ruta": "s6/matematicas-profundas/aritmetica-congruencias",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Espacios vectoriales",
+          "ruta": "s6/matematicas-profundas/espacios-vectoriales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Teoremas del análisis",
+          "ruta": "s6/matematicas-profundas/teoremas-analisis",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s7-3-periodos",
+      "nombre": "S7 · 3 periodos",
+      "prefijo": "s7/3-periodos",
+      "syllabus": "2021-01-D-52-en-3",
+      "temas": [
+        {
+          "nombre": "Exponenciales y logaritmos",
+          "ruta": "s7/3-periodos/exponenciales-logaritmos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Derivadas y optimización",
+          "ruta": "s7/3-periodos/derivadas-optimizacion",
+          "clasificacion": "adelanto",
+          "nota": "en 3 periodos la derivada del syllabus es la de polinomios (S6) y sus aplicaciones; las reglas del producto y de la cadena son una ampliación (en 5 periodos sí son del programa)."
+        },
+        {
+          "nombre": "Integrales y áreas",
+          "ruta": "s7/3-periodos/integrales-areas",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad y distribución normal",
+          "ruta": "s7/3-periodos/probabilidad-normal",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Estadística e inferencia",
+          "ruta": "s7/3-periodos/estadistica-inferencia",
+          "clasificacion": "adelanto",
+          "nota": "en S7 (3 periodos) el syllabus pide el procedimiento de contraste de hipótesis (NHST) con modelos binomial y normal; los intervalos de confianza son una ampliación."
+        },
+        {
+          "nombre": "Modelización matemática",
+          "ruta": "s7/3-periodos/modelizacion",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Estadística bidimensional",
+          "ruta": "s7/3-periodos/estadistica-bidimensional",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s7-5-periodos",
+      "nombre": "S7 · 5 periodos",
+      "prefijo": "s7/5-periodos",
+      "syllabus": "2021-01-D-53-en-3",
+      "temas": [
+        {
+          "nombre": "Integrales: técnicas y aplicaciones",
+          "ruta": "s7/5-periodos/integrales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Ecuaciones diferenciales",
+          "ruta": "s7/5-periodos/ecuaciones-diferenciales",
+          "clasificacion": "adelanto",
+          "nota": "las ecuaciones diferenciales no figuran en el syllabus de S7 (5 periodos); son contenido de Matemáticas avanzadas. Este tema es una ampliación."
+        },
+        {
+          "nombre": "Complejos: forma polar y De Moivre",
+          "ruta": "s7/5-periodos/complejos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Rectas y planos en el espacio",
+          "ruta": "s7/5-periodos/rectas-planos",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Probabilidad continua",
+          "ruta": "s7/5-periodos/probabilidad-continua",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Sucesiones, series y límites",
+          "ruta": "s7/5-periodos/sucesiones-series",
+          "clasificacion": "adelanto",
+          "nota": "en S7 (5 periodos) el syllabus pide progresiones aritméticas y geométricas, sus límites y sumas; las series telescópicas y los límites notables son una ampliación."
+        },
+        {
+          "nombre": "Estadística bidimensional",
+          "ruta": "s7/5-periodos/estadistica-bidimensional",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Estudio de funciones y límites",
+          "ruta": "s7/5-periodos/estudio-funciones-limites",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s7-matematicas-profundas",
+      "nombre": "S7 · Matemáticas avanzadas",
+      "prefijo": "s7/matematicas-profundas",
+      "syllabus": "2021-01-D-54-en-3",
+      "temas": [
+        {
+          "nombre": "Matrices y determinantes",
+          "ruta": "s7/matematicas-profundas/matrices-determinantes",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Espacios vectoriales",
+          "ruta": "s7/matematicas-profundas/espacios-vectoriales",
+          "clasificacion": "repaso",
+          "nota": "los espacios vectoriales son contenido obligatorio de Matemáticas avanzadas S6; en S7 este tema los repasa como base de las aplicaciones lineales."
+        },
+        {
+          "nombre": "Series: criterios de convergencia",
+          "ruta": "s7/matematicas-profundas/series-convergencia",
+          "clasificacion": "opcional",
+          "nota": "las series son el tema opcional n.º 21 de Matemáticas avanzadas S7, no un bloque obligatorio. En clase se eligen dos temas opcionales de la lista de 28; este tema lo desarrolla completo por si es uno de los elegidos."
+        },
+        {
+          "nombre": "Ecuaciones diferenciales avanzadas",
+          "ruta": "s7/matematicas-profundas/ecuaciones-diferenciales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Geometría: cónicas y lugares",
+          "ruta": "s7/matematicas-profundas/conicas",
+          "clasificacion": "opcional",
+          "nota": "las cónicas son el tema opcional n.º 8 de Matemáticas avanzadas S7, no un bloque obligatorio. En clase se eligen dos temas opcionales de la lista de 28; este tema lo desarrolla completo por si es uno de los elegidos."
+        },
+        {
+          "nombre": "Combinatoria y probabilidad avanzada",
+          "ruta": "s7/matematicas-profundas/combinatoria-probabilidad",
+          "clasificacion": "adelanto",
+          "nota": "la combinatoria y la probabilidad no figuran como bloque obligatorio de Matemáticas avanzadas (son de 5 periodos; los intervalos y contrastes son el opcional n.º 7). Este tema es una ampliación."
+        },
+        {
+          "nombre": "Aplicaciones lineales",
+          "ruta": "s7/matematicas-profundas/aplicaciones-lineales",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Taylor y Maclaurin",
+          "ruta": "s7/matematicas-profundas/taylor-maclaurin",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        },
+        {
+          "nombre": "Integración avanzada",
+          "ruta": "s7/matematicas-profundas/integracion-avanzada",
+          "clasificacion": "obligatorio",
+          "nota": ""
+        }
+      ]
+    }
+  ]
+}
