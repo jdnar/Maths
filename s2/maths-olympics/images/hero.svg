@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+<title id="title">Maths Olympics: el búho y los anillos</title>
+<rect width="100%" height="100%" rx="30" fill="#e0f2fe"/>
+<circle cx="576" cy="58" r="36" fill="#fde047"/>
+<path d="M36 330 L76 238 L116 330 Z" fill="#16a34a"/><rect x="68" y="322" width="16" height="34" fill="#7c4a21"/>
+<path d="M520 330 L552 256 L584 330 Z" fill="#15803d"/><rect x="545" y="322" width="14" height="34" fill="#7c4a21"/>
+<path d="M0 344 Q80 322 160 344 T320 344 T480 344 T640 344 V400 H0 Z" fill="#bbf7d0"/>
+<g transform="translate(66 92) scale(1.08)">
+<path d="M38 44 L22 8 L62 30 Z" fill="#7c4a21"/>
+<path d="M162 44 L178 8 L138 30 Z" fill="#7c4a21"/>
+<ellipse cx="100" cy="118" rx="66" ry="78" fill="#a9713a"/>
+<ellipse cx="100" cy="142" rx="42" ry="50" fill="#f0d2ab"/>
+<path d="M70 128 q10 10 20 0 M110 128 q10 10 20 0 M70 152 q10 10 20 0 M110 152 q10 10 20 0" stroke="#c9a876" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="100" cy="66" r="52" fill="#b57f45"/>
+<circle cx="76" cy="64" r="24" fill="#ffffff"/>
+<circle cx="124" cy="64" r="24" fill="#ffffff"/>
+<circle cx="76" cy="64" r="11" fill="#1f2937"/>
+<circle cx="124" cy="64" r="11" fill="#1f2937"/>
+<circle cx="80" cy="60" r="3.5" fill="#ffffff"/>
+<circle cx="128" cy="60" r="3.5" fill="#ffffff"/>
+<path d="M88 84 L112 84 L100 100 Z" fill="#f59e0b"/>
+<circle cx="52" cy="92" r="9" fill="#f2a65a" opacity=".7"/>
+<circle cx="148" cy="92" r="9" fill="#f2a65a" opacity=".7"/>
+<path d="M38 112 Q8 96 6 66" stroke="#8a5a2b" stroke-width="18" fill="none" stroke-linecap="round"/>
+<path d="M162 112 Q192 92 190 58" stroke="#8a5a2b" stroke-width="18" fill="none" stroke-linecap="round"/>
+<path d="M78 196 l0 12 M68 208 h20 M122 196 l0 12 M112 208 h20" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+</g>
+<circle cx="373" cy="128" r="46" fill="none" stroke="#2563eb" stroke-width="15"/><circle cx="438" cy="128" r="46" fill="none" stroke="#111827" stroke-width="15"/><circle cx="503" cy="128" r="46" fill="none" stroke="#dc2626" stroke-width="15"/><circle cx="405" cy="152" r="46" fill="none" stroke="#f59e0b" stroke-width="15"/><circle cx="471" cy="152" r="46" fill="none" stroke="#16a34a" stroke-width="15"/>
+<path d="M330 238 l10 22 24 3 -17 17 4 24 -21 -11 -21 11 4 -24 -17 -17 24 -3 Z" fill="#f59e0b"/>
+<path d="M540 220 l8 17 19 2 -14 13 3 19 -16 -9 -16 9 3 -19 -14 -13 19 -2 Z" fill="#f59e0b"/>
+<text x="438" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#2b1650">Maths Olympics</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "descripcion": "Lista de referencia estructural de temas del sitio Maths, por año/opción, para tools/check_syllabus.py. Derivada el 2026-12-31 del sitio actual (130 temas) y de la tabla de temas del README del repositorio.",
+  "descripcion": "Lista de referencia estructural de temas del sitio Maths, por año/opción, para tools/check_syllabus.py. Derivada el 2026-12-31 del sitio (130 temas del syllabus) y ampliada el 2027-01-02 con Maths Olympics en S1-S7 como ampliación (137 temas en total).",
   "generado": "2026-12-31",
   "fuente_clasificacion": "La clasificación de cada tema es la que consta en el sitio: «adelanto», «opcional» o «repaso» cuando el index.html del tema lleva el aviso correspondiente (con su texto en «nota»); «obligatorio» cuando no lleva ningún aviso, porque el README indica que se marcaron como adelanto u opcionales los temas que en su año/opción no son obligatorios. Las partes opcionales dentro de un tema («Extra (opcional)») no cambian la clasificación del tema.",
   "clasificaciones_validas": [
@@ -81,6 +81,12 @@
           "ruta": "s1/conjuntos-venn",
           "clasificacion": "obligatorio",
           "nota": ""
+        },
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s1/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
         }
       ]
     },
@@ -155,6 +161,12 @@
           "ruta": "s2/estadistica-datos",
           "clasificacion": "obligatorio",
           "nota": ""
+        },
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s2/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
         }
       ]
     },
@@ -217,6 +229,12 @@
           "ruta": "s3/probabilidad-combinatoria",
           "clasificacion": "adelanto",
           "nota": "en S3 el syllabus pide contar sistemáticamente (árboles y tablas de resultados) y dice expresamente que no se usen para probabilidad ni se usen factoriales o nCr/nPr. La probabilidad de este tema es una ampliación (llega en S4) y la notación factorial va como extra opcional."
+        },
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s3/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
         }
       ]
     },
@@ -891,6 +909,62 @@
           "ruta": "s7/matematicas-profundas/integracion-avanzada",
           "clasificacion": "obligatorio",
           "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "s4-olympics",
+      "nombre": "S4 · Maths Olympics",
+      "prefijo": "s4",
+      "syllabus": "ampliación (fuera del syllabus)",
+      "temas": [
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s4/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
+        }
+      ]
+    },
+    {
+      "id": "s5-olympics",
+      "nombre": "S5 · Maths Olympics",
+      "prefijo": "s5",
+      "syllabus": "ampliación (fuera del syllabus)",
+      "temas": [
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s5/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
+        }
+      ]
+    },
+    {
+      "id": "s6-olympics",
+      "nombre": "S6 · Maths Olympics",
+      "prefijo": "s6",
+      "syllabus": "ampliación (fuera del syllabus)",
+      "temas": [
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s6/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
+        }
+      ]
+    },
+    {
+      "id": "s7-olympics",
+      "nombre": "S7 · Maths Olympics",
+      "prefijo": "s7",
+      "syllabus": "ampliación (fuera del syllabus)",
+      "temas": [
+        {
+          "nombre": "Maths Olympics",
+          "ruta": "s7/maths-olympics",
+          "clasificacion": "ampliación",
+          "nota": "Tema de ampliación estilo concurso, fuera del syllabus obligatorio y del Pre-Bac/BAC."
         }
       ]
     }

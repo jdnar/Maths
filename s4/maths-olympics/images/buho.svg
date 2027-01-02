@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" role="img" aria-labelledby="title">
+<title id="title">El búho de Maths Olympics</title>
+<rect width="100%" height="100%" rx="30" fill="#fef3c7"/>
+<g transform="translate(62 22) scale(1.0)">
+<path d="M38 44 L22 8 L62 30 Z" fill="#7c4a21"/>
+<path d="M162 44 L178 8 L138 30 Z" fill="#7c4a21"/>
+<ellipse cx="100" cy="118" rx="66" ry="78" fill="#a9713a"/>
+<ellipse cx="100" cy="142" rx="42" ry="50" fill="#f0d2ab"/>
+<path d="M70 128 q10 10 20 0 M110 128 q10 10 20 0 M70 152 q10 10 20 0 M110 152 q10 10 20 0" stroke="#c9a876" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="100" cy="66" r="52" fill="#b57f45"/>
+<circle cx="76" cy="64" r="24" fill="#ffffff"/>
+<circle cx="124" cy="64" r="24" fill="#ffffff"/>
+<circle cx="76" cy="64" r="11" fill="#1f2937"/>
+<circle cx="124" cy="64" r="11" fill="#1f2937"/>
+<circle cx="80" cy="60" r="3.5" fill="#ffffff"/>
+<circle cx="128" cy="60" r="3.5" fill="#ffffff"/>
+<path d="M88 84 L112 84 L100 100 Z" fill="#f59e0b"/>
+<circle cx="52" cy="92" r="9" fill="#f2a65a" opacity=".7"/>
+<circle cx="148" cy="92" r="9" fill="#f2a65a" opacity=".7"/>
+<path d="M38 112 Q8 96 6 66" stroke="#8a5a2b" stroke-width="18" fill="none" stroke-linecap="round"/>
+<path d="M162 112 Q192 92 190 58" stroke="#8a5a2b" stroke-width="18" fill="none" stroke-linecap="round"/>
+<path d="M78 196 l0 12 M68 208 h20 M122 196 l0 12 M112 208 h20" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+</g><path d="M34 52 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2 Z" fill="#f59e0b"/><path d="M282 38 l6 13 14 2 -10 10 2 14 -12 -7 -12 7 2 -14 -10 -10 14 -2 Z" fill="#f59e0b"/>
+</svg>

@@ -127,6 +127,7 @@
 /* bacmath:inicio — pista y «otra parecida» (make_bacmath.py) */
 (function () {
   var PISTAS = [
+    [/maths-olympics/, 'Pista de concurso: prueba con casos pequeños, dibuja la situación y descarta las opciones imposibles.'],
     [/fraccion/, 'Pista: pasa todo a un denominador común o simplifica primero; dibuja la fracción si te ayuda.'],
     [/probabilidad|combinatoria|distribuciones|normal/, 'Pista: escribe qué casos son favorables y cuántos hay en total; si hay condición, reduce el espacio muestral.'],
     [/estadistica|datos|muestreo|inferencia|encuestas|bidimensional/, 'Pista: ordena los datos y decide qué mide cada número (centro, dispersión o relación) antes de calcular.'],

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+<title id="title">Contar triángulos</title>
+<rect width="100%" height="100%" rx="30" fill="#ffffff"/>
+<circle cx="120" cy="120" r="104" fill="#db2777" opacity="0.14"/><polygon points="120,35 35,195 205,195" fill="#fbcfe8" stroke="#9d174d" stroke-width="6" stroke-linejoin="round"/><line x1="120" y1="35" x2="92" y2="195" stroke="#9d174d" stroke-width="4"/><line x1="120" y1="35" x2="148" y2="195" stroke="#9d174d" stroke-width="4"/>
+</svg>

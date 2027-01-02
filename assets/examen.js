@@ -17,8 +17,11 @@
 
   function ambitoDe(anio, opcion) { return opcion ? anio + '/' + opcion : anio; }
   function temasDe(ambito) {
+    /* Maths Olympics vive en el año (s<n>/maths-olympics), sin opción:
+       se ofrece como tema en cualquier opción de su año. */
+    var olympics = ambito.split('/')[0] + '/maths-olympics';
     return EXAMEN_TEMAS.filter(function (t) {
-      return t[0].indexOf(ambito + '/') === 0;
+      return t[0].indexOf(ambito + '/') === 0 || t[0] === olympics;
     });
   }
   function poolPara(ambito, temaId) {
@@ -35,7 +38,8 @@
     return EXAMEN_PREGUNTAS.filter(function (p) {
       var id = EXAMEN_TEMAS[p[0]][0];
       var enAmbito = temaId ? id === temaId
-        : id.indexOf(ambito + '/') === 0;
+        : id.indexOf(ambito + '/') === 0 &&
+          id.split('/').pop() !== 'maths-olympics';
       return enAmbito && (!parte || p[7] === parte);
     });
   }

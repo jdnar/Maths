@@ -18,13 +18,13 @@ sugeridas, ampliación e historia en S1–S5, y los temas opcionales de Matemát
 avanzadas S7 resumidos en los temas cercanos; cónicas y series ya son temas
 completos). Una verificación final independiente de los seis syllabus añadió
 50 secciones más (refuerzos y Extras) con los últimos huecos parciales y
-actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.538 ejercicios tipo test y 1.639 archivos SVG. Dos revisiones totales posteriores de los
+actividades sugeridas que faltaban. Una revisión total final de los syllabus y del sitio añadió 38 secciones más (28 con diagrama nuevo) y corrigió los últimos errores web y de equivalencias. En total, el sitio suma 4.664 ejercicios tipo test y 1.758 archivos SVG. Dos revisiones totales posteriores de los
 syllabus y del sitio añadieron 38 y 26 secciones más y corrigieron errores
 de contenido, web y equivalencias. Una tercera revisión contra los syllabus añadió el cálculo numérico del
 error de tipo II (S7 3 periodos), re-rotuló tres secciones cuyo objetivo
 tecnológico sí es del syllabus y marcó como adelanto u opcionales los temas
-que en su año/opción no son obligatorios. En total, el sitio suma 4.538 ejercicios
-tipo test y 1.119 archivos SVG. El progreso se guarda en el navegador
+que en su año/opción no son obligatorios. En total, el sitio suma 4.664 ejercicios
+tipo test y 1.758 archivos SVG. El progreso se guarda en el navegador
 (localStorage, sin cuentas): cada ejercicio acertado queda marcado
 «Hecho ✓», con indicador de ejercicios hechos por tema y resumen en la
 portada, y el modo examen (`examen.html`) genera exámenes aleatorios de
@@ -34,6 +34,9 @@ navegador y se pueden repasar de 10 en 10 en `repaso.html` («Repaso de
 fallos (N)» en la portada, primero los más repetidos; al acertar uno sale
 de la lista y cuenta para el progreso). S7 está orientado
 también a la preparación del Bachillerato Europeo.
+
+<!-- maths-olympics:readme -->
+Cada año tiene además el tema de ampliación **Maths Olympics** (S1–S7, 7 temas más: 137 en total), con 9 mini juegos originales estilo concurso (Canguro / olimpiada matemática), Nivel 1 y Reto, medallas y puntuación en el navegador, y 18 ejercicios originales tipo concurso agrupados por año de estilo (2023, 2024 y 2025). Es ampliación: no es syllabus y no entra en el Pre-Bac ni en el BAC.
 
 <!-- prebac:inicio -->
 El **Repaso Pre-Bac S7** (`examen.html?prebac=1`) y el **BAC S7 — Examen final** (`examen.html?bac=1`), con dos botones grandes «Pre-Bac» y «BAC» dentro del índice de S7, cada uno con su página propia (`s7/pre-bac.html` y `s7/bac.html`) que separa el modo examen para practicar de los exámenes reales recientes, son práctica cronometrada en el modo examen solo con las 889 preguntas S7 ya publicadas (3 periodos: 215, 5 periodos: 297, Matemáticas avanzadas: 377; o las tres opciones juntas), con el examen limitado a S7 (sin selectores de año ni de tema de S1–S6; solo opción S7), 20 preguntas y el temporizador de 30 minutos preseleccionados y editables.
@@ -56,7 +59,7 @@ los index de año; la correspondencia es aproximada y los temas sin
 equivalente en ese curso lo indican.
 
 <!-- bac-reales:readme-inicio -->
-Las páginas `s7/pre-bac-reales.html` y `s7/bac-reales.html` (desde `s7/pre-bac.html` y `s7/bac.html`, separadas del modo examen para practicar) enlazan a exámenes reales recientes en PDF (BAC junio 2023–2025 de 3p y 2024–2025 de 5p, Part A/B; Pre-Bac enero 2024 EEB1 y 2023 Estrasburgo de 3p, Part A/B) del archivo público barsamian.am/mathsexams, verificados el 2026-12-31; el BAC 2026 no constaba públicamente en esa fuente. Se añadieron además 60 preguntas originales estilo BAC/Pre-Bac reciente en temas S7 (total 4.538 ejercicios).
+Las páginas `s7/pre-bac-reales.html` y `s7/bac-reales.html` (desde `s7/pre-bac.html` y `s7/bac.html`, separadas del modo examen para practicar) enlazan a exámenes reales recientes en PDF (BAC junio 2023–2025 de 3p y 2024–2025 de 5p, Part A/B; Pre-Bac enero 2024 EEB1 y 2023 Estrasburgo de 3p, Part A/B) del archivo público barsamian.am/mathsexams, verificados el 2026-12-31; el BAC 2026 no constaba públicamente en esa fuente. Se añadieron además 60 preguntas originales estilo BAC/Pre-Bac reciente en temas S7 (total 4.664 ejercicios).
 <!-- bac-reales:readme-fin -->
 
 ## Temas
@@ -193,6 +196,14 @@ Las páginas `s7/pre-bac-reales.html` y `s7/bac-reales.html` (desde `s7/pre-bac.
 | S7 · Matemáticas avanzadas | [Aplicaciones lineales](s7/matematicas-profundas/aplicaciones-lineales/) | 11 | núcleo, imagen, matriz en bases y cambio de base |
 | S7 · Matemáticas avanzadas | [Taylor y Maclaurin](s7/matematicas-profundas/taylor-maclaurin/) | 11 | resto de Lagrange y de Peano |
 | S7 · Matemáticas avanzadas | [Integración avanzada](s7/matematicas-profundas/integracion-avanzada/) | 11 | racionales P/Q, fórmulas recursivas y trigonométricas inversas |
+
+| S1 | [Maths Olympics](s1/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
+| S2 | [Maths Olympics](s2/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
+| S3 | [Maths Olympics](s3/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
+| S4 | [Maths Olympics](s4/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
+| S5 | [Maths Olympics](s5/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
+| S6 | [Maths Olympics](s6/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
+| S7 | [Maths Olympics](s7/maths-olympics/) | 6 | ampliación estilo concurso: 9 mini juegos y ejercicios tipo concurso de otros años (fuera del syllabus y del Pre-Bac/BAC) |
 
 ## Estructura
 

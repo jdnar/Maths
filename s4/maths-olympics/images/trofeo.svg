@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-labelledby="title">
+<title id="title">Trofeo de Maths Olympics</title>
+<rect width="100%" height="100%" rx="30" fill="#fef3c7"/>
+<circle cx="40" cy="40" r="7" fill="#dc2626"/><circle cx="280" cy="34" r="7" fill="#2563eb"/>
+<rect x="70" y="24" width="12" height="12" fill="#16a34a" transform="rotate(20 76 30)"/>
+<rect x="238" y="70" width="12" height="12" fill="#f59e0b" transform="rotate(-15 244 76)"/>
+<path d="M96 44 h128 v44 a64 64 0 0 1 -128 0 Z" fill="#fbbf24" stroke="#d97706" stroke-width="6"/>
+<path d="M96 58 h-34 a34 34 0 0 0 40 34 M224 58 h34 a34 34 0 0 1 -40 34" fill="none" stroke="#d97706" stroke-width="10"/>
+<path d="M160 76 l10 21 23 3 -17 16 4 23 -20 -11 -20 11 4 -23 -17 -16 23 -3 Z" fill="#d97706"/>
+<rect x="146" y="150" width="28" height="34" fill="#d97706"/>
+<rect x="106" y="184" width="108" height="22" rx="6" fill="#92400e"/>
+<rect x="92" y="206" width="136" height="20" rx="6" fill="#7c4a21"/>
+</svg>

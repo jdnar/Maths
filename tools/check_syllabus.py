@@ -126,7 +126,8 @@ def comprobar_enlaces(raiz):
 
 
 def temas_del_sitio(raiz):
-    """Temas presentes: s1-s3/<tema> y s4-s7/<opción>/<tema> (sin images/)."""
+    """Temas presentes: s1-s3/<tema> y s4-s7/<opción>/<tema> (sin images/),
+    más el tema de ampliación de cada año, s<n>/maths-olympics."""
     temas = set()
     for anio in ("s1", "s2", "s3"):
         base = raiz / anio
@@ -137,8 +138,10 @@ def temas_del_sitio(raiz):
         base = raiz / anio
         if not base.is_dir():
             continue
+        if (base / "maths-olympics").is_dir():
+            temas.add(f"{anio}/maths-olympics")
         for opcion in base.iterdir():
-            if opcion.is_dir() and opcion.name != "images":
+            if opcion.is_dir() and opcion.name not in ("images", "maths-olympics"):
                 temas.update(f"{anio}/{opcion.name}/{d.name}"
                              for d in opcion.iterdir()
                              if d.is_dir() and d.name != "images")
